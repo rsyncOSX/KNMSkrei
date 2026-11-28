@@ -16,8 +16,8 @@ This is the English documentation for the restoration of the engine department o
 ## Explore the documentation
 
 - [Restoration project](project/): the engine room, from survey and restoration to operation as a museum vessel.
-- [Main engines](main-engines/): Napier Deltic T18-37K identification and machinery records.
 - [Napier Deltic T18-37K manual]({{< relref "/docs/T18_37K/_index.md" >}}): illustrated course notes and original PDF scans.
+- [Main engines](main-engines/): Napier Deltic T18-37K identification and machinery records.
 - [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}}): Chapter 5 of the Tjeld handbook in English, with original Norwegian drawings.
 - [Some photos November 2026](images/): photographs of Skrei before restoration.
 - [Napier heritage links](links/): English-language research and reference material.

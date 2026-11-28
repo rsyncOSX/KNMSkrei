@@ -1,5 +1,5 @@
 ---
-title: "Some photos November 2026 — short video at the bottom"
+title: "Some photos November 2026"
 weight: 20
 description: "Photographs of KNM Skrei, its bridge and engine department."
 ---
