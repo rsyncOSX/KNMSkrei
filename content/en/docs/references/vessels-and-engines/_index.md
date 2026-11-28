@@ -1,6 +1,7 @@
 ---
 title: "Nasty/Tjeld class and Napier Deltic engines"
-weight: 40
+weight: 10
+aliases: ["/docs/vessels-and-engines/"]
 description: "Background to the vessel class and its engines."
 ---
 

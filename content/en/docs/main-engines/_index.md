@@ -5,7 +5,7 @@ aliases: ["/docs/project/scope/main-engines/"]
 description: "Napier Deltic T18-37K main engines: identification, photographs and outstanding records."
 ---
 
-HNoMS Skrei’s main engines are **Napier Deltic model T18-37K**. This page records the installed machinery and the evidence available so far. For the engine family’s background, see [Nasty/Tjeld class and Napier Deltic engines]({{< relref "/docs/vessels-and-engines/_index.md" >}}).
+HNoMS Skrei’s main engines are **Napier Deltic model T18-37K**. This page records the installed machinery and the evidence available so far. For the engine family’s background, see [Nasty/Tjeld class and Napier Deltic engines]({{< relref "/docs/references/vessels-and-engines/_index.md" >}}).
 
 The [T18-37K technical manual]({{< relref "/docs/T18_37K/_index.md" >}}) provides illustrated Napier course notes and the original source PDFs.
 

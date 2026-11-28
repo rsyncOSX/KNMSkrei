@@ -1,6 +1,7 @@
 ---
 title: "Napier heritage links"
-weight: 30
+weight: 20
+aliases: ["/docs/links/"]
 description: "English-language sources about Napier Deltic engines."
 ---
 

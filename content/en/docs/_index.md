@@ -20,9 +20,7 @@ This is the English documentation for the restoration of the engine department o
 - [Main engines](main-engines/): Napier Deltic T18-37K identification and machinery records.
 - [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}}): Chapter 5 of the Tjeld handbook in English, with original Norwegian drawings.
 - [Some photos November 2026](images/): photographs of Skrei before restoration.
-- [Napier heritage links](links/): English-language research and reference material.
-- [Other Deltic restoration projects](other-restoration-projects/): engine rebuilds, related marine projects and links to their records.
-- [Nasty/Tjeld class and engines](vessels-and-engines/): background on the vessels and their propulsion.
+- [References and further reading](references/): vessel and engine background, Napier heritage links, other Deltic restoration projects and all other web references.
 
 ## Understanding the Napier Deltic
 

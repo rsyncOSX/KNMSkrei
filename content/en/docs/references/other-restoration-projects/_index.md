@@ -1,6 +1,7 @@
 ---
 title: "Other Deltic restoration projects"
-weight: 35
+weight: 30
+aliases: ["/docs/other-restoration-projects/"]
 description: "Other Napier Deltic restoration projects, marine preservation leads and sources."
 ---
 
