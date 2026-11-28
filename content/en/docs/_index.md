@@ -24,7 +24,7 @@ This is the English documentation for the restoration of the engine department o
 
 ## Understanding the Napier Deltic
 
-These schematics illustrate the crankshaft phasing and opposed-piston two-stroke cycle of the Napier Deltic T18-37K. They draw on the handbook and the [1967 Napier course notes]({{< relref "/docs/T18_37K/T1837K.md" >}}).
+These schematics illustrate the crankshaft phasing and opposed-piston two-stroke cycle of the Napier Deltic T18-37K. They draw on the handbook and the [1967 Napier course notes]({{< relref "/docs/T18_37K/_index.md" >}}).
 
 ### One-way airflow through each cylinder
 
@@ -44,7 +44,7 @@ In sectional drawings, the larger bulb-shaped passages represent the exhaust man
 
 The engine has no separate intake stroke, so it depends on the blower to supply the airflow needed for scavenging and a fresh air charge. On the T18-37K, the turbo-blower is mechanically geared to the crankshafts and assisted by an exhaust turbine.
 
-The exhaust piston leads the inlet piston by **20° of crankshaft rotation**. The exhaust ports open first, allowing cylinder pressure to fall before the inlet ports open. While both are open, blower air sweeps through the cylinder. The exhaust ports also close first; the inlet ports remain open briefly afterwards, allowing the blower to continue charging the cylinder. This sequence is described in the technical manual's [phasing and timing section]({{< relref "/docs/T18_37K/T1837K.md" >}}#figure-4-2).
+The exhaust piston leads the inlet piston by **20° of crankshaft rotation**. The exhaust ports open first, allowing cylinder pressure to fall before the inlet ports open. While both are open, blower air sweeps through the cylinder. The exhaust ports also close first; the inlet ports remain open briefly afterwards, allowing the blower to continue charging the cylinder. This sequence is described in the technical manual's [phasing and timing section]({{< relref "/docs/T18_37K/_index.md" >}}#figure-4-2).
 
 ![Five stages of the opposed-piston cycle: expansion, exhaust release, scavenging, charging and compression. The timing chart shows the exhaust ports opening and closing ahead of the inlet ports.](/images/deltic/t18-37k-cycle-verified.svg)
 
