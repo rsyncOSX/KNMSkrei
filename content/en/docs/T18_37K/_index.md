@@ -1,7 +1,7 @@
 ---
 title: "Napier Deltic T18-37K manual"
 linkTitle: "T18-37K manual"
-weight: 15
+weight: 5
 description: "Illustrated technical course notes for the Napier Deltic T18-37K, with searchable text and the original source PDFs."
 ---
 
