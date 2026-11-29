@@ -1,0 +1,79 @@
+---
+title: "Part 1: Background and facts"
+linkTitle: "Part 1"
+weight: 10
+description: "Main engines, power transmission, auxiliary sets and electrical system."
+---
+
+## Two Napier Deltic T18-37K engines
+
+**Performance data per engine**
+
+- **High-speed, powerful diesel engines** with a high power output relative to their weight and size.
+- Maximum continuous rating is **2,400 bhp at 1,800 rpm**.
+- Maximum power is **3,100 bhp at 2,100 rpm**, with a limit of 15 minutes above 1,800 rpm.
+- Operating limits for Skrei’s engines must be established after trial running.
+
+Both are liquid-cooled two-stroke diesel engines with a mechanically assisted turbo-blower and compressed-air starting.
+
+![Side of a main engine aboard, with pipework and cables](/images/skrei/IMG_2392.jpg)
+
+*Port main engine.*
+
+Power is given in British brake horsepower (bhp) in the course notes of December 1967. One photographed gearbox casing plate shows T18-37K and serial number 534. Clarify its location, the engine’s own serial number and which modifications apply. Record the second engine separately. See [Main engines]({{< relref "/docs/main-engines/_index.md" >}}).
+
+## From Napier Deltic to propeller shaft
+
+The 18 cylinders are arranged in three cylinder banks. A gear train combines the power from the three crankshafts and transmits it to the gearbox. The gear ratio is **1.8574 : 1**.
+
+![Crankshaft phasing viewed from the engine’s free end, with the exhaust piston in C1 at top dead centre](/images/deltic/t18-37k-phasing-verified.svg)
+
+*Crankshaft phasing for A1, B1 and C1.*
+
+![Side view of a Napier Deltic](/images/project/napier_deltic_engine_left.jpg)
+
+*Side view of a Napier Deltic.*
+
+At 2,100 rpm on the engine, the ratio corresponds to about 1,131 rpm on the gearbox output shaft. Follow the shaft line onwards through couplings, bearings and shaft seals to the propeller.
+
+## When the inlet and exhaust ports open and close
+
+![Five stages of the two-stroke cycle: expansion, exhaust release, scavenging, charging with boost air and compression. The exhaust ports open and close before the inlet ports.](/images/deltic/t18-37k-cycle-verified.svg)
+
+*Crank angles are measured from exhaust-piston top dead centre. Historical data differ somewhat for the inlet ports. Clarify which values apply to the engines aboard.*
+
+## 18 cylinders and 36 pistons per engine
+
+- **Two pistons in each cylinder** move towards each other. The combustion space lies between them.
+- **Neither cylinder heads nor valves.** The pistons open and close ports in the cylinder walls.
+- **Three crankshafts** at the corners of the triangle give the engine its name: delta, **Δ**.
+- **18 × 20° = 360°:** one firing every **20° of crank rotation**. At **2,100 rpm** this gives **630 firings per second** per engine, and the characteristic sound of the Napier Deltic.
+
+The lower crankshaft rotates in the opposite direction to the two upper ones.
+
+Calculation: 360° / 18 = 20° and 2,100 / 60 × 18 = 630 firings per second. This is the firing frequency, not a claim that the whole engine sound is a single 630 Hz tone. Exhaust, intake, turbo-blower and mechanical noise also contribute. Within each cylinder, the exhaust piston also has its own 20° phase lead. Keep the 20° firing interval distinct from this phase lead.
+
+## Auxiliary engines and electrical system
+
+- **Auxiliary engines:** two Perkins P4(M) diesel engines, each rated at **38 hp at 1,800 rpm**.
+- **HANSA generator SG 25 4:** **26 kVA · 440 V · 60 Hz · 1,800 rpm** according to one nameplate aboard. Historically stated: 27.5 kVA.
+- **440 V · 60 Hz:** the generators supply the main switchboard.
+- **220 V and 115 V AC:** via transformers from the 440 V network.
+- **24 V DC:** battery with charging, used among other things for emergency lighting, navigation lights and alarms.
+- **Shore power:** historically with inlets for both 440 V and 220 V.
+
+The electrical system is described as it was historically. The survey must confirm how the installation is arranged today. See also [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}}).
+
+![Auxiliary diesel, generator and belt-driven equipment in the engine room](/images/skrei/IMG_2410.jpg)
+
+*The auxiliary set with belt-driven equipment above the generator.*
+
+![HANSA generator nameplate showing 26 kVA, 440 volts and 60 hertz](/images/skrei/IMG_2409.jpg)
+
+*HANSA generator nameplate.*
+
+The belt-driven unit may be a compressor. Its identity and function are to be established from its nameplate and connections. Starting air for the auxiliary engines is covered under [Starting air and start-up]({{< relref "/docs/project/part-2/_index.md#starting-air-and-start-up" >}}) in Part 2.
+
+The generator plate also shows 34.1 A and a power factor of 0.8, corresponding to 20.8 kW at the stated power factor. Record the rating data for each set.
+
+The handbook describes two generators, a main switchboard, transformers, a rectifier and a 24 V battery. It gives two 12 V batteries in series, 200 Ah, and 24 V starter motors for the auxiliary engines. These are historical installation data, not confirmation of every component aboard today. The one photographed nameplate shows 26 kVA, whereas the handbook gives 27.5 kVA. The difference must be resolved for each set.
