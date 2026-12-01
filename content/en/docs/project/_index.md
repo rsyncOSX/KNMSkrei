@@ -15,7 +15,7 @@ aliases:
 description: "Project plan for the engine room, from restoration to operation as a museum vessel. A working document."
 ---
 
-![KNM Skrei ashore in the hangar, with pennant number P 980](/images/skrei/IMG_2373.jpg)
+![KNM Skrei ashore in the hangar, with pennant number P380](/images/skrei/IMG_2373.jpg)
 
 *KNM Skrei in the hangar.*
 
@@ -28,3 +28,5 @@ Skrei is a motor torpedo boat of the Tjeld class. The project plan is divided in
 - [Part 1: Background and facts](part-1/): main engines, power transmission, auxiliary sets and electrical system.
 - [Part 2: Scope](part-2/): the restoration project and operation once Skrei is ready for sea.
 - [Part 3: Uncertainties](part-3/): factors that may affect progress, costs and operation.
+
+The detailed plan for the engine room, instrumentation and the ship technical control system (STK) is in [The complete plan](complete-plan/).

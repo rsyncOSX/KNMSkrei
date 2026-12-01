@@ -7,10 +7,11 @@ description: "The restoration project and operation once Skrei is ready for sea.
 
 ## Restoration: survey first
 
-- **Survey** the main engines and other rotating machinery, their history and condition before the work scope and resource needs are defined.
-- **Prioritise the main engines.** Establish what must be repaired or overhauled before returning to service.
-- **Cramped aboard.** How much maintenance can be carried out aboard?
-- **Prepare a work plan for each system** with responsibilities, dependencies, specialists, parts and acceptance criteria. Coordinate with hull, deck and docking work.
+- **Survey** condition and history before the work scope and resource needs are defined.
+- **Safety first:** no turning, pressurising or energising before the survey. Asbestos samples before any work on insulation, gaskets and switchboards.
+- **Prioritise the main engines.** What must be repaired or overhauled before returning to service?
+- **Aboard or ashore?** The crane in the hangar is rated at **5 tonnes** and cannot lift the main engines (dry weight over 5 tonnes).
+- **A work plan for each system** with responsibilities, specialists, parts and acceptance criteria, coordinated with hull, deck and docking work.
 
 ![Narrow passage between the two Napier Deltic engines](/images/skrei/IMG_2406.jpg)
 
@@ -20,9 +21,27 @@ These points outline the engine department’s work. Establish the vessel’s ov
 
 Use the findings to define the work and estimate the need for parts, lifting equipment and specialists. The condition findings determine how thoroughly each system must be examined.
 
+The survey is carried out using the survey form. The details are in [The complete plan]({{< relref "/docs/project/complete-plan/_index.md" >}}).
+
+## Phases and requirements
+
+Each phase has requirements that must be met before the next phase starts. The STK is built in parallel, so that it is ready for the first start-up.
+
+| Phase | Engine room and electrical installation | STK | Requirements before the next phase |
+|---|---|---|---|
+| 0. Preparation | Documentation, lifting assessment, dehumidification, photography and labelling | – | Documentation collected, lifting assessed |
+| 1. Survey | Borescope, oil samples, asbestos samples, insulation testing | All instruments and sensors surveyed | Condition report for each system |
+| 2. Clarification and plan | Scope: aboard or ashore, overhaul or repair | Concept agreed with the heritage authority | Approved plan and budget |
+| 3. Dismantling and lifting | Components to the workshop, empty space inspected | Prototype on the bench | Components ashore |
+| 4. Overhaul | Overhaul and bench testing | Bench test | Components approved |
+| 5. Installation | Reinstallation, shaft-line alignment after launching | Installation, one engine at a time | Insulation test approved |
+| 6. Commissioning | Step-by-step commissioning and sea trial | Logging from the first start-up | Trial report and operating card |
+
+The project owner approves that the requirements of each phase have been met, on the recommendation of the chief engineer. The phases are described in [The complete plan, section 5]({{< relref "/docs/project/complete-plan/_index.md" >}}#5-phases-and-requirements).
+
 ## Systems and documentation
 
-- **Propulsion:** Napier Deltic T18-37K, reversing gearboxes, shaft lines and propellers.
+- **Propulsion:** Napier Deltic T18-37K, reversing gearboxes, V-drives, shaft lines and propellers.
 - **Supporting systems:** fuel, lubrication, cooling, sea valves, ventilation, exhaust and starting air.
 - **Power and safety:** auxiliary sets, shore power, switchboards, alarms, fire protection and bilge pumping.
 - **Documentation:** handbooks, maintenance manuals, drawings and parts lists.
@@ -35,6 +54,23 @@ Use the findings to define the work and estimate the need for parts, lifting equ
 Follow each system from source to consumer and on to its return or discharge. Clarify responsibility for the steering gear and other equipment outside the engine room.
 
 Documentation: establish which documents are needed aboard and at the workshops, and how many working copies must be made. Appoint someone responsible for revisions and update the list after repairs, modifications and trial running. Record differences between the documentation and the installation in the equipment register. The [Napier Deltic T18-37K course notes]({{< relref "/docs/T18_37K/_index.md" >}}) are available as a reference.
+
+## Organisation and regulations
+
+### Organisation
+
+- **Roles:** project owner, project manager, chief engineer, electrical lead, STK lead, documentation lead and health and safety lead.
+- **External specialists:** Napier Deltic, marine electrical, instrument workshop, lifting, asbestos and inspection of pressure vessels.
+- **Governance:** the project owner approves the phase requirements. Changes and deviations are logged.
+- **Volunteers:** training before working independently.
+
+### Regulations and heritage status
+
+- **Clarify early:** ownership, registration, heritage status and how Skrei is to be used (crew, guests or passengers).
+- **These govern the requirements** for fire protection, bilge pumping, the electrical installation, the STK, pressure vessels and the engine crew’s certificates.
+- **Preliminary meetings** with the Norwegian Maritime Authority and the heritage authority before the work scope is fixed.
+
+Roles, external contacts and 14 questions on regulations (R1–R14) are in [The complete plan]({{< relref "/docs/project/complete-plan/_index.md" >}}), sections 15 and 16. One person may hold several roles, but the person who approves a piece of work should not be the one who carried it out.
 
 ## Step-by-step commissioning
 
@@ -53,7 +89,7 @@ Documentation: establish which documents are needed aboard and at the workshops,
 - **Crankshafts and phasing:** three crankshafts linked through the phasing gearcase.
 - **Charge and scavenge air:** turbo-blower – compressor driven by an exhaust turbine and by the engine.
 - **Auxiliary drives:** pumps, blower and other units driven from the phasing gears.
-- **Reversing gearbox:** gears, hydraulic clutches and oil supply.
+- **Reversing gearbox and V-drive:** gears, hydraulic clutches and oil supply.
 - **Starting and pre-heating:** air starting, cold-starting system and main-engine pre-heating.
 
 ### Lubrication, cooling and fuel
@@ -71,24 +107,25 @@ Lubrication also includes pressure reduction and oil distribution to the engine,
 
 ## Starting air and start-up
 
-- **Starting:** main and auxiliary engines are started with compressed air; the main engine also has a cold-starting system.
+- **Starting:** the main engines are started with compressed air and also have a cold-starting system.
 - **Starting-air system:** trace the air lines from compressors and receivers to every consumer.
 - **Capacity and pressure:** record receiver volume, working pressure, pressure limits and safety valves.
-- **Open points:** 30 bar is a provisional assumption and must be confirmed before testing or operation. Requirements for certification of pressure vessels are to be clarified.
+- **Open points:** 30 bar is a provisional assumption and must be confirmed before testing or operation. Do the auxiliary engines start with compressed air or a 24 V starter motor? The sources disagree. Requirements for certification of pressure vessels are to be clarified.
 - **Controls and protection:** governor, gearbox controls, stop mechanism and starting interlocks.
 
 Starting air: record compressor operation and reserve supply. A key question is how the air supply is built up from empty receivers so that the first auxiliary set can be started.
 
 Controls: governor, servo and mechanical linkages; hydraulic control unit for gearbox, interlocks and delay during gear changes; stop mechanism and fuel-rack indicator; air distributor, starting valves and supply. Record what is actually fitted and in use on Skrei. Historical descriptions of cold-starting equipment are not a recommendation to use it without a verified procedure.
 
-## Instrumentation and ship systems
+## Instrumentation and STK
 
-- **Survey:** record instruments, sensors, alarms and measuring points.
-- **Calibration:** before trial running and annually thereafter.
-- **Repair before replacement:** original equipment is repaired where possible; replacements are chosen with preservation in mind.
-- **Original gauges retained:** all analogue instruments remain visible and in use.
-- **Modern system in parallel:** new sensors and an alarm system are fitted out of sight as a back-up.
-- **Reversible:** new installations must be removable without damaging original equipment.
+- **Per engine:** 18 pyrometers (exhaust temperature per cylinder) and 13 other instruments and warning lamps.
+- **Survey:** is each instrument mechanical or electrical, and where is its measuring point?
+- **The original is the primary system:** all analogue instruments are retained, repaired and calibrated.
+- **STK in parallel:** parallel reading or duplicated sensors with T-pieces, about 70–80 signals in all.
+- **Reversible and galvanically isolated:** the ship technical control system (STK) must never be able to compromise the original.
+
+Details are in [The complete plan, section 8]({{< relref "/docs/project/complete-plan/_index.md" >}}#8-ship-technical-control-system-stk).
 
 ![Instrument panel with temperature gauges, tachometer and pressure gauges](/images/project/IMG_2383.jpeg)
 
@@ -96,7 +133,9 @@ Controls: governor, servo and mechanical linkages; hydraulic control unit for ge
 
 The engine watch must be able to read lubricating-oil pressure, coolant temperature, gearbox pressure, shaft bearings, starting air and electrical load. The measuring points are to be linked to the operating card and the approved limit values. Record changes in the equipment register and on the drawings.
 
-## Electrical monitoring
+## Power: main switchboard and monitoring
+
+Voltmeters, ammeters, kW meters and frequency meters for two generators, a synchroscope and earth voltmeters. Details are on the [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}}) page.
 
 ![Main switchboard with meters, breakers and fuses](/images/project/IMG_2382.jpeg)
 
@@ -147,8 +186,8 @@ Assess an engine change based on running hours, condition and specialist judgeme
 
 ## Testing and trial running
 
-1. **Before start-up:** agree the trial programme and acceptance criteria with specialists. Check supporting systems, protection and controls.
-2. **During controlled trial running:** log pressures, temperatures, speed, load and deviations from the agreed limit values.
+1. **Before start-up:** agree the trial programme and acceptance criteria with specialists. Check supporting systems, protection and controls. The STK is in operation.
+2. **During controlled trial running:** log pressures, temperatures, speed, load and deviations from the agreed limit values, both manually and in the STK. Monitor the exhaust temperature of each cylinder.
 3. **At the quay and at sea:** test propulsion, power supply and emergency readiness according to the agreed programme. Document measurements, deviations and approval before handover.
 
 Use the results of trial running to set limit values and update the operating card, checklists and training before the first museum season.

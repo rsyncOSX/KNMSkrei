@@ -55,14 +55,15 @@ Calculation: 360° / 18 = 20° and 2,100 / 60 × 18 = 630 firings per second. Th
 
 ## Auxiliary engines and electrical system
 
-- **Auxiliary engines:** two Perkins P4(M) diesel engines, each rated at **38 hp at 1,800 rpm**.
+- **Auxiliary sets:** two diesel engines (historically stated as Perkins P4(M), **38 hp at 1,800 rpm**), each with a HANSA generator.
 - **HANSA generator SG 25 4:** **26 kVA · 440 V · 60 Hz · 1,800 rpm** according to one nameplate aboard. Historically stated: 27.5 kVA.
-- **440 V · 60 Hz:** the generators supply the main switchboard.
+- **440 V · 60 Hz:** the generators supply the main switchboard, with fuses and rotary switches.
 - **220 V and 115 V AC:** via transformers from the 440 V network.
-- **24 V DC:** battery with charging, used among other things for emergency lighting, navigation lights and alarms.
-- **Shore power:** historically with inlets for both 440 V and 220 V.
+- **24 V DC:** rectifier and battery, used among other things for emergency lighting, navigation lights and alarms.
+- **Isolated networks:** earth voltmeters for 440, 220 and 115 V.
+- **Shore power:** inlets for both 440 V and 220 V.
 
-The electrical system is described as it was historically. The survey must confirm how the installation is arranged today. See also [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}}).
+Details are on the [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}}) page.
 
 ![Auxiliary diesel, generator and belt-driven equipment in the engine room](/images/skrei/IMG_2410.jpg)
 
