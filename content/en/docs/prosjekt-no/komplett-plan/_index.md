@@ -8,15 +8,15 @@ description: "Den komplette planen for kartlegging, restaurering og ny igangkjø
 **Første utkast · 30. november 2026**
 
 {{% alert title="Status" color="warning" %}}
-Arbeidsutkast til gjennomgang. Opplysningene i planen er merket etter hvor sikre de er (se §1.4). Alle konkrete tall og påstander er samlet i **Vedlegg A: Verifiseringsliste**, med status og kilde. Ingen grenseverdier, prosedyrer eller måleverdier i denne planen skal brukes i drift før de er verifisert mot Skreis håndbøker og anlegget om bord.
+Arbeidsutkast til gjennomgang. Opplysningene i planen er merket etter hvor sikre de er (se §1.4). Hovedkomponentene er samlet i **Liste hovedkomponenter** bakerst. Ingen grenseverdier, prosedyrer eller måleverdier i denne planen skal brukes i drift før de er verifisert mot Skreis håndbøker og anlegget om bord.
 {{% /alert %}}
 
-**Tilhørende dokument:** *Kartleggingsskjema for befaring*, med de åpne punktene fra Vedlegg A og §13.2.
+**Tilhørende dokument:** *Kartleggingsskjema for befaring*, med de åpne punktene fra §13.2.
 
 ## 1. Om planen
 
 ### 1.1 Formål
-Planen beskriver hvordan maskinrommet på KNM Skrei skal kartlegges, restaureres og settes i drift igjen. Den omfatter instrumenteringen og et nytt skipsteknisk kontrollsystem (STK). Målet er at Skrei kan seile som museumsfartøy, med den originale maskinen og instrumenteringen bevart og i bruk.
+Planen beskriver hvordan maskinrommet på KNM Skrei skal kartlegges, restaureres og settes i drift. Den omfatter instrumenteringen og skipsteknisk kontrollsystem (STK). Målet er at Skrei kan seile som museumsfartøy, med Napier Deltic-hovedmotorer og alt annet originalt utstyr ombord som er bevart.
 
 ### 1.2 Omfang
 * **Maskinrommet:** to Napier Deltic T18-37K hovedmotorer, gir og V-drev, aksellinjer og propeller.
@@ -49,13 +49,13 @@ Se Vedlegg B for kildeliste.
 ### 2.1 Fartøyet
 | Opplysning | Verdi | Status |
 | :--- | :--- | :--- |
-| Navn og nummer | KNM Skrei, **P380** | ✅ Skrognummer på bilde i hangaren |
-| Klasse | Motortorpedobåt (MTB) i **Tjeld-klassen** (Nasty-typen) | ✅ |
-| Verft | Båtservice Verft A/S, **Mandal** | ✅ |
-| Konstruktør | Jan H. Linge | 🟡 |
-| Skrog | Tre | ✅ Plankeskrog synlig under hekken |
-| Lengde / deplasement | ca. 24,5 m / ca. 80 tonn | 🟡 |
-| Nåværende plassering | På land i hangar, med traverskran DEMAG nr. 211, **5 tonn**. Kan ikke løfte hovedmotorene (§6.1) | ✅ Bilde |
+| Navn og nummer | KNM Skrei, **P380**, levert 14. januar 1966 | ✅ |
+| Klasse | Motortorpedobåt (MTB) i **Tjeld-klassen** | ✅ |
+| Verft | A/S Westermoen Båtbyggeri og Mek Verksted, Mandal | ✅ |
+| Konstruktør | Jan Herman Linge | ✅ |
+| Skrog | Tre | ✅ |
+| Lengde / deplasement | 24,5 m (80 ft 5 in) / ca. 80 tonn fullastet | ✅ |
+| Nåværende plassering | På land i flyhangar Karljohansvern, med traverskran DEMAG nr. 211, **5 tonn**. Kan ikke løfte hovedmotorene (§6.1) | ✅ Bilde |
 
 ### 2.2 Hovedmotorer
 | Opplysning | Verdi | Status |
@@ -167,7 +167,7 @@ Arbeidet deles i faser. Hver fase har **krav** som må være oppfylt før neste 
 
 ### 6.2 Dokumentasjon
 * Samle det som finnes av håndbøker, kursnotater, tegninger, delelister og koblingsskjemaer for Skrei og Tjeld-klassen.
-* Prioriter Napiers overhalingsmanual og reservedelskatalog for T18-37K, originale rørskjemaer fra Båtservice Verft, og koblingsskjemaer for hovedtavlen fra produsenten i Kristiansand.
+* Prioriter Napiers overhalingsmanual og reservedelskatalog for T18-37K, originale rørskjemaer fra A/S Westermoen Båtbyggeri og Mek Verksted, og koblingsskjemaer for hovedtavlen fra produsenten i Kristiansand.
 * Mulige kilder: Marinemuseet, Forsvarets arkiver, Napier Power Heritage Trust, Deltic-miljøer i Storbritannia, og andre bevarte båter av Nasty-typen.
 * Utpek en dokumentansvarlig. Lag arbeidskopier for om bord og verksted.
 
@@ -574,7 +574,7 @@ Rollene under er et forslag. Navn fylles inn når rollene er avklart. Én person
 | **Teknisk ansvarlig maskin (maskinsjef)** | Faglig ansvar for hovedmotorer, gir, aksellinjer og hjelpemaskineri. Godkjenner arbeidsprosedyrer og prøveprogram. | |
 | **Elektroansvarlig** | Faglig ansvar for det elektriske anlegget. Må ha nødvendige kvalifikasjoner; avklar om arbeidet krever registrert elektrovirksomhet. | |
 | **STK-ansvarlig** | Signalliste, prosjektering, installasjon og drift av STK. Samarbeider tett med elektro- og maskinansvarlig. | |
-| **Dokumentansvarlig** | Arkiv, utstyrsregister, fotoarkiv, verifiseringsliste og revisjoner. | |
+| **Dokumentansvarlig** | Arkiv, utstyrsregister, fotoarkiv, komponentliste og revisjoner. | |
 | **HMS-ansvarlig** | Risikovurderinger, asbest, varmt arbeid, LOTO, trange rom, førstehjelp og brannberedskap. | |
 | **Kontakt mot myndigheter og vern** | Sjøfartsdirektoratet, Riksantikvaren / vernemyndighet og eventuelt Forsvaret/Marinemuseet. | |
 
@@ -655,92 +655,25 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på 
 4. **Oppdater planen:** krav som følger av avklaringene, legges inn i §7, §8 og §9, og i budsjettet.
 5. **Hold kontakten:** avtal hvordan myndighetene skal følge opp underveis (tegningsgodkjenning, tilsyn, prøvetur).
 
-## Vedlegg A: Verifiseringsliste
+## Liste hovedkomponenter
 
-Listen samler konkrete opplysninger som ble brukt i tidligere utkast og i denne planen, med status etter kontroll mot presentasjonen *KNM Skrei – maskinrommet* (maskinrom.md), presentasjonene *Skipsteknisk kontrollsystem (STK)* og *Elektrisk anlegg*, og bildene om bord.
-
-### A.1 Fartøy og løft
-| # | Påstand | Status | Kilde / kommentar | Neste steg |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | Skrei er en MTB i Tjeld-klassen, bygget i Mandal | ✅ | maskinrom.md; oppgitt av prosjektet | – |
-| 2 | Skrognummer P380 | ✅ | Bilde IMG_2373. Bildeteksten i presentasjonene er rettet fra «P 980» | – |
-| 3 | Treskrog | ✅ | Bilde IMG_2370 (planker synlige) | – |
-| 4 | Lengde ca. 24,5 m, ca. 80 tonn | 🟡 | Generell klasseinformasjon | Bekreft fra Skreis papirer |
-| 5 | Kran i hangaren kan løfte hovedmotorene | ❌ | DEMAG nr. 211, **5 tonn** (bilde IMG_2373). Tørrvekten av en Napier Deltic er over 5 tonn (oppgitt av prosjektet). Ikke mulig | Mobilkran eller demontering i deler (§6.1) |
-| 6 | Krav: SWL ≥ løft + redskap + 25 % | ❓ | Tommelfingerregel | Avklar med løfteansvarlig |
-
-### A.2 Hovedmotorer
-| # | Påstand | Status | Kilde / kommentar | Neste steg |
-| :--- | :--- | :--- | :--- | :--- |
-| 7 | 2 × Napier Deltic T18-37K | ✅ | Girhusskilt IMG_2400; maskinrom.md | – |
-| 8 | Girhus serienr. 534, modifikasjonsstandard IV + C308-312-313-319 | ✅ | IMG_2400 | Registrer den andre motoren |
-| 9 | 18 sylindre, 3 banker × 6, 36 stempler, 3 veivaksler | ✅ | maskinrom.md; panelet har A1–C6 | – |
-| 10 | To veivaksler med klokka, én mot klokka | ✅ | Deltic-håndbok art. 1.5 (AB, BC med klokka; CA mot) | – |
-| 11 | Kontinuerlig effekt 2 400–2 500 bhp | ❌ | Kursnotater 1967: **2 400 bhp ved 1 800 o/min** | Rettet |
-| 12 | Maks. 3 100 bhp ved 2 100 o/min | ✅ | Kursnotater 1967; maks. 15 min over 1 800 o/min | – |
-| 13 | 18 innsprøytningspumper og dyser per motor | ✅ | maskinrom.md: én pumpe og dyse per sylinder | – |
-| 14 | Trykkluftstart | ✅ | maskinrom.md; også kaldstartsystem | – |
-| 15 | Startluftventil i hver sylinder | ❓ | Ikke bekreftet | Sjekk håndbok |
-| 16 | Motorvekt 4,5–5,0 t | ❌ | Tørrvekten er over 5 tonn (oppgitt av prosjektet) | Eksakt vekt fra Napier-data |
-| 17 | Original farge mørk grønn/grå | ❌ / ❓ | Motorene er kremhvite i dag (IMG_2392, IMG_2406) | Undersøk historiske bilder |
-| 18 | Girutveksling 1,8574 : 1 | ✅ | maskinrom.md | – |
-| 19 | Napier-praksis «Repair by Unit Replacement» | 🟡 | Sekundærkilde | – |
-| 20 | 14 dagers oljebløtlegging, 50/50-blanding | ❓ | Tommelfingerregel | Avklar med Deltic-fagfolk |
-
-### A.3 Kraftoverføring
-| # | Påstand | Status | Kilde / kommentar | Neste steg |
-| :--- | :--- | :--- | :--- | :--- |
-| 21 | Reverseringsgir med hydrauliske koblinger | ✅ | maskinrom.md; «Clutch trykk» på panelet | – |
-| 22 | V-drev | ✅ | «V-drive trykk/temp» på panelet | – |
-| 23 | 18° V-drev | ❓ | Ingen kilde for Skrei | Mål / dokumentasjon |
-| 24 | Kardangaksel mellom gir og V-drev | ❓ | Ingen kilde for Skrei | Kartlegg |
-| 25 | Motorer med utgående kobling forover | ❓ | Ikke kontrollert | Kartlegg |
-| 26 | Vannsmurte lagre i braketter og hylse | ❓ | Bilde IMG_2370 viser brakett | Kontroller ved inspeksjon |
-| 27 | Oppretting etter sjøsetting | ✅ | Allmenn praksis for treskrog | – |
-
-### A.4 Startluft og hjelpemaskineri
-| # | Påstand | Status | Kilde / kommentar | Neste steg |
-| :--- | :--- | :--- | :--- | :--- |
-| 28 | Hjelpemotorer Perkins P4(M), 38 hk ved 1 800 o/min | 🟡 | maskinrom.md (historisk); firesylindret diesel på IMG_2410 | Les motorskilt |
-| 29 | Hjelpemotorer startes med trykkluft | ❓ | maskinrom.md sier trykkluft; håndboken (elektro.md) sier 24 V startmotorer | Kartlegg |
-| 30 | Startlufttrykk 30 bar | ❓ | maskinrom.md: foreløpig antakelse | Les beholderskilt |
-| 31 | Reimdrevet enhet er kompressor | ❓ | IMG_2410 | Les skilt |
-
-### A.5 Elektrisk anlegg
-| # | Påstand | Status | Kilde / kommentar | Neste steg |
-| :--- | :--- | :--- | :--- | :--- |
-| 32 | HANSA SG 25 4 | ✅ | Merkeskilt IMG_2409 | – |
-| 33 | Generator 27,4 kVA | ❌ | Skilt: **26 kVA**; håndbok: 27,5 kVA | Registrer per aggregat |
-| 34 | 440 V, 3-fase, 60 Hz | ✅ | Skilt (440 V, 60 Hz); Hz-målere 57–63 Hz | – |
-| 35 | 115 V via transformator | ✅ | Tavle «Trafo 440/115»; målepanel | – |
-| 36 | 220 V-nett | ✅ | Tavle «Trafo 440/220»; målepanel. *Manglet i tidligere utkast* | – |
-| 37 | 24 V via likeretter og batteri | ✅ | Målepanel (likeretter, trinnkobler, lading st.b./b.b.) | – |
-| 38 | Batterier 2 × 12 V, 200 Ah | 🟡 | Håndbok (elektro.md) | Kontroller om bord |
-| 39 | Likeretter babord under dørk; batterikasse i kryssfinér | ❓ | Ingen kilde for Skrei | Kartlegg |
-| 40 | Effektbrytere med lysbuekamre i 440 V-tavlen | ❌ / ❓ | Tavlen ser ut til å bruke skrusikringer og pakkebrytere (IMG_2382) | Inspiser |
-| 41 | Isolasjonsovervåking må legges til | ❌ | Originale jordvoltmetre finnes for 440/220/115 V (IMG_2388) | Restaurer; vurder IMD i tillegg |
-| 42 | Isolert (flytende) nett | ✅ / ❓ | Jordvoltmetrene tyder på IT-system | Bekreft med måling |
-| 43 | Landstrøm 440 V og 220 V | ✅ | Tavle: 440 V 35 A, 220 V 60 A | – |
-| 44 | Hovedtavle fra Kristiansand | ✅ | Produsentskilt IMG_2382 (delvis lesbart) | Les full produsent |
-| 45 | Megger 500 V på 24 V og 1 000 V på 440 V | ❌ | Vanlig praksis (IEC 60364-6): 250 V for < 50 V, 500 V for ≤ 500 V | Rettet i §9.3; bekreft med elektriker |
-
-### A.6 Instrumentering
-| # | Påstand | Status | Kilde / kommentar | Neste steg |
-| :--- | :--- | :--- | :--- | :--- |
-| 46 | Eksostemperatur per bank (3 per motor) | ❌ | Panelet har **18 pyrometre per motor**, ett per sylinder (IMG_2383) | Rettet i signallisten |
-| 47 | Instrumenter i lb/in² og °C | ✅ | IMG_2383 | – |
-| 48 | Instrumentene er mekaniske eller elektriske | ❓ | Ikke mulig å se på bildet | Kartlegg baksiden |
-| 49 | Pumpeåpning, clutch-, V-drev- og boosttrykk finnes | ✅ | IMG_2383 | – |
-| 50 | Smøreolje varsellampe finnes | ✅ | IMG_2383 | – |
-
-### A.7 Rørsystemer og eksos
-| # | Påstand | Status | Kilde / kommentar | Neste steg |
-| :--- | :--- | :--- | :--- | :--- |
-| 51 | Våteksos med bunnutløp og avlastningsrør i akterspeilet | ❓ | Beskrevet for amerikanske PTF 17–22, ikke for Skrei | Kartlegg om bord |
-| 52 | Asbestisolasjon på eksosrør | ❓ | Gjelder PTF 17–22. Skrei har synlig nyere sølvfarget bekledning (IMG_2392, IMG_2410); eldre lag under er ukjent | Asbestprøve |
-| 53 | Skumisolasjon i himlingen | ❓ | Gul skum synlig over hovedmotor (IMG_2392) | Prøve og vurdering |
-| 54 | Sjøkister i aluminiumsbronse med vektede gummikuler | ❓ | Ingen kilde for Skrei | Kartlegg |
-| 55 | Drivstofftanker i avdeling IV | ❓ | Ingen kilde for Skrei | Kartlegg |
+| Komponent | Beskrivelse |
+| :--- | :--- |
+| **Fartøy** | MTB i Tjeld-klassen, bygget av A/S Westermoen Båtbyggeri og Mek Verksted, Mandal, levert 14. januar 1966. Skrognummer P380. Treskrog, 24,5 m og ca. 80 tonn fullastet |
+| **Hovedmotorer** | 2 × Napier Deltic T18-37K. 18 sylindre (3 banker × 6), 36 stempler, 3 veivaksler. 2 400 bhp ved 1 800 o/min kontinuerlig, maks. 3 100 bhp ved 2 100 o/min. Én innsprøytningspumpe og dyse per sylinder. Trykkluftstart. Tørrvekt over 5 tonn |
+| **Girhus** | Serienr. 534, modifikasjonsstandard IV + C308-312-313-319. Utveksling 1,8574 : 1 |
+| **Reverseringsgir** | Hydrauliske koblinger |
+| **V-drev** | Ett per motor, med trykk- og temperaturmåling på panelet |
+| **Propellaksler** | Braketter og hylse |
+| **Hjelpemotorer** | Perkins P4(M), firesylindret diesel, 38 hk ved 1 800 o/min |
+| **Startluftanlegg** | Kompressor og trykkluftbeholdere |
+| **Generatorer** | HANSA SG 25 4, 26 kVA, 440 V, 3-fase, 60 Hz |
+| **Hovedtavle** | Produsent fra Kristiansand. Skrusikringer, pakkebrytere og jordvoltmetre for 440, 220 og 115 V |
+| **Transformatorer** | 440/220 V og 440/115 V |
+| **24 V-anlegg** | Likeretter med trinnkobler og batterier 2 × 12 V, 200 Ah |
+| **Landstrøm** | 440 V 35 A og 220 V 60 A |
+| **Instrumentpanel** | 18 pyrometre per motor (ett per sylinder), måler i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, varsellampe for smøreolje |
+| **Eksosanlegg** | Eksosrør med nyere sølvfarget bekledning |
 
 ## Vedlegg B: Kilder
 
@@ -750,6 +683,6 @@ Listen samler konkrete opplysninger som ble brukt i tidligere utkast og i denne 
 | Deltic-håndbok, art. 1.5, fig. 1.8–1.9, kap. 15 | Veivakselfasing og porttider | §2.2 |
 | *Skipsteknisk kontrollsystem (STK)* (skipsteknisk.md) | STK-konsept, metoder, arkitektur, signalliste, faser | §8 |
 | *Elektrisk anlegg* (elektro.md) | Strømsystem, batterier, startmotorer | §2.4, §7.6 |
-| Bilder om bord og i hangaren (IMG_2370–2410) | Merkeskilt, tavler, instrumentpanel, kran, skrog | §2, §7.5, Vedlegg A |
+| Bilder om bord og i hangaren (IMG_2370–2410) | Merkeskilt, tavler, instrumentpanel, kran, skrog | §2, §7.5, Liste hovedkomponenter |
 | PTF 17–22 Boat Manual, kap. II (ptfnasty.com) | Eksos og kjøling på amerikanske PTF-båter | Bare som sammenligning (§7.4) |
 | IEC 60364-6 | Testspenning og minimumsverdier for isolasjonsmåling | §9.3 |

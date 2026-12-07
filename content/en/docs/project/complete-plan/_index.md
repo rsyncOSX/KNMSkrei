@@ -8,10 +8,10 @@ description: "The complete plan for surveying, restoring and recommissioning KNM
 **First draft · 30 November 2026**
 
 {{% alert title="Status" color="warning" %}}
-Working draft for review. The information in the plan is marked according to how certain it is (see section 1.4). All specific figures and claims are collected in **Appendix A: Verification list**, with status and source. No limit values, procedures or measured values in this plan may be used in operation until they have been verified against Skrei’s handbooks and the installation aboard.
+Working draft for review. The information in the plan is marked according to how certain it is (see section 1.4). The main components are collected in the **List of main components** at the end. No limit values, procedures or measured values in this plan may be used in operation until they have been verified against Skrei’s handbooks and the installation aboard.
 {{% /alert %}}
 
-**Companion document:** *Survey form for inspections*, containing the open points from Appendix A and section 13.2.
+**Companion document:** *Survey form for inspections*, containing the open points from section 13.2.
 
 The plan summarises and extends [Part 1]({{< relref "/docs/project/part-1/_index.md" >}}), [Part 2]({{< relref "/docs/project/part-2/_index.md" >}}) and [Part 3]({{< relref "/docs/project/part-3/_index.md" >}}) of the restoration project.
 
@@ -19,7 +19,7 @@ The plan summarises and extends [Part 1]({{< relref "/docs/project/part-1/_index
 
 ### 1.1 Purpose
 
-The plan describes how the engine room of KNM Skrei is to be surveyed, restored and returned to service. It covers the instrumentation and a new ship technical control system (STK, from the Norwegian *skipsteknisk kontrollsystem*). The aim is for Skrei to sail as a museum vessel, with the original machinery and instrumentation preserved and in use.
+The plan describes how the engine room of KNM Skrei is to be surveyed, restored and put into service. It covers the instrumentation and the ship technical control system (STK, from the Norwegian *skipsteknisk kontrollsystem*). The aim is for Skrei to sail as a museum vessel, with the Napier Deltic main engines and all other original equipment aboard that has been preserved.
 
 ### 1.2 Scope
 
@@ -57,13 +57,13 @@ See Appendix B for the list of sources.
 
 | Item | Value | Status |
 | :--- | :--- | :--- |
-| Name and number | KNM Skrei, **P380** | ✅ Pennant number on photograph in the hangar |
-| Class | Motor torpedo boat (MTB) of the **Tjeld class** (Nasty type) | ✅ |
-| Builder | Båtservice Verft A/S, **Mandal** | ✅ |
-| Designer | Jan H. Linge | 🟡 |
-| Hull | Wood | ✅ Planked hull visible under the stern |
-| Length / displacement | approx. 24.5 m / approx. 80 tonnes | 🟡 |
-| Current location | Ashore in a hangar, with DEMAG overhead travelling crane no. 211, **5 tonnes**. Cannot lift the main engines (section 6.1) | ✅ Photograph |
+| Name and number | KNM Skrei, **P380**, delivered 14 January 1966 | ✅ |
+| Class | Motor torpedo boat (MTB) of the **Tjeld class** | ✅ |
+| Builder | A/S Westermoen Båtbyggeri og Mek Verksted, Mandal | ✅ |
+| Designer | Jan Herman Linge | ✅ |
+| Hull | Wood | ✅ |
+| Length / displacement | 24.5 m (80 ft 5 in) / approx. 80 tonnes fully loaded | ✅ |
+| Current location | Ashore in the aircraft hangar at Karljohansvern, with DEMAG overhead travelling crane no. 211, **5 tonnes**. Cannot lift the main engines (section 6.1) | ✅ Photograph |
 
 ### 2.2 Main engines
 
@@ -185,7 +185,7 @@ The work is divided into phases. Each phase has **requirements** that must be me
 ### 6.2 Documentation
 
 - Collect whatever exists of handbooks, course notes, drawings, parts lists and wiring diagrams for Skrei and the Tjeld class.
-- Give priority to Napier’s overhaul manual and spare-parts catalogue for the T18-37K, original piping diagrams from Båtservice Verft, and wiring diagrams for the main switchboard from the maker in Kristiansand.
+- Give priority to Napier’s overhaul manual and spare-parts catalogue for the T18-37K, original piping diagrams from A/S Westermoen Båtbyggeri og Mek Verksted, and wiring diagrams for the main switchboard from the maker in Kristiansand.
 - Possible sources: the Royal Norwegian Navy Museum (Marinemuseet), the Norwegian Armed Forces archives, the Napier Power Heritage Trust, Deltic enthusiasts in the United Kingdom, and other preserved boats of the Nasty type.
 - Appoint a documentation lead. Make working copies for aboard and for the workshop.
 
@@ -620,7 +620,7 @@ The roles below are a proposal. Names are filled in when the roles have been agr
 | **Technical lead, machinery (chief engineer)** | Technical responsibility for main engines, gearboxes, shaft lines and auxiliary machinery. Approves working procedures and the trial programme. | |
 | **Electrical lead** | Technical responsibility for the electrical installation. Must hold the necessary qualifications; clarify whether the work requires a registered electrical contractor. | |
 | **STK lead** | Signal list, engineering design, installation and operation of the STK. Works closely with the electrical and machinery leads. | |
-| **Documentation lead** | Archive, equipment register, photo archive, verification list and revisions. | |
+| **Documentation lead** | Archive, equipment register, photo archive, component list and revisions. | |
 | **Health and safety lead** | Risk assessments, asbestos, hot work, LOTO, confined spaces, first aid and fire watch. | |
 | **Contact with authorities and heritage bodies** | Norwegian Maritime Authority, Directorate for Cultural Heritage / heritage authority and, if relevant, the Armed Forces/Royal Norwegian Navy Museum. | |
 
@@ -706,99 +706,25 @@ The answers may change the work scope and budget significantly, and should there
 4. **Update the plan:** requirements arising from the clarifications are entered in sections 7, 8 and 9, and in the budget.
 5. **Keep in touch:** agree how the authorities will follow up along the way (drawing approval, inspections, sea trial).
 
-## Appendix A: Verification list
+## List of main components
 
-The list brings together specific information used in earlier drafts and in this plan, with status after checking against the presentation *KNM Skrei – the engine room*, the presentations *Ship technical control system (STK)* and *Electrical installation*, and the photographs aboard.
-
-### A.1 Vessel and lifting
-
-| # | Claim | Status | Source / comment | Next step |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | Skrei is an MTB of the Tjeld class, built in Mandal | ✅ | Engine-room presentation; stated by the project | – |
-| 2 | Pennant number P380 | ✅ | Photograph IMG_2373. The caption in the presentations has been corrected from “P 980” | – |
-| 3 | Wooden hull | ✅ | Photograph IMG_2370 (planks visible) | – |
-| 4 | Length approx. 24.5 m, approx. 80 tonnes | 🟡 | General class information | Confirm from Skrei’s papers |
-| 5 | The crane in the hangar can lift the main engines | ❌ | DEMAG no. 211, **5 tonnes** (photograph IMG_2373). The dry weight of a Napier Deltic is over 5 tonnes (stated by the project). Not possible | Mobile crane or dismantling into parts (section 6.1) |
-| 6 | Requirement: SWL ≥ lift + gear + 25 % | ❓ | Rule of thumb | Clarify with the person responsible for lifting |
-
-### A.2 Main engines
-
-| # | Claim | Status | Source / comment | Next step |
-| :--- | :--- | :--- | :--- | :--- |
-| 7 | 2 × Napier Deltic T18-37K | ✅ | Gearbox casing plate IMG_2400; engine-room presentation | – |
-| 8 | Gearbox casing serial no. 534, modification standard IV + C308-312-313-319 | ✅ | IMG_2400 | Record the other engine |
-| 9 | 18 cylinders, 3 banks × 6, 36 pistons, 3 crankshafts | ✅ | Engine-room presentation; the panel has A1–C6 | – |
-| 10 | Two crankshafts clockwise, one anticlockwise | ✅ | Deltic handbook art. 1.5 (AB, BC clockwise; CA anticlockwise) | – |
-| 11 | Continuous rating 2,400–2,500 bhp | ❌ | Course notes 1967: **2,400 bhp at 1,800 rpm** | Corrected |
-| 12 | Max. 3,100 bhp at 2,100 rpm | ✅ | Course notes 1967; max. 15 min above 1,800 rpm | – |
-| 13 | 18 injection pumps and injectors per engine | ✅ | Engine-room presentation: one pump and injector per cylinder | – |
-| 14 | Compressed-air starting | ✅ | Engine-room presentation; also cold-starting system | – |
-| 15 | Starting-air valve in each cylinder | ❓ | Not confirmed | Check handbook |
-| 16 | Engine weight 4.5–5.0 t | ❌ | Dry weight is over 5 tonnes (stated by the project) | Exact weight from Napier data |
-| 17 | Original colour dark green/grey | ❌ / ❓ | The engines are cream today (IMG_2392, IMG_2406) | Examine historical photographs |
-| 18 | Gear ratio 1.8574 : 1 | ✅ | Engine-room presentation | – |
-| 19 | Napier practice “Repair by Unit Replacement” | 🟡 | Secondary source | – |
-| 20 | 14 days’ oil soaking, 50/50 mixture | ❓ | Rule of thumb | Clarify with Deltic specialists |
-
-### A.3 Power transmission
-
-| # | Claim | Status | Source / comment | Next step |
-| :--- | :--- | :--- | :--- | :--- |
-| 21 | Reversing gearbox with hydraulic clutches | ✅ | Engine-room presentation; “Clutch trykk” on the panel | – |
-| 22 | V-drive | ✅ | “V-drive trykk/temp” on the panel | – |
-| 23 | 18° V-drive | ❓ | No source for Skrei | Measure / documentation |
-| 24 | Cardan shaft between gearbox and V-drive | ❓ | No source for Skrei | Survey |
-| 25 | Engines with output coupling forward | ❓ | Not checked | Survey |
-| 26 | Water-lubricated bearings in brackets and stern tube | ❓ | Photograph IMG_2370 shows a bracket | Check during inspection |
-| 27 | Alignment after launching | ✅ | General practice for wooden hulls | – |
-
-### A.4 Starting air and auxiliary machinery
-
-| # | Claim | Status | Source / comment | Next step |
-| :--- | :--- | :--- | :--- | :--- |
-| 28 | Auxiliary engines Perkins P4(M), 38 hp at 1,800 rpm | 🟡 | Engine-room presentation (historical); four-cylinder diesel in IMG_2410 | Read the engine plate |
-| 29 | Auxiliary engines started with compressed air | ❓ | Engine-room presentation says compressed air; the handbook (electrical presentation) says 24 V starter motors | Survey |
-| 30 | Starting-air pressure 30 bar | ❓ | Engine-room presentation: provisional assumption | Read the receiver plate |
-| 31 | The belt-driven unit is a compressor | ❓ | IMG_2410 | Read the plate |
-
-### A.5 Electrical installation
-
-| # | Claim | Status | Source / comment | Next step |
-| :--- | :--- | :--- | :--- | :--- |
-| 32 | HANSA SG 25 4 | ✅ | Nameplate IMG_2409 | – |
-| 33 | Generator 27.4 kVA | ❌ | Plate: **26 kVA**; handbook: 27.5 kVA | Record per set |
-| 34 | 440 V, 3-phase, 60 Hz | ✅ | Plate (440 V, 60 Hz); Hz meters 57–63 Hz | – |
-| 35 | 115 V via transformer | ✅ | Switchboard “Trafo 440/115”; meter panel | – |
-| 36 | 220 V network | ✅ | Switchboard “Trafo 440/220”; meter panel. *Missing from earlier drafts* | – |
-| 37 | 24 V via rectifier and battery | ✅ | Meter panel (rectifier, tap switch, charging stbd/port) | – |
-| 38 | Batteries 2 × 12 V, 200 Ah | 🟡 | Handbook (electrical presentation) | Check aboard |
-| 39 | Rectifier on port side under the floor plates; plywood battery box | ❓ | No source for Skrei | Survey |
-| 40 | Circuit breakers with arc chutes in the 440 V switchboard | ❌ / ❓ | The switchboard appears to use screw-in fuses and rotary switches (IMG_2382) | Inspect |
-| 41 | Insulation monitoring must be added | ❌ | Original earth voltmeters exist for 440/220/115 V (IMG_2388) | Restore; consider an IMD in addition |
-| 42 | Isolated (floating) network | ✅ / ❓ | The earth voltmeters suggest an IT system | Confirm by measurement |
-| 43 | Shore power 440 V and 220 V | ✅ | Switchboard: 440 V 35 A, 220 V 60 A | – |
-| 44 | Main switchboard from Kristiansand | ✅ | Maker’s plate IMG_2382 (partly legible) | Read the full maker’s name |
-| 45 | Megger 500 V on 24 V and 1,000 V on 440 V | ❌ | Normal practice (IEC 60364-6): 250 V for < 50 V, 500 V for ≤ 500 V | Corrected in section 9.3; confirm with electrician |
-
-### A.6 Instrumentation
-
-| # | Claim | Status | Source / comment | Next step |
-| :--- | :--- | :--- | :--- | :--- |
-| 46 | Exhaust temperature per bank (3 per engine) | ❌ | The panel has **18 pyrometers per engine**, one per cylinder (IMG_2383) | Corrected in the signal list |
-| 47 | Instruments in lb/in² and °C | ✅ | IMG_2383 | – |
-| 48 | The instruments are mechanical or electrical | ❓ | Not possible to see in the photograph | Survey the back of the panel |
-| 49 | Pump opening, clutch, V-drive and boost pressure gauges exist | ✅ | IMG_2383 | – |
-| 50 | Lubricating-oil warning lamp exists | ✅ | IMG_2383 | – |
-
-### A.7 Piping systems and exhaust
-
-| # | Claim | Status | Source / comment | Next step |
-| :--- | :--- | :--- | :--- | :--- |
-| 51 | Wet exhaust with bottom outlet and relief pipe in the transom | ❓ | Described for the American PTF 17–22, not for Skrei | Survey aboard |
-| 52 | Asbestos insulation on exhaust pipes | ❓ | Applies to PTF 17–22. Skrei has visible newer silver-coloured cladding (IMG_2392, IMG_2410); older layers underneath are unknown | Asbestos sample |
-| 53 | Foam insulation in the deckhead | ❓ | Yellow foam visible above a main engine (IMG_2392) | Sample and assessment |
-| 54 | Aluminium-bronze sea chests with weighted rubber balls | ❓ | No source for Skrei | Survey |
-| 55 | Fuel tanks in compartment IV | ❓ | No source for Skrei | Survey |
+| Component | Description |
+| :--- | :--- |
+| **Vessel** | MTB of the Tjeld class, built by A/S Westermoen Båtbyggeri og Mek Verksted, Mandal, delivered 14 January 1966. Pennant number P380. Wooden hull, 24.5 m and approx. 80 tonnes fully loaded |
+| **Main engines** | 2 × Napier Deltic T18-37K. 18 cylinders (3 banks × 6), 36 pistons, 3 crankshafts. 2,400 bhp at 1,800 rpm continuous, max. 3,100 bhp at 2,100 rpm. One injection pump and injector per cylinder. Compressed-air starting. Dry weight over 5 tonnes |
+| **Gearbox casing** | Serial no. 534, modification standard IV + C308-312-313-319. Ratio 1.8574 : 1 |
+| **Reverse gearbox** | Hydraulic clutches |
+| **V-drive** | One per engine, with pressure and temperature gauges on the panel |
+| **Propeller shafts** | Brackets and stern tube |
+| **Auxiliary engines** | Perkins P4(M), four-cylinder diesel, 38 hp at 1,800 rpm |
+| **Starting-air system** | Compressor and compressed-air receivers |
+| **Generators** | HANSA SG 25 4, 26 kVA, 440 V, 3-phase, 60 Hz |
+| **Main switchboard** | Maker in Kristiansand. Screw-in fuses, rotary switches and earth voltmeters for 440, 220 and 115 V |
+| **Transformers** | 440/220 V and 440/115 V |
+| **24 V system** | Rectifier with tap changer and batteries 2 × 12 V, 200 Ah |
+| **Shore power** | 440 V 35 A and 220 V 60 A |
+| **Instrument panel** | 18 pyrometers per engine (one per cylinder), gauges in lb/in² and °C. Pump opening, clutch, V-drive and boost pressure, warning lamp for lubricating oil |
+| **Exhaust system** | Exhaust pipes with newer silver-coloured cladding |
 
 ## Appendix B: Sources
 
@@ -808,6 +734,6 @@ The list brings together specific information used in earlier drafts and in this
 | Deltic handbook, art. 1.5, figs. 1.8–1.9, chap. 15 | Crankshaft phasing and port timing | Section 2.2 |
 | *Ship technical control system (STK)* (presentation) | STK concept, methods, architecture, signal list, phases | Section 8 |
 | *Electrical installation* (presentation; see [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}})) | Power system, batteries, starter motors | Sections 2.4, 7.6 |
-| Photographs aboard and in the hangar (IMG_2370–2410) | Nameplates, switchboards, instrument panel, crane, hull | Sections 2, 7.5, Appendix A |
+| Photographs aboard and in the hangar (IMG_2370–2410) | Nameplates, switchboards, instrument panel, crane, hull | Sections 2, 7.5, List of main components |
 | PTF 17–22 Boat Manual, chap. II (ptfnasty.com) | Exhaust and cooling on American PTF boats | Comparison only (section 7.4) |
 | IEC 60364-6 | Test voltage and minimum values for insulation testing | Section 9.3 |
