@@ -23,10 +23,12 @@ description: "Project plan for the engine room, from restoration to operation as
 This is the project plan for the restoration of KNM Skrei’s engine room. It is a working document: content, priorities and open points will be revised as the survey, repairs and trial running progress.
 {{% /alert %}}
 
-Skrei is a motor torpedo boat of the Tjeld class. The project plan is divided into three parts:
+Skrei (P380) is a motor torpedo boat of the Tjeld class, built by A/S Westermoen Båtbyggeri og Mek Verksted in Mandal and delivered on 14 January 1966. She is currently ashore in the aircraft hangar at Karljohansvern.
+
+The aim is for Skrei to sail as a museum vessel, with the Napier Deltic main engines and all other original equipment aboard that has been preserved. The project plan follows the engine room from survey and restoration to operation, and is divided into three parts:
 
 - [Part 1: Background and facts](part-1/): main engines, power transmission, auxiliary sets and electrical system.
 - [Part 2: Scope](part-2/): the restoration project and operation once Skrei is ready for sea.
 - [Part 3: Uncertainties](part-3/): factors that may affect progress, costs and operation.
 
-The detailed plan for the engine room, instrumentation and the ship technical control system (STK) is in [The complete plan](complete-plan/).
+The detailed plan for the engine room, instrumentation and the ship technical control system (STK) is in [The complete plan](complete-plan/). At the end of it is a [list of the main components](complete-plan/#list-of-main-components) aboard.

@@ -13,10 +13,12 @@ description: "Prosjektplan for maskinrommet, fra restaurering til drift som muse
 Dette er prosjektplanen for restaureringen av maskinrommet på KNM Skrei. Den er et arbeidsdokument: innhold, prioriteringer og åpne punkter blir revidert etter hvert som kartlegging, reparasjoner og prøvedrift skrider frem.
 {{% /alert %}}
 
-Skrei er en motortorpedobåt i Tjeld-klassen. Fra maskinrom og restaurering til drift som museumsfartøy. Prosjektplanen er delt i tre deler:
+Skrei (P380) er en motortorpedobåt i Tjeld-klassen, bygget av A/S Westermoen Båtbyggeri og Mek Verksted i Mandal og levert 14. januar 1966. Hun ligger i dag på land i flyhangaren på Karljohansvern.
+
+Målet er at Skrei kan seile som museumsfartøy, med Napier Deltic-hovedmotorer og alt annet originalt utstyr ombord som er bevart. Prosjektplanen følger maskinrommet fra kartlegging og restaurering til drift, og er delt i tre deler:
 
 - [Del 1: Start og fakta](del-1/): hovedmotorer, kraftoverføring, hjelpeaggregater og strømsystem.
 - [Del 2: Omfang](del-2/): restaureringsprosjektet og driften når Skrei er sjøklar.
 - [Del 3: Usikkerheter](del-3/): forhold som kan påvirke fremdrift, kostnader og drift.
 
-Den detaljerte planen for maskinrom, instrumentering og skipsteknisk kontrollsystem (STK) står i [Den komplette planen](komplett-plan/).
+Den detaljerte planen for maskinrom, instrumentering og skipsteknisk kontrollsystem (STK) står i [Den komplette planen](komplett-plan/). Bakerst i den står en [liste over hovedkomponentene](komplett-plan/#liste-hovedkomponenter) om bord.
