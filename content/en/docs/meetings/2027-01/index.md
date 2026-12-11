@@ -27,7 +27,7 @@ description: "Foreløpig agenda og deltakere for neste møte i Horten, 27. eller
    4. Det praktiske rundt besøket (reise, deltakere, program)
 4. Hjelpemotorer til Mandal
    1. Med eller uten generatorer
-   2. Planlegge demontering av oljereservoaret (først)
+   2. Planlegge demontering av den felles smøreoljetanken for motor og gir (først). Se [innspill fra Reidar Gulbrå](../2026-12-10/innspill/)
    3. Planlegge løft av hjelpemotorene (Nordic Crane, ca. én ukes varsel, april/mai), samordnet med løft av maskinluken
    4. Maskinluken: settes den på igjen etter løftet?
    5. Demontering og overhaling av trykkluftkompressorene
