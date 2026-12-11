@@ -1,14 +1,14 @@
 ---
-title: "Neste møte, Horten, 27. eller 28. januar 2027"
-linkTitle: "Januar 2027 (NO, agenda)"
+title: "Neste møte, KNM Narvik, 28. januar 2027"
+linkTitle: "28. januar 2027 (NO, agenda)"
 weight: 5
-description: "Foreløpig agenda og deltakere for neste møte i Horten, 27. eller 28. januar 2027."
+description: "Foreløpig agenda og deltakere for neste møte i aktre messe på KNM Narvik, torsdag 28. januar 2027."
 ---
 
 | | |
 |---|---|
-| **Dato** | 27. eller 28. januar 2027 (avklares) |
-| **Sted** | Horten, møterom med skjerm (Bent Smørsteen forespørres) |
+| **Dato** | Torsdag 28. januar 2027, kl. 12:00–15:00 |
+| **Sted** | KNM Narvik, aktre messe |
 | **Fra Mandal** | Paul Storholt, Rolf Bay Olsen, Ole Berge |
 | **Fra Horten** | Bent Smørsteen, Bent Moskvil, Reidar Gullbrå, Leif Rune Olsen, Thomas Evensen |
 
