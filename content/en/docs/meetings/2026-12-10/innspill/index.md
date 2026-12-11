@@ -17,7 +17,7 @@ Innspill sendt etter [møtet og befaringen 10. desember 2026](../).
 * **England-turen:** fly, hotell og leiebil bestilles i andre uke av januar 2027.
 * **Neste møte:** både 27. og 28. januar 2027 passer.
 
-## Reidar Gulbrå: ny kunnskap fra håndboka for Tjeld-klassen
+## Reidar Gullbrå: ny kunnskap fra håndboka for Tjeld-klassen
 
 Etter samtalene om bord leste Reidar håndboka for Tjeld-klassen på nytt. Den bekrefter flere av antakelsene fra befaringen:
 

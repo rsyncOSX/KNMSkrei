@@ -10,7 +10,7 @@ description: "Oppsummering av møte og befaring om bord på KNM Narvik og KNM Sk
 |---|---|
 | **Dato** | Torsdag 10. desember 2026, kl. 13:00–16:00 |
 | **Sted** | KNM Narvik og KNM Skrei |
-| **Til stede** | Bent Smørsteen, Reidar Gulbrå, Bent Moskvil, Thomas E |
+| **Til stede** | Bent Smørsteen, Reidar Gullbrå, Bent Moskvil, Thomas E |
 | **Kopi** | Leif Rune Olsen, Paul Storholt (Mandal) |
 
 Det er svært betryggende for maskinprosjektet på KNM Skrei at flere med samme interesse og bakgrunn er med og tenker sammen. Befaringen om bord ga også mer kunnskap om Skrei.
