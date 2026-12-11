@@ -8,7 +8,7 @@ description: "Foreløpig agenda og deltakere for neste møte i Horten, 27. eller
 | | |
 |---|---|
 | **Dato** | 27. eller 28. januar 2027 (avklares) |
-| **Sted** | Horten (avklares) |
+| **Sted** | Horten, møterom med skjerm (Bent Smørsteen forespørres) |
 | **Fra Mandal** | Paul Storholt, Rolf Bay Olsen, Ole Berge |
 | **Fra Horten** | Bent Smørsteen, Bent Moskvil, Reidar Gulbrå, Leif Rune Olsen, Thomas Evensen |
 
@@ -28,7 +28,7 @@ description: "Foreløpig agenda og deltakere for neste møte i Horten, 27. eller
 4. Hjelpemotorer til Mandal
    1. Med eller uten generatorer
    2. Planlegge demontering av oljereservoaret (først)
-   3. Planlegge løft av hjelpemotorene (kranbil, tidspunkt april/mai)
+   3. Planlegge løft av hjelpemotorene (Nordic Crane, ca. én ukes varsel, april/mai), samordnet med løft av maskinluken
    4. Maskinluken: settes den på igjen etter løftet?
    5. Demontering og overhaling av trykkluftkompressorene
 5. Hovedmotorer
@@ -37,7 +37,7 @@ description: "Foreløpig agenda og deltakere for neste møte i Horten, 27. eller
    3. Løfteåk for hovedmotor
    4. Stativ for hovedmotor
 6. Engelsviken slipp
-   1. Status etter befaringen, og hva de tenker om innsatsen
+   1. Status etter befaringen 7. januar 2027, og hva de tenker om innsatsen
 7. Etablering av motorverksted på MMU
    1. Er det mulig?
    2. Foreløpig verksted i Hangar B
