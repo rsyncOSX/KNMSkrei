@@ -24,9 +24,9 @@ Det er svært betryggende for maskinprosjektet på KNM Skrei at flere med samme 
 2. Bent Smørsteen leverer manualene til kopiering: tre papirkopier av hver manual og PDF av alle.
 3. PDF-ene sendes til Thomas E, som digitaliserer alle manualene på samme måte som [T18-37K-manualen](/docs/t18_37k/), og sender ut lenke når det er gjort.
 
-## Neste møte
+## Neste møte torsdag 28 januar 2027
 
-Vi tar sikte på å møtes igjen en dag i siste uke av januar 2027, hjemme hos Thomas E eller på RS Noatun hvis vi får låne et møterom der. Forslag til dag og tid sendes før jul.
+Neste møte er torsdag 28 januar 2027, kl 12:00 - 15:00, aktre messe KNM Narvik.
 
 ## Hovedmotorer
 
