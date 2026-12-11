@@ -22,3 +22,20 @@ Målet er at Skrei kan seile som museumsfartøy, med Napier Deltic-hovedmotorer 
 - [Del 3: Usikkerheter](del-3/): forhold som kan påvirke fremdrift, kostnader og drift.
 
 Den detaljerte planen for maskinrom, instrumentering og skipsteknisk kontrollsystem (STK) står i [Den komplette planen](komplett-plan/). Bakerst i den står en [liste over hovedkomponentene](komplett-plan/#liste-hovedkomponenter) om bord.
+
+## Deltakere
+
+Deltakerne i prosjektet for maskin- og elektrodetaljen (5. detaljen):
+
+**Horten**
+
+- Thomas Evensen
+- Reidar Gullbrå
+- Bent Moskvil
+- Leif Rune Olsen
+
+**Mandal**
+
+- Ole Berge
+- Rolf Bay Olsen
+- Paul Storholt
