@@ -45,6 +45,9 @@ description: "Foreløpig agenda og deltakere for neste møte i aktre messe på K
    1. Skrogarbeider
    2. Asbestsanering
    3. Andre planlagte aktiviteter
-9. Ansvar og frister fram mot neste møte
-10. Neste møte
-11. Eventuelt
+9. Fotografering og merking
+    1. Når arbeid med demontering ombord begynner må utstyr fotograferes og merkes
+    2. Plan og system for overnevnte, tanker om systematisk og gjennomførbart foto- og merkesystem
+10. Ansvar og frister fram mot neste møte
+11. Neste møte
+12. Eventuelt
