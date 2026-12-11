@@ -29,13 +29,13 @@ Deltakerne i prosjektet for maskin- og elektrodetaljen (5. detaljen):
 
 **Horten**
 
-- Thomas Evensen
 - Reidar Gullbrå
 - Bent Moskvil
-- Leif Rune Olsen
+- Leif Rune Olsen (elektro)
+- Thomas Evensen (prosjektkoordinator)
 
 **Mandal**
 
-- Ole Berge
+- Ole Berge (elektro)
 - Rolf Bay Olsen
 - Paul Storholt
