@@ -1,7 +1,7 @@
 ---
 title: "KNM Skrei – maskinrommet"
 linkTitle: "Restaureringsprosjekt (NO)"
-weight: 11
+weight: 1
 description: "Prosjektplan for maskinrommet, fra restaurering til drift som museumsfartøy. Et arbeidsdokument på norsk."
 ---
 
