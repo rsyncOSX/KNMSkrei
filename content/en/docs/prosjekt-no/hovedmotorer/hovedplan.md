@@ -109,7 +109,6 @@ Hele veien dokumenterer vi arbeidet med bilder og notater, slik at vi har det ti
 ## Åpne punkter
 
 - Status for reservemotoren på MMU.
-- Deler og verktøy fra Sverre (Svela).
 - Eksakt motorvekt, løftepunkter, løfteåk og løfteløsning (mobilkran).
 - Verksted for sjekk og overhaling.
 - Om og hvordan motorene kan prøvekjøres på land.
