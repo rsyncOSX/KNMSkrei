@@ -13,7 +13,7 @@ Working draft for review. The information in the plan is marked according to how
 
 **Companion document:** *Survey form for inspections*, containing the open points from section 13.2.
 
-The plan summarises and extends [Part 1]({{< relref "/docs/project/part-1/_index.md" >}}), [Part 2]({{< relref "/docs/project/part-2/_index.md" >}}) and [Part 3]({{< relref "/docs/project/part-3/_index.md" >}}) of the restoration project.
+The plan summarises and extends [Part 1]({{< relref "/docs/project/presentation/part-1/_index.md" >}}), [Part 2]({{< relref "/docs/project/presentation/part-2/_index.md" >}}) and [Part 3]({{< relref "/docs/project/presentation/part-3/_index.md" >}}) of the restoration project.
 
 ## 1. About the plan
 
@@ -733,7 +733,7 @@ The answers may change the work scope and budget significantly, and should there
 
 | Source | Content | Used for |
 | :--- | :--- | :--- |
-| *KNM Skrei – the engine room* (presentation; see [Part 1]({{< relref "/docs/project/part-1/_index.md" >}}) to [Part 3]({{< relref "/docs/project/part-3/_index.md" >}})) | Course notes and handbook T18-37K (Dec. 1967), rating, gear ratio, injection, starting air, intervals | Sections 2, 7, 10–12 |
+| *KNM Skrei – the engine room* (presentation; see [Part 1]({{< relref "/docs/project/presentation/part-1/_index.md" >}}) to [Part 3]({{< relref "/docs/project/presentation/part-3/_index.md" >}})) | Course notes and handbook T18-37K (Dec. 1967), rating, gear ratio, injection, starting air, intervals | Sections 2, 7, 10–12 |
 | Deltic handbook, art. 1.5, figs. 1.8–1.9, chap. 15 | Crankshaft phasing and port timing | Section 2.2 |
 | *Ship technical control system (STK)* (presentation) | STK concept, methods, architecture, signal list, phases | Section 8 |
 | *Electrical installation* (presentation; see [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}})) | Power system, batteries, starter motors | Sections 2.4, 7.6 |

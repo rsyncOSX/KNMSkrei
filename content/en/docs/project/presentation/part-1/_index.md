@@ -2,8 +2,28 @@
 title: "Part 1: Background and facts"
 linkTitle: "Part 1"
 weight: 10
-description: "Main engines, power transmission, auxiliary sets and electrical system."
+description: "Project resources, main engines, power transmission, auxiliary sets and electrical system."
+aliases:
+  - /docs/project/part-1/
 ---
+
+## Project resources
+
+**People.** The engine and electrical detail (the 5th detail) has participants in Horten and Mandal:
+
+- **Horten:** Reidar Gullbrå, Bent Moskvil, Leif Rune Olsen (electrical) and Thomas Evensen (project coordinator).
+- **Mandal:** Ole Berge (electrical), Rolf Bay Olsen and Paul Storholt.
+
+**Spare engine.** The project has one spare engine, a Napier Deltic kept at the Royal Norwegian Navy Museum (Marinemuseet, MMU). It is made ready and goes in first, when the first main engine is lifted out. See the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian).
+
+**Documentation.** The manuals are being copied and digitised, in the same way as the [T18-37K manual](/docs/t18_37k/).
+
+**Specialist communities and cooperation.**
+
+- Isegran fartøyvernsenter (vessel conservation centre): asbestos removal and new insulation mats.
+- Deltic communities in the United Kingdom: visit to England on 4–7 March 2027 for competence and experience.
+
+**To be clarified.** An engine workshop (possibly at MMU, for now in Hangar B), the lifting solution and lifting beam for the main engines, and whether the engines can be test-started ashore.
 
 ## Two Napier Deltic T18-37K engines
 
@@ -21,6 +41,8 @@ Both are liquid-cooled two-stroke diesel engines with a mechanically assisted tu
 *Port main engine.*
 
 Power is given in British brake horsepower (bhp) in the course notes of December 1967. One photographed gearbox casing plate shows T18-37K and serial number 534. Clarify its location, the engine’s own serial number and which modifications apply. Record the second engine separately. See [Main engines]({{< relref "/docs/main-engines/_index.md" >}}).
+
+Both main engines are to be lifted out, with no condition check aboard, and all work on them is done ashore. See the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian).
 
 ## From Napier Deltic to propeller shaft
 
@@ -73,7 +95,7 @@ Details are on the [Electrical installation]({{< relref "/docs/electrical-instal
 
 *HANSA generator nameplate.*
 
-The belt-driven unit may be a compressor. Its identity and function are to be established from its nameplate and connections. Starting air for the auxiliary engines is covered under [Starting air and start-up]({{< relref "/docs/project/part-2/_index.md#starting-air-and-start-up" >}}) in Part 2.
+The belt-driven unit may be a compressor. Its identity and function are to be established from its nameplate and connections. Starting air for the auxiliary engines is covered under [Starting air and start-up]({{< relref "/docs/project/presentation/part-2/_index.md#starting-air-and-start-up" >}}) in Part 2.
 
 The generator plate also shows 34.1 A and a power factor of 0.8, corresponding to 20.8 kW at the stated power factor. Record the rating data for each set.
 

@@ -101,7 +101,7 @@ The same source mentions an **18° V-drive**, but places that statement beneath 
 
 ## Records to complete for each engine
 
-The main engines use compressed-air starting, as confirmed by the project contributor on 3 November 2026. Verify each engine’s air supply, starting equipment and controls using the [starting-air notes]({{< relref "/docs/project/part-2/_index.md" >}}#starting-air-and-start-up); the installed starting arrangement and operating limits remain to be documented.
+The main engines use compressed-air starting, as confirmed by the project contributor on 3 November 2026. Verify each engine’s air supply, starting equipment and controls using the [starting-air notes]({{< relref "/docs/project/presentation/part-2/_index.md" >}}#starting-air-and-start-up); the installed starting arrangement and operating limits remain to be documented.
 
 - Photograph the engine identification, main gear casing plate and all modification or overhaul plates; record port or starboard location.
 - Confirm the complete engine number, build date, configuration and the identity of major replaceable assemblies.
@@ -109,4 +109,4 @@ The main engines use compressed-air starting, as confirmed by the project contri
 - Establish the last running date, total hours, hours since major overhaul, preservation history and previous damage or repairs.
 - Record condition findings and outstanding work separately for each engine.
 
-Inspection and recommissioning work will follow the [restoration project scope]({{< relref "/docs/project/part-2/_index.md" >}}). These identification records do not establish the engines’ present serviceability.
+Inspection and recommissioning work will follow the [restoration project scope]({{< relref "/docs/project/presentation/part-2/_index.md" >}}). These identification records do not establish the engines’ present serviceability.

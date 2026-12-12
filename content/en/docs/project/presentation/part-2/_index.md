@@ -3,12 +3,14 @@ title: "Part 2: Scope"
 linkTitle: "Part 2"
 weight: 20
 description: "The restoration project and operation once Skrei is ready for sea."
+aliases:
+  - /docs/project/part-2/
 ---
 
 ## Restoration: survey first
 
 - **Survey** condition and history before the work scope and resource needs are defined.
-- **Safety first:** no turning, pressurising or energising before the survey. Asbestos samples before any work on insulation, gaskets and switchboards.
+- **Safety first:** no turning, pressurising or energising before the survey. The main engines are not turned aboard. Asbestos samples before any work on insulation, gaskets and switchboards.
 - **The main engines are lifted out.** Both main engines are lifted out, with no condition check aboard. All work on the main engines is done ashore. See the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian).
 - **A work plan for each system** with responsibilities, specialists, parts and acceptance criteria, coordinated with hull, deck and docking work.
 
@@ -28,11 +30,11 @@ Each phase has requirements that must be met before the next phase starts. The S
 
 | Phase | Engine room and electrical installation | STK | Requirements before the next phase |
 |---|---|---|---|
-| 0. Preparation | Documentation, lifting assessment, dehumidification, photography and labelling | – | Documentation collected, lifting assessed |
-| 1. Survey | Borescope, oil samples, asbestos samples, insulation testing | All instruments and sensors surveyed | Condition report for each system |
+| 0. Preparation | Documentation, lifting plan for the main engines, dehumidification, photography and labelling | – | Documentation collected, lifting plan ready |
+| 1. Survey | Borescope and oil samples (main engines in the workshop), asbestos samples, insulation testing | All instruments and sensors surveyed | Condition report for each system |
 | 2. Clarification and plan | Scope: aboard or ashore (main engines always ashore), overhaul or repair | Concept agreed with the heritage authority | Approved plan and budget |
 | 3. Dismantling and lifting | Components to the workshop, empty space inspected | Prototype on the bench | Components ashore |
-| 4. Overhaul | Overhaul and bench testing | Bench test | Components approved |
+| 4. Overhaul | Overhaul and bench testing; test start of the main engines ashore, if possible | Bench test | Components approved |
 | 5. Installation | Reinstallation, shaft-line alignment after launching | Installation, one engine at a time | Insulation test approved |
 | 6. Commissioning | Step-by-step commissioning and sea trial | Logging from the first start-up | Trial report and operating card |
 
@@ -78,7 +80,7 @@ Roles, external contacts and 14 questions on regulations (R1–R14) are in [The 
 - **Preparation:** inspection, cleaning and pressure testing of the cooling system and starting air.
 - **Pre-lubrication and barring:** the engine is turned by hand with full oil circulation.
 - **Motoring:** the engine is turned on starting air without fuel; pressures and leaks are checked.
-- **First start:** a short idle at the quay while pressures and temperatures are monitored.
+- **First start:** a short idle at the quay while pressures and temperatures are monitored. The main engines cannot be run aboard while Skrei is on the slipway; they are test-started ashore before going aboard, if possible.
 - **Loading:** load is increased gradually, first at the quay and then on a trial run.
 
 ## Main engine and key components
@@ -102,7 +104,7 @@ Roles, external contacts and 14 questions on regulations (R1–R14) are in [The 
 - **Fuel:** circulation, filtration and priming.
 - **Injection:** one injection pump and injector per cylinder.
 
-Survey the build and condition of each engine. Survey power take-offs, auxiliary drives and the reversing gearbox hydraulics. Document the shaft line and propeller further aft in the records for the installation aboard.
+Survey the build and condition of each engine in the workshop, after it has been lifted out. Survey power take-offs, auxiliary drives and the reversing gearbox hydraulics. Document the shaft line and propeller further aft in the records for the installation aboard.
 
 Lubrication also includes pressure reduction and oil distribution to the engine, turbo-blower, phasing gears and reversing gearbox. Follow the lubrication, cooling and fuel systems through pumps, filters, valves, consumers and returns. Link the engine’s system description to the tanks, pipes and valves aboard.
 
@@ -177,9 +179,11 @@ The intervals are selected historical service points, not complete checklists. A
 
 ### Spare engines
 
-- Assess the need for **one or two spare engines** based on condition, parts availability and the consequences of a breakdown.
+- **One spare engine today.** It is kept at the Royal Norwegian Navy Museum (MMU), is made ready in the workshop and goes in first.
+- **After the exchange,** one overhauled engine remains ashore as the spare engine.
+- **Two spare engines in the long run.** Once Skrei is afloat, work starts on finding another (old) Deltic, so that two freshly overhauled engines are kept ashore.
 - Check build standard, compatibility and condition before any acquisition.
-- Clarify workshop, storage and whether overhaul can take place ashore independently of the sailing season.
+- Clarify workshop and storage, and whether overhaul can take place ashore independently of the sailing season.
 
 Keep a shared list of part numbers, stock, storage location and responsibility for replenishment. Use condition findings and the work plan to set priorities.
 
