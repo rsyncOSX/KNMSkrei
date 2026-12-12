@@ -5,7 +5,7 @@ weight: 20
 description: "Restaurering og bytte av de to Napier Deltic-hovedmotorene på KNM Skrei."
 ---
 
-Denne seksjonen samler planer og dokumentasjon for hovedmotorene, to Napier Deltic T18-37K. Utgangspunktet er [hovedplanen for restaurering og bytte](hovedplan/), som de andre dokumentene i prosjektet viser til.
+Denne seksjonen samler planer og dokumentasjon for hovedmotorene, to Napier Deltic T18-37K. Andre dokumenter i prosjektet viser til hovedplanen for alt som gjelder hovedmotorene.
 
 - [Hovedplan for restaurering og bytte av hovedmotorer](hovedplan/)
 

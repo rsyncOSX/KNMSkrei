@@ -10,7 +10,7 @@ aliases:
 ## Restaurering: kartlegging først
 
 - **Kartlegg** tilstand og historikk før arbeidsomfang og ressursbehov fastsettes.
-- **Sikkerhet først:** ingen dreiing, trykksetting eller spenning før kartleggingen. Hovedmotorene dreies ikke om bord. Asbestprøver før arbeid på isolasjon, pakninger og tavler.
+- **Sikkerhet først:** ingen dreiing, trykksetting eller spenning før kartleggingen. Asbestprøver før arbeid på isolasjon, pakninger og tavler.
 - **Hovedmotorene løftes ut.** Begge hovedmotorene løftes ut, uten statussjekk om bord. Alt arbeid på hovedmotorene gjøres på land. Se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}).
 - **Arbeidsplan per system** med ansvar, fagfolk, deler og godkjenningskriterier, samordnet med skrog-, dekks- og dokkarbeid.
 
@@ -32,13 +32,11 @@ Hver fase har krav som må være oppfylt før neste fase starter. STK bygges par
 |---|---|---|---|
 | 0. Forarbeid | Dokumentasjon, løfteplan for hovedmotorene, avfukting, foto og merking | – | Dokumentasjon samlet, løfteplan klar |
 | 1. Kartlegging | Boroskop og oljeprøver (hovedmotorene på verksted), asbestprøver, isolasjonsmåling | Alle instrumenter og givere kartlagt | Tilstandsrapport per system |
-| 2. Avklaring og plan | Omfang: om bord eller på land (hovedmotorene alltid på land), overhaling eller reparasjon | Konsept avklart med vernemyndighet | Godkjent plan og budsjett |
+| 2. Avklaring og plan | Omfang: om bord eller på land, overhaling eller reparasjon | Konsept avklart med vernemyndighet | Godkjent plan og budsjett |
 | 3. Demontering og løft | Komponenter til verksted, tomt rom inspiseres | Prototyp på benk | Komponenter i land |
-| 4. Overhaling | Overhaling og benketesting; prøvestart av hovedmotorene på land, hvis mulig | Benktest | Komponenter godkjent |
+| 4. Overhaling | Overhaling og benketesting | Benktest | Komponenter godkjent |
 | 5. Montering | Gjeninstallasjon, oppretting av aksellinjen etter sjøsetting | Installasjon, én motor av gangen | Isolasjonsmåling godkjent |
 | 6. Igangkjøring | Trinnvis igangkjøring og prøvetur | Logging fra første oppstart | Prøveprotokoll og driftskort |
-
-Hovedmotorene følger en egen plan: de løftes ut uten statussjekk om bord, og kartlegging, overhaling og prøvestart gjøres på land. Se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}).
 
 Prosjekteier godkjenner at kravene for hver fase er oppfylt, etter innstilling fra maskinsjef. Fasene er beskrevet i [Den komplette planen]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}), §5.
 
@@ -64,7 +62,7 @@ Dokumentasjon: Avklar hvilke dokumenter som trengs om bord og ved verkstedene, o
 
 - **Roller:** prosjekteier, prosjektleder, maskinsjef, elektroansvarlig, STK-ansvarlig, dokumentansvarlig og HMS-ansvarlig.
 - **Eksterne fagfolk:** Napier Deltic, marin elektro, instrumentverksted, løft, asbest og kontroll av trykkbeholdere.
-- **Styring:** prosjekteier godkjenner fasekravene. Endringer og avvik loggføres.
+- **Styring:** endringer og avvik loggføres.
 - **Frivillige:** opplæring før selvstendig arbeid.
 
 ### Regelverk og vernestatus
@@ -80,7 +78,7 @@ Roller, eksterne kontakter og 14 spørsmål om regelverk (R1–R14) står i [Den
 - **Forberedelse:** inspeksjon, rengjøring og trykktest av kjølesystem og startluft.
 - **Forsmøring og dreiing:** motoren dreies for hånd med full oljesirkulasjon.
 - **Motoring:** motoren dreies med startluft uten drivstoff; trykk og lekkasjer kontrolleres.
-- **Første start:** kort tomgang ved kai med overvåking av trykk og temperaturer. Hovedmotorene kan ikke prøvekjøres om bord mens Skrei står på slipp; de prøvestartes på land før de settes om bord, hvis det er mulig.
+- **Første start:** kort tomgang ved kai med overvåking av trykk og temperaturer.
 - **Belastning:** gradvis økt last, først ved kai og deretter på prøvetur.
 
 ## Hovedmotor og sentrale komponenter
@@ -104,7 +102,7 @@ Roller, eksterne kontakter og 14 spørsmål om regelverk (R1–R14) står i [Den
 - **Drivstoff:** sirkulasjon, filtrering og priming.
 - **Innsprøytning:** én innsprøytningspumpe og dyse per sylinder.
 
-Kartlegg utførelse og tilstand for hver motor på verksted, etter at den er løftet ut. Kartlegg kraftuttak, hjelpedrifter og reverseringsgirets hydraulikk. Dokumenter aksellinjen og propellen videre akterover i underlaget for installasjonen om bord.
+Kartlegg utførelse og tilstand for hver motor. Kartlegg kraftuttak, hjelpedrifter og reverseringsgirets hydraulikk. Dokumenter aksellinjen og propellen videre akterover i underlaget for installasjonen om bord.
 
 Smøringen omfatter også trykkreduksjon og oljefordeling til motor, turboblåser, fasingsgir og reverseringsgir. Følg smøre-, kjøle- og drivstoffsystemene gjennom pumper, filtre, ventiler, forbrukere og retur. Knytt motorens systembeskrivelse til tanker, rør og ventiler om bord.
 
@@ -114,7 +112,6 @@ Smøringen omfatter også trykkreduksjon og oljefordeling til motor, turboblåse
 - **Startluftanlegg:** kartlegg luftveiene fra kompressorer og beholdere til hver forbruker.
 - **Kapasitet og trykk:** registrer beholdervolum, arbeidstrykk, trykkgrenser og sikkerhetsventiler.
 - **Åpne punkter:** 30 bar er en foreløpig antakelse og må bekreftes før prøving eller drift. Starter hjelpemotorene med trykkluft eller 24 V startmotor? Kildene spriker. Krav til sertifisering av trykkbeholdere avklares.
-- **Betjening og vern:** turtallsregulator, girbetjening, stoppmekanisme og startsperrer.
 
 Startluft: Registrer kompressordrift og reserveforsyning. Et sentralt spørsmål er hvordan luftforsyningen bygges opp fra tomme beholdere, slik at det første hjelpeaggregatet kan startes.
 
@@ -134,7 +131,7 @@ Detaljer i [den komplette planen, §8]({{< relref "/docs/prosjekt-no/komplett-pl
 
 *Motorinstrumenter: turtall, trykk og temperaturer.*
 
-Maskinvakten må kunne lese av smøretrykk, kjøletemperatur, girtrykk, aksellager, startluft og elektrisk belastning. Målepunktene skal knyttes til driftskortet og de godkjente grenseverdiene. Før inn endringer i utstyrsregisteret og på tegningene.
+Målepunktene skal knyttes til [driftskortet](#driftskort) og de godkjente grenseverdiene. Før inn endringer i utstyrsregisteret og på tegningene.
 
 ## Strøm: hovedtavle og overvåking
 
@@ -175,19 +172,17 @@ Intervallene er utvalgte historiske servicepunkter, ikke komplette sjekklister. 
 
 - Skill mellom verktøy om bord og utstyr til verkstedarbeid på land. Kartlegg spesialverktøy og løfteutstyr.
 - Avklar hva som skal finnes i **Horten og Mandal**, og hva som kan deles.
-- Prioriter deler etter hvor kritiske de er og hvor lang leveringstid de har. Før én felles oversikt.
+- Prioriter deler etter hvor kritiske de er og hvor lang leveringstid de har.
 
 ### Reservemotorer
 
-- **Én reservemotor i dag.** Den står på Marinemuseet (MMU), gjøres klar på verksted og settes inn først.
+- **Én reservemotor i dag.** Den står på Marinemuseet (MMU), gjøres klar på verksted og settes inn først. Se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}).
 - **Etter byttet** blir én overhalt motor stående som reservemotor på land.
 - **På sikt to reservemotorer.** Når Skrei er sjøsatt, begynner arbeidet med å skaffe en ny (gammel) Deltic, slik at det står to nyoverhalte motorer på land.
 - Kontroller utførelse, kompatibilitet og tilstand før en eventuell anskaffelse.
 - Avklar verksted og lagring, og om overhaling kan skje på land uavhengig av seilingssesongen.
 
 Felles oversikt over delenumre, beholdning, lagersted og ansvar for etterfylling. Bruk tilstandsfunn og arbeidsplan til å prioritere.
-
-Begge hovedmotorene byttes etter [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}): reservemotoren fra Marinemuseet settes inn først, og motorene som løftes ut, overhales på land.
 
 ## Kontroll og prøvedrift
 
@@ -213,7 +208,7 @@ Registrer kritisk utstyr, reservedeler, vedlikeholdsfrister og åpne avvik.
 
 Dette er et grunnlag for fartøyets egne sjekklister, ikke en startprosedyre for Napier Deltic-motorene. Rekkefølge, ventiloppsett, måleverdier og tiltak skal hentes fra verifiserte håndbøker og anlegget om bord. Skreis sertifikater, driftsvilkår og sikkerhetsstyring avgjør hvilke operasjoner som kan gjennomføres.
 
-Frivillige skal få praktisk opplæring og øvelse før selvstendig vakt. Dokumenter hvem som kan betjene hvert anlegg. Historiske ytelser er ikke dokumentasjon på dagens driftsgrenser. Avklar også hvilke krav som gjelder for den faktiske museumsdriften; bevaringsstatus alene er ikke en seilingstillatelse.
+Dokumenter hvem som kan betjene hvert anlegg. Historiske ytelser er ikke dokumentasjon på dagens driftsgrenser. Avklar også hvilke krav som gjelder for den faktiske museumsdriften; bevaringsstatus alene er ikke en seilingstillatelse.
 
 ## Driftskort, fart og belastning
 

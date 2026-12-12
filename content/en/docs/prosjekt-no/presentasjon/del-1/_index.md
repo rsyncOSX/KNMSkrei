@@ -9,14 +9,9 @@ aliases:
 
 ## Ressurser i prosjektet
 
-**Folk.** Maskin- og elektrodetaljen (5. detaljen) har deltakere i Horten og Mandal:
+**Folk.** Maskin- og elektrodetaljen (5. detaljen) har deltakere i Horten og Mandal. Se [Deltakere](../../#deltakere) på oversiktssiden.
 
-- **Horten:** Reidar Gullbrå, Bent Moskvil, Leif Rune Olsen (elektro) og Thomas Evensen (prosjektkoordinator).
-- **Mandal:** Ole Berge (elektro), Rolf Bay Olsen og Paul Storholt.
-
-Se også [Deltakere](../../#deltakere) på oversiktssiden.
-
-**Reservemotor.** Prosjektet har én reservemotor, en Napier Deltic som står på Marinemuseet (MMU). Den gjøres klar og settes inn først, når den første hovedmotoren løftes ut. Se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}).
+**Reservemotor.** Prosjektet har én reservemotor, en Napier Deltic som står på Marinemuseet (MMU).
 
 **Dokumentasjon.** Manualene kopieres og digitaliseres, på samme måte som [T18-37K-manualen](/docs/t18_37k/).
 
@@ -24,8 +19,6 @@ Se også [Deltakere](../../#deltakere) på oversiktssiden.
 
 - Isegran fartøyvernsenter: asbestsanering og nye isolasjonsmatter.
 - Deltic-miljøer i Storbritannia: besøk i England 4.–7. mars 2027 for kompetanse og erfaringer.
-
-**Under avklaring.** Motorverksted (mulig verksted på MMU, foreløpig i Hangar B), løfteløsning og løfteåk for hovedmotorene, og om motorene kan prøvestartes på land.
 
 ## To Napier Deltic T18-37K
 
@@ -43,8 +36,6 @@ Begge er væskekjølte totaktsdieselmotorer med mekanisk assistert turboblåser 
 *Babord hovedmotor.*
 
 Effekten er oppgitt i britiske brake horsepower (bhp) i kursnotatene fra desember 1967. Ett fotografert girhusskilt viser T18-37K og serienummer 534. Avklar plassering, motorens eget serienummer og hvilke modifikasjoner som gjelder. Registrer den andre motoren separat.
-
-Begge hovedmotorene skal løftes ut, uten statussjekk om bord, og alt arbeid på dem gjøres på land. Se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}).
 
 ## Fra Napier Deltic til propellaksel
 
@@ -99,6 +90,6 @@ Detaljer på siden [Electrical installation]({{< relref "/docs/electrical-instal
 
 Den reimdrevne enheten kan være en kompressor. Identitet og funksjon avklares ut fra merkeskilt og tilkoblinger. Startluft for hjelpemotorene er omtalt under «Startluft og oppstart» i [del 2]({{< relref "/docs/prosjekt-no/presentasjon/del-2/_index.md#startluft-og-oppstart" >}}).
 
-Generatorskiltet viser også 34,1 A og effektfaktor 0,8, tilsvarende 20,8 kW ved oppgitt effektfaktor. Registrer merkedata for hvert aggregat.
+Generatorskiltet viser også 34,1 A og effektfaktor 0,8, tilsvarende 20,8 kW ved oppgitt effektfaktor. Avviket mot 27,5 kVA i håndboken avklares, og merkedata registreres for hvert aggregat.
 
-Håndboken beskriver to generatorer, hovedtavle, transformatorer, likeretter og 24 V batteri. Den oppgir to 12 V batterier i serie, 200 Ah, og 24 V startmotorer for hjelpemotorene. Dette er historiske installasjonsdata, ikke bekreftelse på alle komponentene som står om bord i dag. Det ene avfotograferte merkeskiltet viser 26 kVA, mens håndboken oppgir 27,5 kVA. Forskjellen må avklares per aggregat.
+Håndboken oppgir to 12 V batterier i serie, 200 Ah, og 24 V startmotorer for hjelpemotorene. Dette er historiske installasjonsdata, ikke bekreftelse på alle komponentene som står om bord i dag.

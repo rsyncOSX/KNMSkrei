@@ -16,7 +16,7 @@ Arbeidsutkast til gjennomgang. Opplysningene i planen er merket etter hvor sikre
 ## 1. Om planen
 
 ### 1.1 Formål
-Planen beskriver hvordan maskinrommet på KNM Skrei skal kartlegges, restaureres og settes i drift. Den omfatter instrumenteringen og skipsteknisk kontrollsystem (STK). Målet er at Skrei kan seile som museumsfartøy, med Napier Deltic-hovedmotorer og alt annet originalt utstyr ombord som er bevart.
+Planen beskriver hvordan maskinrommet på KNM Skrei skal kartlegges, restaureres og settes i drift. Den omfatter instrumenteringen og skipsteknisk kontrollsystem (STK).
 
 ### 1.2 Omfang
 * **Maskinrommet:** to Napier Deltic T18-37K hovedmotorer, gir og V-drev, aksellinjer og propeller.
@@ -116,7 +116,7 @@ Se Vedlegg B for kildeliste.
 ## 4. Sikkerhet før arbeidet starter
 
 ### 4.1 Maskineri
-* **Ikke dreie hovedmotorene om bord.** Motorene løftes ut uten statussjekk om bord. På verksted dreies de først når tilstanden er undersøkt med boroskop, oljen er kontrollert og en dreieprosedyre er fastsatt. En fastsatt Deltic kan få skader på fasingsgiret eller sylinderblokkene hvis den tvinges rundt.
+* **Ikke dreie hovedmotorene om bord.** På verksted dreies de først når tilstanden er undersøkt med boroskop, oljen er kontrollert og en dreieprosedyre er fastsatt. En fastsatt Deltic kan få skader på fasingsgiret eller sylinderblokkene hvis den tvinges rundt.
 * **Ikke trykksett startluftanlegget** før beholdere, rør og sikkerhetsventiler er kontrollert og godkjent.
 * **Ikke løft maskineri** før vekten er kjent og løfteutstyret er godkjent for den (§6.1).
 
@@ -146,20 +146,19 @@ Arbeidet deles i faser. Hver fase har **krav** som må være oppfylt før neste 
 | :--- | :--- | :--- | :--- |
 | **0. Forarbeid** | Dokumentasjon, løfteutstyr, miljøkontroll, foto og merking | – | Dokumentasjon samlet; løftevurdering ferdig; RF stabil |
 | **1. Kartlegging** | Boroskop, oljeprøver, asbestprøver, isolasjonsmåling, utstyrsregister | Kartlegging av alle instrumenter og givere; signalliste fylt ut | Tilstandsrapport per system; signalliste «Kartlagt» |
-| **2. Avklaring og plan** | Arbeidsomfang per system: om bord eller på land (hovedmotorene alltid på land), overhaling eller reparasjon | Avklaring med vernemyndighet; metode per signal; prosjektering | Godkjent arbeidsplan og budsjett; godkjent STK-konsept |
+| **2. Avklaring og plan** | Arbeidsomfang per system: om bord eller på land, overhaling eller reparasjon | Avklaring med vernemyndighet; metode per signal; prosjektering | Godkjent arbeidsplan og budsjett; godkjent STK-konsept |
 | **3. Demontering og løft** | Løft av komponenter som må på land; tomt rom inspiseres | Prototyp på benk | Komponenter i land; rom inspisert |
-| **4. Overhaling** | Overhaling og benketesting på land og om bord (hovedmotorene på land) | Benktest med simulerte givere | Komponenter testet og godkjent |
+| **4. Overhaling** | Overhaling og benketesting på land og om bord | Benktest med simulerte givere | Komponenter testet og godkjent |
 | **5. Montering** | Gjeninstallasjon, oppretting av aksellinjen etter sjøsetting, rør og kabler | Installasjon, én motor av gangen | Mekanisk ferdig; isolasjonsmåling godkjent |
 | **6. Igangkjøring** | Trinnvis igangkjøring (§10) og prøvetur | Kalibrering mot originalinstrumentene; logging fra første start | Prøveprotokoll godkjent; driftskort fastsatt |
 
-Hovedmotorene følger en egen plan: de løftes ut uten statussjekk om bord, og kartlegging, overhaling og prøvestart gjøres på land. Se [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
+Hovedmotorene følger en egen plan (§7.1).
 
 ## 6. Fase 0: Forarbeid og infrastruktur
 
 ### 6.1 Løft og løfteutstyr
-* Tørrvekten av en Napier Deltic er **over 5 tonn**.
 * **Tiltak:**
-  1. Begge hovedmotorene løftes ut, én om gangen, etter [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
+  1. Hovedmotorene (over 5 tonn, §2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
   2. Velg løfteløsning (for eksempel mobilkran), løftevei og løfteåk.
   3. Fastsett eksakt vekt av motoren, girkassen og V-drevet fra Napier-dokumentasjonen.
   4. Lag løfteplan med sertifisert løfteansvarlig.
@@ -265,7 +264,7 @@ Hovedmotorene følger en egen plan: de løftes ut uten statussjekk om bord, og k
 * Prøv varsellamper og alarmer.
 
 ### 7.6 Elektrisk anlegg (det som angår maskinrom og STK)
-* **Generatorer:** rengjør, tørk og isolasjonsmål viklinger; skift lagre; overhal spenningsregulering. Registrer merkedata for hvert aggregat (26 kVA på skiltet mot 27,5 kVA i håndboken).
+* **Generatorer:** rengjør, tørk og isolasjonsmål viklinger; skift lagre; overhal spenningsregulering. Registrer merkedata for hvert aggregat (§2.4).
 * **Hovedtavle:** rengjør (etter asbestprøver), kontroller sikringsholdere, pakkebrytere, samleskinner og klemmer. Reparer og kalibrer volt-, ampere-, kW- og frekvensmålere og synkroniseringsinstrumentet.
 * **Isolasjonsovervåking:** de originale jordvoltmetrene restaureres og brukes. Vurder i tillegg en skjult moderne isolasjonsovervåker (IMD) med signal til STK.
 * **Vern:** kartlegg om dagens sikringer gir forsvarlig vern. Der moderne vern kreves, monteres det skjult bak tavlen.
@@ -290,7 +289,6 @@ STK er et moderne overvåkingssystem som går **parallelt** med den originale in
 4. **Reversibilitet.** Alle inngrep kan fjernes uten varige spor: T-stykker, nye termolommer, klemmer og eksisterende gjennomføringer.
 5. **Skjult montasje.** I/O-moduler på DIN-skinne i eksisterende tavler eller i egne kapslinger. Visning på nettbrett eller avtakbar skjerm. Ingen faste moderne skjermer på bro eller i maskinrom.
 6. **Isolerte nett respekteres.** STK skal ikke jorde 440/220/115 V- eller 24 V-anlegget. Kontroller med de originale jordvoltmetrene før og etter hver tilkobling.
-7. **Avklaring med vernemyndighet** før installasjon.
 
 ### 8.3 Tre tilkoblingsmetoder
 
@@ -523,7 +521,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Felles oversikt over delenumre, beholdning, lagersted og ansvar. Prioriter etter kritikalitet og leveringstid.
 * Mange pakninger og tetninger må trolig lages etter prøver.
 * Skill mellom verktøy om bord og verkstedutstyr på land. Avklar hva som skal finnes i **Horten og Mandal**.
-* Vurder **én eller to reservemotorer** ut fra tilstand, deletilgang og konsekvens av driftsstans. Kontroller utførelse og modifikasjonsstandard mot Skreis motorer (standard IV + C308-312-313-319).
+* Reservemotorer: se [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
 
 ## 13. Risikoer og åpne spørsmål
 
@@ -557,7 +555,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | Uke | Maskin | Elektro, instrumentering og STK |
 | :--- | :--- | :--- |
 | **1** | Avfuktere; registrer skilt og serienumre på begge motorer, girhus og aggregater; start løfteplan for hovedmotorene (eksakt vekt, løfteløsning, løfteåk). | Midlertidig 230 V arbeidsstrøm; LOTO på anlegget; foto og merking av tavler og motorpaneler. |
-| **2** | Oljeprøver fra gir og V-drev. Hovedmotorene kartlegges på verksted etter at de er løftet ut. | Asbestprøver (tavler, eksosisolasjon, himling); start kartlegging av instrumenter (mekanisk/elektrisk) til signallisten. |
+| **2** | Oljeprøver fra gir og V-drev. | Asbestprøver (tavler, eksosisolasjon, himling); start kartlegging av instrumenter (mekanisk/elektrisk) til signallisten. |
 | **3** | Inspiser sjøkister, sjøventiler og eksosføring; kartlegg startluftanlegget. | Isolasjonsmåling av hovedkurser; åpne generatorer for inspeksjon; kontroller batterier og likeretter. |
 | **4** | Gjennomgang av funn; forslag til arbeidsomfang for rørsystemer og hjelpesystemer. | Signallisten «Kartlagt»; første utkast til STK-prosjektering og avklaring med vernemyndighet. |
 
