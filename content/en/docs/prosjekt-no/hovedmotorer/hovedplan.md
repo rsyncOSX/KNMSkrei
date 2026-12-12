@@ -5,6 +5,10 @@ weight: 10
 description: "Overordnet plan for å løfte ut, overhale og bytte de to Napier Deltic-hovedmotorene på KNM Skrei, med reservemotoren fra Marinemuseet."
 ---
 
+{{% alert title="Hovedmotorene løftes ut" color="warning" %}}
+Begge hovedmotorene løftes ut av Skrei. Det gjøres ingen statussjekk av motorene om bord, og alt arbeid på hovedmotorene gjøres på land. Andre dokumenter i prosjektet viser til denne planen for alt som gjelder hovedmotorene.
+{{% /alert %}}
+
 {{% alert title="Arbeidsdokument" color="info" %}}
 Overordnet plan, første utkast desember 2026. Planen er et hovedtema på [møtet i januar 2027](../../../meetings/2027-01/) og blir revidert etter hvert som vi lærer motorene å kjenne.
 {{% /alert %}}
@@ -13,8 +17,9 @@ Overordnet plan, første utkast desember 2026. Planen er et hovedtema på [møte
 
 - **Én reservemotor.** Prosjektet har bare én reservemotor, og den står på Marinemuseet (MMU). Vi ønsker to, men må klare oss med én hvis det ikke går å skaffe flere.
 - **Traverskranen i hangaren kan ikke brukes.** Kranen står i hangaren, men kan ikke brukes til løft i prosjektet. Alle løft må gjøres med annet løfteutstyr, for eksempel mobilkran.
-- **Begge motorene om bord må ut.** Det er mye arbeid på rørsystemene i maskinrommet, og det krever trolig at motorene løftes ut.
+- **Begge motorene om bord løftes ut.** Det er mye arbeid på rørsystemene i maskinrommet, og det krever at motorene løftes ut.
 - **Ingen statussjekk om bord.** Vi forsøker ikke å vurdere motorene mens de står i Skrei.
+- **Alt arbeid på hovedmotorene gjøres på land.** Kartlegging, overhaling og prøvestart skjer på verksted.
 - **Ingen prøvekjøring om bord.** Skrei ligger på slipp, så motorene kan ikke prøvekjøres om bord. Vi må undersøke om de kan prøvestartes på land før de settes om bord.
 - **Alle motorer sjekkes og gjøres klar på verksted** før de settes om bord.
 - **Alltid én motor om bord.** Så lenge prosjektet pågår, skal det stå en motor om bord. Vi løfter bare én om gangen.

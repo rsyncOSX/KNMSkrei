@@ -128,7 +128,7 @@ See Appendix B for the list of sources.
 
 ### 4.1 Machinery
 
-- **Do not turn the main engines** until their condition has been examined with a borescope, the oil has been checked and a turning procedure has been established. A seized Deltic can suffer damage to the phasing gears or cylinder blocks if forced round.
+- **Do not turn the main engines aboard.** The engines are lifted out without any condition check aboard. In the workshop they are turned only when their condition has been examined with a borescope, the oil has been checked and a turning procedure has been established. A seized Deltic can suffer damage to the phasing gears or cylinder blocks if forced round.
 - **Do not pressurise the starting-air system** until receivers, pipes and safety valves have been checked and approved.
 - **Do not lift machinery** until its weight is known and the lifting equipment is approved for it (section 6.1).
 
@@ -162,11 +162,13 @@ The work is divided into phases. Each phase has **requirements** that must be me
 | :--- | :--- | :--- | :--- |
 | **0. Preparation** | Documentation, lifting equipment, environmental control, photography and labelling | – | Documentation collected; lifting assessment completed; RH stable |
 | **1. Survey** | Borescope, oil samples, asbestos samples, insulation testing, equipment register | Survey of all instruments and sensors; signal list completed | Condition report for each system; signal list “Surveyed” |
-| **2. Clarification and plan** | Work scope per system: aboard or ashore, overhaul or repair | Agreement with the heritage authority; method per signal; engineering design | Approved work plan and budget; approved STK concept |
+| **2. Clarification and plan** | Work scope per system: aboard or ashore (main engines always ashore), overhaul or repair | Agreement with the heritage authority; method per signal; engineering design | Approved work plan and budget; approved STK concept |
 | **3. Dismantling and lifting** | Lifting of components that must go ashore; empty space inspected | Prototype on the bench | Components ashore; space inspected |
-| **4. Overhaul** | Overhaul and bench testing ashore and aboard | Bench test with simulated sensors | Components tested and approved |
+| **4. Overhaul** | Overhaul and bench testing ashore and aboard (main engines ashore) | Bench test with simulated sensors | Components tested and approved |
 | **5. Installation** | Reinstallation, shaft-line alignment after launching, pipes and cables | Installation, one engine at a time | Mechanically complete; insulation test approved |
 | **6. Commissioning** | Step-by-step commissioning (section 10) and sea trial | Calibration against the original instruments; logging from the first start | Trial report approved; operating card established |
+
+The main engines follow their own plan: they are lifted out without any condition check aboard, and survey, overhaul and test start are done ashore. See the [main engine plan](../../prosjekt-no/hovedmotorer/hovedplan/) (in Norwegian).
 
 ## 6. Phase 0: Preparation and infrastructure
 
@@ -174,8 +176,8 @@ The work is divided into phases. Each phase has **requirements** that must be me
 
 - The dry weight of a Napier Deltic is **over 5 tonnes**.
 - **Actions:**
-  1. Clarify whether the engines need to come out at all (section 7.1).
-  2. If they must come out: choose a lifting solution, either a mobile crane or dismantling into parts.
+  1. Both main engines are lifted out, one at a time, according to the [main engine plan](../../prosjekt-no/hovedmotorer/hovedplan/) (in Norwegian).
+  2. Choose a lifting solution (for example a mobile crane), lifting route and lifting beam.
   3. Establish the exact weight of the engine, gearbox and V-drive from the Napier documentation.
   4. Prepare a lifting plan with a certified person responsible for lifting.
 - **Requirement:** documented weight, approved lifting equipment and a lifting plan before anything is lifted.
@@ -204,16 +206,19 @@ The work is divided into phases. Each phase has **requirements** that must be me
 
 **The greatest risk in the project.** The engines cannot be replaced, there are few parts, and maintenance requires people with practical Deltic experience.
 
-**Non-intrusive survey (phase 1):**
+**The main engines are lifted out.** There is no condition check of the main engines aboard, and all work on them is done ashore. Sequence, spare engine and test start are set out in the [main engine plan](../../prosjekt-no/hovedmotorer/hovedplan/) (in Norwegian).
 
-1. Record plates, serial numbers and modification standard for both engines and gearbox casings.
-2. Remove the injectors (one per cylinder) and any starting-air valves according to the handbook. The number and location of starting-air valves are to be checked in the handbook.
-3. Borescope inspection of all 18 cylinders per engine: cylinder liners, piston crowns and ports. Look for rust, water and foreign objects.
-4. Draw samples of lubricating oil, gearbox oil and coolant. Send them for analysis (water, glycol, metals, sludge).
-5. If there are signs of seizure: preservative/penetrating oil in the cylinders following specialist advice, and a waiting period before any attempt to turn by hand. Mixture and waiting time are to be set with Deltic specialists.
-6. Attempt careful turning by hand only when specialists have approved it, and with pre-lubrication.
+**Aboard before lifting:** record plates, serial numbers and modification standard for both engines and gearbox casings.
 
-**Decision after the survey (phase 2):** what can be done aboard, and what requires lifting to a workshop? Historically, Deltics were maintained by replacing complete units. Clarify whether there is a workshop with the competence and tools.
+**Survey in the workshop:**
+
+1. Remove the injectors (one per cylinder) and any starting-air valves according to the handbook. The number and location of starting-air valves are to be checked in the handbook.
+2. Borescope inspection of all 18 cylinders per engine: cylinder liners, piston crowns and ports. Look for rust, water and foreign objects.
+3. Draw samples of lubricating oil, gearbox oil and coolant. Send them for analysis (water, glycol, metals, sludge).
+4. If there are signs of seizure: preservative/penetrating oil in the cylinders following specialist advice, and a waiting period before any attempt to turn by hand. Mixture and waiting time are to be set with Deltic specialists.
+5. Attempt careful turning by hand only when specialists have approved it, and with pre-lubrication.
+
+**Decision after the survey (phase 2):** how extensive an overhaul does each engine need? Historically, Deltics were maintained by replacing complete units. Clarify whether there is a workshop with the competence and tools.
 
 **Overhaul (phase 4), depending on findings:**
 
@@ -569,10 +574,10 @@ Alignment of the shaft line and testing of propulsion take place after launching
 
 | Risk | Consequence | Action |
 | :--- | :--- | :--- |
-| Condition of the main engines unknown | Scope and cost may rise sharply | Survey before decision (section 7.1) |
+| Condition of the main engines unknown | Scope and cost may rise sharply | Survey and overhaul in the workshop; the spare engine goes in first (section 7.1, main engine plan) |
 | Few specialists with Deltic experience | Errors in overhaul and operation | Engage external specialist communities early |
 | Lack of parts and documentation | Delays, special manufacture | Documentation search in phase 0; spare-parts list |
-| The main engines weigh over 5 tonnes | Requires a dedicated lifting solution | Clarify whether the engines must come out; mobile crane or dismantling into parts (section 6.1) |
+| The main engines weigh over 5 tonnes | Requires a dedicated lifting solution | Lifting plan, lifting beam and mobile crane (section 6.1) |
 | Asbestos | Health hazard, stoppage, removal costs | Early sampling; approved contractor |
 | The STK affects the original | False readings, oil leakage, earth fault | The principles in section 8.2; checklist in section 8.10 |
 | Regulations and heritage status unclear | Requirements for fire protection, alarms, electrical installation | Clarify early with the Norwegian Maritime Authority and the heritage authority (section 16) |
@@ -582,7 +587,7 @@ Alignment of the shaft line and testing of propulsion take place after launching
 ### 13.2 Open questions
 
 - Which engine has serial no. 534, and what are the data for the other engine?
-- Must the main engines come out, and if so by mobile crane or dismantled into parts?
+- Which lifting solution and lifting route will be used when the main engines are lifted out?
 - Are the instruments on the engine panel mechanical or electrical?
 - What does the 85–155 scale on “Pumpeåpning” mean?
 - Do the auxiliary engines start with compressed air or a 24 V starter motor?
@@ -596,10 +601,10 @@ Alignment of the shaft line and testing of propulsion take place after launching
 
 | Week | Machinery | Electrical, instrumentation and STK |
 | :--- | :--- | :--- |
-| **1** | Dehumidifiers; record plates and serial numbers on both engines, gearbox casings and sets; start the lifting assessment (must the engines come out, exact weight, lifting solution). | Temporary 230 V working power; LOTO on the installation; photography and labelling of switchboards and engine panels. |
-| **2** | Oil samples from engines, gearboxes and V-drives; remove injectors; borescope all 36 cylinders. | Asbestos samples (switchboards, exhaust insulation, deckhead); start surveying instruments (mechanical/electrical) for the signal list. |
-| **3** | Preservation of cylinders if needed following specialist advice; inspect sea chests, sea valves and exhaust routing; survey the starting-air system. | Insulation testing of main circuits; open generators for inspection; check batteries and rectifier. |
-| **4** | Review of findings; proposed work scope for the engines (aboard or ashore). | Signal list “Surveyed”; first draft of the STK engineering design and agreement with the heritage authority. |
+| **1** | Dehumidifiers; record plates and serial numbers on both engines, gearbox casings and sets; start the lifting plan for the main engines (exact weight, lifting solution, lifting beam). | Temporary 230 V working power; LOTO on the installation; photography and labelling of switchboards and engine panels. |
+| **2** | Oil samples from gearboxes and V-drives. The main engines are surveyed in the workshop after they have been lifted out. | Asbestos samples (switchboards, exhaust insulation, deckhead); start surveying instruments (mechanical/electrical) for the signal list. |
+| **3** | Inspect sea chests, sea valves and exhaust routing; survey the starting-air system. | Insulation testing of main circuits; open generators for inspection; check batteries and rectifier. |
+| **4** | Review of findings; proposed work scope for pipe systems and auxiliary systems. | Signal list “Surveyed”; first draft of the STK engineering design and agreement with the heritage authority. |
 
 The inspections in weeks 1–3 are carried out using the *survey form*. In parallel, organisation (section 15) and regulations (section 16) are clarified.
 

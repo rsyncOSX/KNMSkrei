@@ -116,7 +116,7 @@ Se Vedlegg B for kildeliste.
 ## 4. Sikkerhet før arbeidet starter
 
 ### 4.1 Maskineri
-* **Ikke dreie hovedmotorene** før tilstanden er undersøkt med boroskop, oljen er kontrollert og en dreieprosedyre er fastsatt. En fastsatt Deltic kan få skader på fasingsgiret eller sylinderblokkene hvis den tvinges rundt.
+* **Ikke dreie hovedmotorene om bord.** Motorene løftes ut uten statussjekk om bord. På verksted dreies de først når tilstanden er undersøkt med boroskop, oljen er kontrollert og en dreieprosedyre er fastsatt. En fastsatt Deltic kan få skader på fasingsgiret eller sylinderblokkene hvis den tvinges rundt.
 * **Ikke trykksett startluftanlegget** før beholdere, rør og sikkerhetsventiler er kontrollert og godkjent.
 * **Ikke løft maskineri** før vekten er kjent og løfteutstyret er godkjent for den (§6.1).
 
@@ -146,19 +146,21 @@ Arbeidet deles i faser. Hver fase har **krav** som må være oppfylt før neste 
 | :--- | :--- | :--- | :--- |
 | **0. Forarbeid** | Dokumentasjon, løfteutstyr, miljøkontroll, foto og merking | – | Dokumentasjon samlet; løftevurdering ferdig; RF stabil |
 | **1. Kartlegging** | Boroskop, oljeprøver, asbestprøver, isolasjonsmåling, utstyrsregister | Kartlegging av alle instrumenter og givere; signalliste fylt ut | Tilstandsrapport per system; signalliste «Kartlagt» |
-| **2. Avklaring og plan** | Arbeidsomfang per system: om bord eller på land, overhaling eller reparasjon | Avklaring med vernemyndighet; metode per signal; prosjektering | Godkjent arbeidsplan og budsjett; godkjent STK-konsept |
+| **2. Avklaring og plan** | Arbeidsomfang per system: om bord eller på land (hovedmotorene alltid på land), overhaling eller reparasjon | Avklaring med vernemyndighet; metode per signal; prosjektering | Godkjent arbeidsplan og budsjett; godkjent STK-konsept |
 | **3. Demontering og løft** | Løft av komponenter som må på land; tomt rom inspiseres | Prototyp på benk | Komponenter i land; rom inspisert |
-| **4. Overhaling** | Overhaling og benketesting på land og om bord | Benktest med simulerte givere | Komponenter testet og godkjent |
+| **4. Overhaling** | Overhaling og benketesting på land og om bord (hovedmotorene på land) | Benktest med simulerte givere | Komponenter testet og godkjent |
 | **5. Montering** | Gjeninstallasjon, oppretting av aksellinjen etter sjøsetting, rør og kabler | Installasjon, én motor av gangen | Mekanisk ferdig; isolasjonsmåling godkjent |
 | **6. Igangkjøring** | Trinnvis igangkjøring (§10) og prøvetur | Kalibrering mot originalinstrumentene; logging fra første start | Prøveprotokoll godkjent; driftskort fastsatt |
+
+Hovedmotorene følger en egen plan: de løftes ut uten statussjekk om bord, og kartlegging, overhaling og prøvestart gjøres på land. Se [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
 
 ## 6. Fase 0: Forarbeid og infrastruktur
 
 ### 6.1 Løft og løfteutstyr
 * Tørrvekten av en Napier Deltic er **over 5 tonn**.
 * **Tiltak:**
-  1. Avklar om motorene i det hele tatt må ut (§7.1).
-  2. Hvis de må ut: velg løfteløsning, enten mobilkran eller demontering i deler.
+  1. Begge hovedmotorene løftes ut, én om gangen, etter [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
+  2. Velg løfteløsning (for eksempel mobilkran), løftevei og løfteåk.
   3. Fastsett eksakt vekt av motoren, girkassen og V-drevet fra Napier-dokumentasjonen.
   4. Lag løfteplan med sertifisert løfteansvarlig.
 * **Krav:** Dokumentert vekt, godkjent løfteutstyr og løfteplan før noe løftes.
@@ -184,15 +186,18 @@ Arbeidet deles i faser. Hver fase har **krav** som må være oppfylt før neste 
 
 **Viktigste risiko i prosjektet.** Motorene kan ikke erstattes, det finnes få deler, og vedlikehold krever folk med praktisk Deltic-erfaring.
 
-**Kartlegging uten inngrep (fase 1):**
-1. Registrer skilt, serienumre og modifikasjonsstandard for begge motorer og girhus.
-2. Demonter innsprøytningsdyser (én per sylinder) og eventuelle startluftventiler etter håndboken. Antall og plassering av startluftventiler kontrolleres i håndboken.
-3. Boroskopinspeksjon av alle 18 sylindre per motor: sylinderforinger, stempeltopper og porter. Se etter rust, vann og fremmedlegemer.
-4. Tapp prøver av smøreolje, girolje og kjølevæske. Send til analyse (vann, glykol, metaller, slam).
-5. Hvis det er tegn på fastsetting: konserverings-/inntrengningsolje i sylindrene etter fagråd, og ventetid før forsøk på dreiing for hånd. Blanding og ventetid fastsettes med Deltic-fagfolk.
-6. Prøv forsiktig dreiing for hånd først når fagfolk har godkjent det, og med forsmøring.
+**Hovedmotorene løftes ut.** Det gjøres ingen statussjekk av hovedmotorene om bord, og alt arbeid på dem gjøres på land. Rekkefølge, reservemotor og prøvestart står i [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
 
-**Beslutning etter kartlegging (fase 2):** Hva kan gjøres om bord, og hva krever løft til verksted? Historisk ble Deltic vedlikeholdt ved å bytte hele enheter. Avklar om det finnes verksted med kompetanse og verktøy.
+**Om bord før løft:** Registrer skilt, serienumre og modifikasjonsstandard for begge motorer og girhus.
+
+**Kartlegging på verksted:**
+1. Demonter innsprøytningsdyser (én per sylinder) og eventuelle startluftventiler etter håndboken. Antall og plassering av startluftventiler kontrolleres i håndboken.
+2. Boroskopinspeksjon av alle 18 sylindre per motor: sylinderforinger, stempeltopper og porter. Se etter rust, vann og fremmedlegemer.
+3. Tapp prøver av smøreolje, girolje og kjølevæske. Send til analyse (vann, glykol, metaller, slam).
+4. Hvis det er tegn på fastsetting: konserverings-/inntrengningsolje i sylindrene etter fagråd, og ventetid før forsøk på dreiing for hånd. Blanding og ventetid fastsettes med Deltic-fagfolk.
+5. Prøv forsiktig dreiing for hånd først når fagfolk har godkjent det, og med forsmøring.
+
+**Beslutning etter kartlegging (fase 2):** Hvor omfattende overhaling trenger hver motor? Historisk ble Deltic vedlikeholdt ved å bytte hele enheter. Avklar om det finnes verksted med kompetanse og verktøy.
 
 **Overhaling (fase 4), avhengig av funn:**
 * sylinderforinger, tetninger og stempler;
@@ -525,10 +530,10 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 ### 13.1 Største risikoer
 | Risiko | Konsekvens | Tiltak |
 | :--- | :--- | :--- |
-| Hovedmotorenes tilstand ukjent | Omfang og kostnad kan øke kraftig | Kartlegging før beslutning (§7.1) |
+| Hovedmotorenes tilstand ukjent | Omfang og kostnad kan øke kraftig | Kartlegging og overhaling på verksted; reservemotoren settes inn først (§7.1, hovedplan for hovedmotorene) |
 | Få fagfolk med Deltic-erfaring | Feil ved overhaling og drift | Knytte til seg eksterne fagmiljøer tidlig |
 | Mangel på deler og dokumentasjon | Forsinkelser, spesialtilvirking | Dokumentjakt i fase 0; reservedelsoversikt |
-| Hovedmotorene veier over 5 tonn | Krever egen løfteløsning | Avklar om motorene må ut; mobilkran eller demontering i deler (§6.1) |
+| Hovedmotorene veier over 5 tonn | Krever egen løfteløsning | Løfteplan, løfteåk og mobilkran (§6.1) |
 | Asbest | Helsefare, stans, saneringskostnad | Prøver tidlig; godkjent firma |
 | STK påvirker originalen | Feilvisning, oljelekkasje, jordfeil | Prinsippene i §8.2; sjekkliste §8.10 |
 | Regelverk og vernestatus uavklart | Krav til brannvern, alarmer, el-anlegg | Avklar tidlig med Sjøfartsdirektoratet og vernemyndighet (§16) |
@@ -537,7 +542,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 
 ### 13.2 Åpne spørsmål
 * Hvilken motor har serienr. 534, og hva er data for den andre motoren?
-* Må hovedmotorene ut, og i så fall med mobilkran eller demontert i deler?
+* Hvilken løfteløsning og løftevei skal brukes når hovedmotorene løftes ut?
 * Er instrumentene på motorpanelet mekaniske eller elektriske?
 * Hva betyr skalaen 85–155 på «Pumpeåpning»?
 * Starter hjelpemotorene med trykkluft eller 24 V startmotor?
@@ -551,10 +556,10 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 
 | Uke | Maskin | Elektro, instrumentering og STK |
 | :--- | :--- | :--- |
-| **1** | Avfuktere; registrer skilt og serienumre på begge motorer, girhus og aggregater; start løftevurdering (må motorene ut, eksakt vekt, løfteløsning). | Midlertidig 230 V arbeidsstrøm; LOTO på anlegget; foto og merking av tavler og motorpaneler. |
-| **2** | Oljeprøver fra motorer, gir og V-drev; demonter dyser; boroskop av alle 36 sylindre. | Asbestprøver (tavler, eksosisolasjon, himling); start kartlegging av instrumenter (mekanisk/elektrisk) til signallisten. |
-| **3** | Eventuell konservering av sylindre etter fagråd; inspiser sjøkister, sjøventiler og eksosføring; kartlegg startluftanlegget. | Isolasjonsmåling av hovedkurser; åpne generatorer for inspeksjon; kontroller batterier og likeretter. |
-| **4** | Gjennomgang av funn; forslag til arbeidsomfang for motorene (om bord eller på land). | Signallisten «Kartlagt»; første utkast til STK-prosjektering og avklaring med vernemyndighet. |
+| **1** | Avfuktere; registrer skilt og serienumre på begge motorer, girhus og aggregater; start løfteplan for hovedmotorene (eksakt vekt, løfteløsning, løfteåk). | Midlertidig 230 V arbeidsstrøm; LOTO på anlegget; foto og merking av tavler og motorpaneler. |
+| **2** | Oljeprøver fra gir og V-drev. Hovedmotorene kartlegges på verksted etter at de er løftet ut. | Asbestprøver (tavler, eksosisolasjon, himling); start kartlegging av instrumenter (mekanisk/elektrisk) til signallisten. |
+| **3** | Inspiser sjøkister, sjøventiler og eksosføring; kartlegg startluftanlegget. | Isolasjonsmåling av hovedkurser; åpne generatorer for inspeksjon; kontroller batterier og likeretter. |
+| **4** | Gjennomgang av funn; forslag til arbeidsomfang for rørsystemer og hjelpesystemer. | Signallisten «Kartlagt»; første utkast til STK-prosjektering og avklaring med vernemyndighet. |
 
 Befaringene i uke 1–3 gjennomføres med *kartleggingsskjemaet*. Parallelt avklares organisering (§15) og regelverk (§16).
 

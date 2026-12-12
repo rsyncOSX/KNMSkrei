@@ -9,8 +9,7 @@ description: "The restoration project and operation once Skrei is ready for sea.
 
 - **Survey** condition and history before the work scope and resource needs are defined.
 - **Safety first:** no turning, pressurising or energising before the survey. Asbestos samples before any work on insulation, gaskets and switchboards.
-- **Prioritise the main engines.** What must be repaired or overhauled before returning to service?
-- **Aboard or ashore?** The main engines have a dry weight of over 5 tonnes and need their own lifting solution.
+- **The main engines are lifted out.** Both main engines are lifted out, with no condition check aboard. All work on the main engines is done ashore. See the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian).
 - **A work plan for each system** with responsibilities, specialists, parts and acceptance criteria, coordinated with hull, deck and docking work.
 
 ![Narrow passage between the two Napier Deltic engines](/images/skrei/IMG_2406.jpg)
@@ -31,11 +30,13 @@ Each phase has requirements that must be met before the next phase starts. The S
 |---|---|---|---|
 | 0. Preparation | Documentation, lifting assessment, dehumidification, photography and labelling | – | Documentation collected, lifting assessed |
 | 1. Survey | Borescope, oil samples, asbestos samples, insulation testing | All instruments and sensors surveyed | Condition report for each system |
-| 2. Clarification and plan | Scope: aboard or ashore, overhaul or repair | Concept agreed with the heritage authority | Approved plan and budget |
+| 2. Clarification and plan | Scope: aboard or ashore (main engines always ashore), overhaul or repair | Concept agreed with the heritage authority | Approved plan and budget |
 | 3. Dismantling and lifting | Components to the workshop, empty space inspected | Prototype on the bench | Components ashore |
 | 4. Overhaul | Overhaul and bench testing | Bench test | Components approved |
 | 5. Installation | Reinstallation, shaft-line alignment after launching | Installation, one engine at a time | Insulation test approved |
 | 6. Commissioning | Step-by-step commissioning and sea trial | Logging from the first start-up | Trial report and operating card |
+
+The main engines follow their own plan: they are lifted out without any condition check aboard, and survey, overhaul and test start are done ashore. See the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian).
 
 The project owner approves that the requirements of each phase have been met, on the recommendation of the chief engineer. The phases are described in [The complete plan, section 5]({{< relref "/docs/project/complete-plan/_index.md" >}}#5-phases-and-requirements).
 
@@ -182,7 +183,7 @@ The intervals are selected historical service points, not complete checklists. A
 
 Keep a shared list of part numbers, stock, storage location and responsibility for replenishment. Use condition findings and the work plan to set priorities.
 
-Assess an engine change based on running hours, condition and specialist judgement. Establish whether there is a case for replacing one or both engines, and whether the spare engines can be overhauled and prepared as reserves.
+Both main engines are exchanged according to the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian): the spare engine from the Royal Norwegian Navy Museum (Marinemuseet) goes in first, and the engines that are lifted out are overhauled ashore.
 
 ## Testing and trial running
 

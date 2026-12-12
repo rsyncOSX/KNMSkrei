@@ -9,8 +9,7 @@ description: "Restaureringsprosjektet og driften når Skrei er sjøklar."
 
 - **Kartlegg** tilstand og historikk før arbeidsomfang og ressursbehov fastsettes.
 - **Sikkerhet først:** ingen dreiing, trykksetting eller spenning før kartleggingen. Asbestprøver før arbeid på isolasjon, pakninger og tavler.
-- **Prioriter hovedmotorene.** Hva må repareres eller overhales før ny drift?
-- **Om bord eller på land?** Hovedmotorene har tørrvekt over 5 tonn og krever egen løfteløsning.
+- **Hovedmotorene løftes ut.** Begge hovedmotorene løftes ut, uten statussjekk om bord. Alt arbeid på hovedmotorene gjøres på land. Se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}).
 - **Arbeidsplan per system** med ansvar, fagfolk, deler og godkjenningskriterier, samordnet med skrog-, dekks- og dokkarbeid.
 
 ![Smal passasje mellom de to Napier Deltic-motorene](/images/skrei/IMG_2406.jpg)
@@ -31,11 +30,13 @@ Hver fase har krav som må være oppfylt før neste fase starter. STK bygges par
 |---|---|---|---|
 | 0. Forarbeid | Dokumentasjon, løftevurdering, avfukting, foto og merking | – | Dokumentasjon samlet, løft vurdert |
 | 1. Kartlegging | Boroskop, oljeprøver, asbestprøver, isolasjonsmåling | Alle instrumenter og givere kartlagt | Tilstandsrapport per system |
-| 2. Avklaring og plan | Omfang: om bord eller på land, overhaling eller reparasjon | Konsept avklart med vernemyndighet | Godkjent plan og budsjett |
+| 2. Avklaring og plan | Omfang: om bord eller på land (hovedmotorene alltid på land), overhaling eller reparasjon | Konsept avklart med vernemyndighet | Godkjent plan og budsjett |
 | 3. Demontering og løft | Komponenter til verksted, tomt rom inspiseres | Prototyp på benk | Komponenter i land |
 | 4. Overhaling | Overhaling og benketesting | Benktest | Komponenter godkjent |
 | 5. Montering | Gjeninstallasjon, oppretting av aksellinjen etter sjøsetting | Installasjon, én motor av gangen | Isolasjonsmåling godkjent |
 | 6. Igangkjøring | Trinnvis igangkjøring og prøvetur | Logging fra første oppstart | Prøveprotokoll og driftskort |
+
+Hovedmotorene følger en egen plan: de løftes ut uten statussjekk om bord, og kartlegging, overhaling og prøvestart gjøres på land. Se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}).
 
 Prosjekteier godkjenner at kravene for hver fase er oppfylt, etter innstilling fra maskinsjef. Fasene er beskrevet i [Den komplette planen]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}), §5.
 
@@ -182,7 +183,7 @@ Intervallene er utvalgte historiske servicepunkter, ikke komplette sjekklister. 
 
 Felles oversikt over delenumre, beholdning, lagersted og ansvar for etterfylling. Bruk tilstandsfunn og arbeidsplan til å prioritere.
 
-Vurder motorbytte ut fra driftstimer, tilstand og faglig vurdering. Avklar om det er grunnlag for å bytte én eller begge motorene, og om reservemotorene kan overhales og klargjøres som reserve.
+Begge hovedmotorene byttes etter [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}): reservemotoren fra Marinemuseet settes inn først, og motorene som løftes ut, overhales på land.
 
 ## Kontroll og prøvedrift
 

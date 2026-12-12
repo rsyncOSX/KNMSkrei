@@ -13,6 +13,6 @@ description: "Forhold som kan påvirke fremdrift, kostnader og drift."
 - **Overhaling på land:** Etter hvor mange timer? Krever løft og egnet motorverksted?
 - **Drift av maskinrom:** Nok fagfolk med praktisk Napier Deltic-erfaring, og opplæring før vakt?
 - **Kostnader:** Eksterne kostnader, både hva og hvor mye?
-- **Løft:** Motorene veier over 5 tonn. Må motorene ut, og i så fall med mobilkran eller demontert i deler?
+- **Løft:** Begge hovedmotorene skal løftes ut, og de veier over 5 tonn. Løfteløsning, løftevei og løfteåk må avklares. Se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}).
 - **Asbest:** Isolasjon, pakninger og tavlemateriale må prøves før arbeidet starter.
 - **Regelverk:** Hvilket regelverk og hvilken vernestatus gjelder, og hvilke krav følger av det?
