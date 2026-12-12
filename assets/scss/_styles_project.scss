@@ -78,3 +78,9 @@
   img { display: block; max-width: 100%; max-height: 72dvh; width: auto; height: auto; margin: auto; }
   figcaption { margin-top: .75rem; }
 }
+
+// Underpunkter i møteagendaer, nummerert i teksten (2.1, 2.2 ...)
+.agenda-sub {
+  list-style: none;
+  padding-left: 1.25rem;
+}
