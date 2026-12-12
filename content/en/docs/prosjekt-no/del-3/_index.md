@@ -13,6 +13,6 @@ description: "Forhold som kan påvirke fremdrift, kostnader og drift."
 - **Overhaling på land:** Etter hvor mange timer? Krever løft og egnet motorverksted?
 - **Drift av maskinrom:** Nok fagfolk med praktisk Napier Deltic-erfaring, og opplæring før vakt?
 - **Kostnader:** Eksterne kostnader, både hva og hvor mye?
-- **Løft:** Kranen i hangaren er på 5 tonn og kan ikke løfte en motor. Må motorene ut, og i så fall med mobilkran eller demontert i deler?
+- **Løft:** Motorene veier over 5 tonn. Må motorene ut, og i så fall med mobilkran eller demontert i deler?
 - **Asbest:** Isolasjon, pakninger og tavlemateriale må prøves før arbeidet starter.
 - **Regelverk:** Hvilket regelverk og hvilken vernestatus gjelder, og hvilke krav følger av det?

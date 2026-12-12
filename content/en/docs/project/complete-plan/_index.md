@@ -63,7 +63,7 @@ See Appendix B for the list of sources.
 | Designer | Jan Herman Linge | ✅ |
 | Hull | Wood | ✅ |
 | Length / displacement | 24.5 m (80 ft 5 in) / approx. 80 tonnes fully loaded | ✅ |
-| Current location | Ashore in the aircraft hangar at Karljohansvern, with DEMAG overhead travelling crane no. 211, **5 tonnes**. Cannot lift the main engines (section 6.1) | ✅ Photograph |
+| Current location | Ashore in the aircraft hangar at Karljohansvern | ✅ Photograph |
 
 ### 2.2 Main engines
 
@@ -130,7 +130,7 @@ See Appendix B for the list of sources.
 
 - **Do not turn the main engines** until their condition has been examined with a borescope, the oil has been checked and a turning procedure has been established. A seized Deltic can suffer damage to the phasing gears or cylinder blocks if forced round.
 - **Do not pressurise the starting-air system** until receivers, pipes and safety valves have been checked and approved.
-- **Do not lift machinery** until its weight is known and the lifting equipment is approved for it (section 6.1). The main engines cannot be lifted with the hangar crane.
+- **Do not lift machinery** until its weight is known and the lifting equipment is approved for it (section 6.1).
 
 ### 4.2 Electrical
 
@@ -172,14 +172,12 @@ The work is divided into phases. Each phase has **requirements** that must be me
 
 ### 6.1 Lifting and lifting equipment
 
-- **The hangar crane is a DEMAG overhead travelling crane marked 5 tonnes** (no. 211).
-- The dry weight of a Napier Deltic is **over 5 tonnes**. **The main engines cannot be lifted with the hangar crane.** The crane can only be used for lighter components.
+- The dry weight of a Napier Deltic is **over 5 tonnes**.
 - **Actions:**
   1. Clarify whether the engines need to come out at all (section 7.1).
   2. If they must come out: choose a lifting solution, either a mobile crane or dismantling into parts.
   3. Establish the exact weight of the engine, gearbox and V-drive from the Napier documentation.
-  4. Check the hangar crane’s certificate, safe working load (SWL) and last inspection before using it for lighter lifts.
-  5. Prepare a lifting plan with a certified person responsible for lifting.
+  4. Prepare a lifting plan with a certified person responsible for lifting.
 - **Requirement:** documented weight, approved lifting equipment and a lifting plan before anything is lifted.
 
 ### 6.2 Documentation
@@ -215,7 +213,7 @@ The work is divided into phases. Each phase has **requirements** that must be me
 5. If there are signs of seizure: preservative/penetrating oil in the cylinders following specialist advice, and a waiting period before any attempt to turn by hand. Mixture and waiting time are to be set with Deltic specialists.
 6. Attempt careful turning by hand only when specialists have approved it, and with pre-lubrication.
 
-**Decision after the survey (phase 2):** what can be done aboard, and what requires lifting to a workshop? The main engines cannot be lifted with the hangar crane (section 6.1). Historically, Deltics were maintained by replacing complete units. Clarify whether there is a workshop with the competence and tools.
+**Decision after the survey (phase 2):** what can be done aboard, and what requires lifting to a workshop? Historically, Deltics were maintained by replacing complete units. Clarify whether there is a workshop with the competence and tools.
 
 **Overhaul (phase 4), depending on findings:**
 
@@ -574,7 +572,7 @@ Alignment of the shaft line and testing of propulsion take place after launching
 | Condition of the main engines unknown | Scope and cost may rise sharply | Survey before decision (section 7.1) |
 | Few specialists with Deltic experience | Errors in overhaul and operation | Engage external specialist communities early |
 | Lack of parts and documentation | Delays, special manufacture | Documentation search in phase 0; spare-parts list |
-| The hangar crane (5 t) cannot lift the main engines | The engines cannot be lifted with the crane in the hangar | Clarify whether the engines must come out; mobile crane or dismantling into parts (section 6.1) |
+| The main engines weigh over 5 tonnes | Requires a dedicated lifting solution | Clarify whether the engines must come out; mobile crane or dismantling into parts (section 6.1) |
 | Asbestos | Health hazard, stoppage, removal costs | Early sampling; approved contractor |
 | The STK affects the original | False readings, oil leakage, earth fault | The principles in section 8.2; checklist in section 8.10 |
 | Regulations and heritage status unclear | Requirements for fire protection, alarms, electrical installation | Clarify early with the Norwegian Maritime Authority and the heritage authority (section 16) |
@@ -598,7 +596,7 @@ Alignment of the shaft line and testing of propulsion take place after launching
 
 | Week | Machinery | Electrical, instrumentation and STK |
 | :--- | :--- | :--- |
-| **1** | Dehumidifiers; record plates and serial numbers on both engines, gearbox casings and sets; start the lifting assessment (must the engines come out, exact weight, lifting solution, crane certificate). | Temporary 230 V working power; LOTO on the installation; photography and labelling of switchboards and engine panels. |
+| **1** | Dehumidifiers; record plates and serial numbers on both engines, gearbox casings and sets; start the lifting assessment (must the engines come out, exact weight, lifting solution). | Temporary 230 V working power; LOTO on the installation; photography and labelling of switchboards and engine panels. |
 | **2** | Oil samples from engines, gearboxes and V-drives; remove injectors; borescope all 36 cylinders. | Asbestos samples (switchboards, exhaust insulation, deckhead); start surveying instruments (mechanical/electrical) for the signal list. |
 | **3** | Preservation of cylinders if needed following specialist advice; inspect sea chests, sea valves and exhaust routing; survey the starting-air system. | Insulation testing of main circuits; open generators for inspection; check batteries and rectifier. |
 | **4** | Review of findings; proposed work scope for the engines (aboard or ashore). | Signal list “Surveyed”; first draft of the STK engineering design and agreement with the heritage authority. |
@@ -734,6 +732,6 @@ The answers may change the work scope and budget significantly, and should there
 | Deltic handbook, art. 1.5, figs. 1.8–1.9, chap. 15 | Crankshaft phasing and port timing | Section 2.2 |
 | *Ship technical control system (STK)* (presentation) | STK concept, methods, architecture, signal list, phases | Section 8 |
 | *Electrical installation* (presentation; see [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}})) | Power system, batteries, starter motors | Sections 2.4, 7.6 |
-| Photographs aboard and in the hangar (IMG_2370–2410) | Nameplates, switchboards, instrument panel, crane, hull | Sections 2, 7.5, List of main components |
+| Photographs aboard and in the hangar (IMG_2370–2410) | Nameplates, switchboards, instrument panel, hull | Sections 2, 7.5, List of main components |
 | PTF 17–22 Boat Manual, chap. II (ptfnasty.com) | Exhaust and cooling on American PTF boats | Comparison only (section 7.4) |
 | IEC 60364-6 | Test voltage and minimum values for insulation testing | Section 9.3 |

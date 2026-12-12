@@ -10,7 +10,7 @@ description: "Restaureringsprosjektet og driften når Skrei er sjøklar."
 - **Kartlegg** tilstand og historikk før arbeidsomfang og ressursbehov fastsettes.
 - **Sikkerhet først:** ingen dreiing, trykksetting eller spenning før kartleggingen. Asbestprøver før arbeid på isolasjon, pakninger og tavler.
 - **Prioriter hovedmotorene.** Hva må repareres eller overhales før ny drift?
-- **Om bord eller på land?** Kranen i hangaren er på **5 tonn** og kan ikke løfte hovedmotorene (tørrvekt over 5 tonn).
+- **Om bord eller på land?** Hovedmotorene har tørrvekt over 5 tonn og krever egen løfteløsning.
 - **Arbeidsplan per system** med ansvar, fagfolk, deler og godkjenningskriterier, samordnet med skrog-, dekks- og dokkarbeid.
 
 ![Smal passasje mellom de to Napier Deltic-motorene](/images/skrei/IMG_2406.jpg)

@@ -12,6 +12,7 @@ Overordnet plan, første utkast desember 2026. Planen er et hovedtema på [møte
 ## Utgangspunkt
 
 - **Én reservemotor.** Prosjektet har bare én reservemotor, og den står på Marinemuseet (MMU). Vi ønsker to, men må klare oss med én hvis det ikke går å skaffe flere.
+- **Traverskranen i hangaren kan ikke brukes.** Kranen står i hangaren, men kan ikke brukes til løft i prosjektet. Alle løft må gjøres med annet løfteutstyr, for eksempel mobilkran.
 - **Begge motorene om bord må ut.** Det er mye arbeid på rørsystemene i maskinrommet, og det krever trolig at motorene løftes ut.
 - **Ingen statussjekk om bord.** Vi forsøker ikke å vurdere motorene mens de står i Skrei.
 - **Ingen prøvekjøring om bord.** Skrei ligger på slipp, så motorene kan ikke prøvekjøres om bord. Vi må undersøke om de kan prøvestartes på land før de settes om bord.
@@ -45,7 +46,7 @@ Rekkefølgen er: reservemotoren gjøres klar først, deretter byttes én side om
 - Sjekk og godkjenn motoren på verksted før den skal om bord. Bruk erfaringen til å lage sjekklister for de neste motorene.
 - **Prøvestart motoren på land**, hvis det er mulig, før den settes om bord.
 - Kontroller at utførelse og modifikasjonsstandard stemmer med Skreis motorer.
-- Gå gjennom tegninger og manualer for **løftevei, vekt og løftepunkter**, og skaff **løfteåk**. Hangarkranen (5 tonn) kan ikke løfte en hovedmotor (se [§6.1](../../komplett-plan/#61-løft-og-løfteutstyr)).
+- Gå gjennom tegninger og manualer for **løftevei, vekt og løftepunkter**, og skaff **løfteåk**. En hovedmotor veier over 5 tonn (se [§6.1](../../komplett-plan/#61-løft-og-løfteutstyr)).
 
 ### 2. SB motor løftes ut
 

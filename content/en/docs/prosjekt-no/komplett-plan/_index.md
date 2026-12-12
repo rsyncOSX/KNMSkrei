@@ -55,7 +55,7 @@ Se Vedlegg B for kildeliste.
 | Konstruktør | Jan Herman Linge | ✅ |
 | Skrog | Tre | ✅ |
 | Lengde / deplasement | 24,5 m (80 ft 5 in) / ca. 80 tonn fullastet | ✅ |
-| Nåværende plassering | På land i flyhangar Karljohansvern, med traverskran DEMAG nr. 211, **5 tonn**. Kan ikke løfte hovedmotorene (§6.1) | ✅ Bilde |
+| Nåværende plassering | På land i flyhangar Karljohansvern | ✅ Bilde |
 
 ### 2.2 Hovedmotorer
 | Opplysning | Verdi | Status |
@@ -118,7 +118,7 @@ Se Vedlegg B for kildeliste.
 ### 4.1 Maskineri
 * **Ikke dreie hovedmotorene** før tilstanden er undersøkt med boroskop, oljen er kontrollert og en dreieprosedyre er fastsatt. En fastsatt Deltic kan få skader på fasingsgiret eller sylinderblokkene hvis den tvinges rundt.
 * **Ikke trykksett startluftanlegget** før beholdere, rør og sikkerhetsventiler er kontrollert og godkjent.
-* **Ikke løft maskineri** før vekten er kjent og løfteutstyret er godkjent for den (§6.1). Hovedmotorene kan ikke løftes med hangarkranen.
+* **Ikke løft maskineri** før vekten er kjent og løfteutstyret er godkjent for den (§6.1).
 
 ### 4.2 Elektrisk
 * **Hold anlegget spenningsløst.** Bruk midlertidig 230 V arbeidsstrøm fra land. Ikke sett spenning på 440 V-, 220 V-, 115 V- eller 24 V-anlegget før isolasjonsmåling og inspeksjon er gjort (§9).
@@ -155,14 +155,12 @@ Arbeidet deles i faser. Hver fase har **krav** som må være oppfylt før neste 
 ## 6. Fase 0: Forarbeid og infrastruktur
 
 ### 6.1 Løft og løfteutstyr
-* **Hangarkranen er en DEMAG traverskran merket 5 tonn** (nr. 211).
-* Tørrvekten av en Napier Deltic er **over 5 tonn**. **Hovedmotorene kan ikke løftes med hangarkranen.** Kranen kan bare brukes til lettere komponenter.
+* Tørrvekten av en Napier Deltic er **over 5 tonn**.
 * **Tiltak:**
   1. Avklar om motorene i det hele tatt må ut (§7.1).
   2. Hvis de må ut: velg løfteløsning, enten mobilkran eller demontering i deler.
   3. Fastsett eksakt vekt av motoren, girkassen og V-drevet fra Napier-dokumentasjonen.
-  4. Kontroller hangarkranens sertifikat, sikre arbeidslast (SWL) og siste kontroll før den brukes til lettere løft.
-  5. Lag løfteplan med sertifisert løfteansvarlig.
+  4. Lag løfteplan med sertifisert løfteansvarlig.
 * **Krav:** Dokumentert vekt, godkjent løfteutstyr og løfteplan før noe løftes.
 
 ### 6.2 Dokumentasjon
@@ -194,7 +192,7 @@ Arbeidet deles i faser. Hver fase har **krav** som må være oppfylt før neste 
 5. Hvis det er tegn på fastsetting: konserverings-/inntrengningsolje i sylindrene etter fagråd, og ventetid før forsøk på dreiing for hånd. Blanding og ventetid fastsettes med Deltic-fagfolk.
 6. Prøv forsiktig dreiing for hånd først når fagfolk har godkjent det, og med forsmøring.
 
-**Beslutning etter kartlegging (fase 2):** Hva kan gjøres om bord, og hva krever løft til verksted? Hovedmotorene kan ikke løftes med hangarkranen (§6.1). Historisk ble Deltic vedlikeholdt ved å bytte hele enheter. Avklar om det finnes verksted med kompetanse og verktøy.
+**Beslutning etter kartlegging (fase 2):** Hva kan gjøres om bord, og hva krever løft til verksted? Historisk ble Deltic vedlikeholdt ved å bytte hele enheter. Avklar om det finnes verksted med kompetanse og verktøy.
 
 **Overhaling (fase 4), avhengig av funn:**
 * sylinderforinger, tetninger og stempler;
@@ -530,7 +528,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | Hovedmotorenes tilstand ukjent | Omfang og kostnad kan øke kraftig | Kartlegging før beslutning (§7.1) |
 | Få fagfolk med Deltic-erfaring | Feil ved overhaling og drift | Knytte til seg eksterne fagmiljøer tidlig |
 | Mangel på deler og dokumentasjon | Forsinkelser, spesialtilvirking | Dokumentjakt i fase 0; reservedelsoversikt |
-| Hangarkranen (5 t) kan ikke løfte hovedmotorene | Motorene kan ikke løftes med kranen i hangaren | Avklar om motorene må ut; mobilkran eller demontering i deler (§6.1) |
+| Hovedmotorene veier over 5 tonn | Krever egen løfteløsning | Avklar om motorene må ut; mobilkran eller demontering i deler (§6.1) |
 | Asbest | Helsefare, stans, saneringskostnad | Prøver tidlig; godkjent firma |
 | STK påvirker originalen | Feilvisning, oljelekkasje, jordfeil | Prinsippene i §8.2; sjekkliste §8.10 |
 | Regelverk og vernestatus uavklart | Krav til brannvern, alarmer, el-anlegg | Avklar tidlig med Sjøfartsdirektoratet og vernemyndighet (§16) |
@@ -553,7 +551,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 
 | Uke | Maskin | Elektro, instrumentering og STK |
 | :--- | :--- | :--- |
-| **1** | Avfuktere; registrer skilt og serienumre på begge motorer, girhus og aggregater; start løftevurdering (må motorene ut, eksakt vekt, løfteløsning, kransertifikat). | Midlertidig 230 V arbeidsstrøm; LOTO på anlegget; foto og merking av tavler og motorpaneler. |
+| **1** | Avfuktere; registrer skilt og serienumre på begge motorer, girhus og aggregater; start løftevurdering (må motorene ut, eksakt vekt, løfteløsning). | Midlertidig 230 V arbeidsstrøm; LOTO på anlegget; foto og merking av tavler og motorpaneler. |
 | **2** | Oljeprøver fra motorer, gir og V-drev; demonter dyser; boroskop av alle 36 sylindre. | Asbestprøver (tavler, eksosisolasjon, himling); start kartlegging av instrumenter (mekanisk/elektrisk) til signallisten. |
 | **3** | Eventuell konservering av sylindre etter fagråd; inspiser sjøkister, sjøventiler og eksosføring; kartlegg startluftanlegget. | Isolasjonsmåling av hovedkurser; åpne generatorer for inspeksjon; kontroller batterier og likeretter. |
 | **4** | Gjennomgang av funn; forslag til arbeidsomfang for motorene (om bord eller på land). | Signallisten «Kartlagt»; første utkast til STK-prosjektering og avklaring med vernemyndighet. |
@@ -683,6 +681,6 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på 
 | Deltic-håndbok, art. 1.5, fig. 1.8–1.9, kap. 15 | Veivakselfasing og porttider | §2.2 |
 | *Skipsteknisk kontrollsystem (STK)* (skipsteknisk.md) | STK-konsept, metoder, arkitektur, signalliste, faser | §8 |
 | *Elektrisk anlegg* (elektro.md) | Strømsystem, batterier, startmotorer | §2.4, §7.6 |
-| Bilder om bord og i hangaren (IMG_2370–2410) | Merkeskilt, tavler, instrumentpanel, kran, skrog | §2, §7.5, Liste hovedkomponenter |
+| Bilder om bord og i hangaren (IMG_2370–2410) | Merkeskilt, tavler, instrumentpanel, skrog | §2, §7.5, Liste hovedkomponenter |
 | PTF 17–22 Boat Manual, kap. II (ptfnasty.com) | Eksos og kjøling på amerikanske PTF-båter | Bare som sammenligning (§7.4) |
 | IEC 60364-6 | Testspenning og minimumsverdier for isolasjonsmåling | §9.3 |

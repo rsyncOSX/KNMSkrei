@@ -10,7 +10,7 @@ description: "The restoration project and operation once Skrei is ready for sea.
 - **Survey** condition and history before the work scope and resource needs are defined.
 - **Safety first:** no turning, pressurising or energising before the survey. Asbestos samples before any work on insulation, gaskets and switchboards.
 - **Prioritise the main engines.** What must be repaired or overhauled before returning to service?
-- **Aboard or ashore?** The crane in the hangar is rated at **5 tonnes** and cannot lift the main engines (dry weight over 5 tonnes).
+- **Aboard or ashore?** The main engines have a dry weight of over 5 tonnes and need their own lifting solution.
 - **A work plan for each system** with responsibilities, specialists, parts and acceptance criteria, coordinated with hull, deck and docking work.
 
 ![Narrow passage between the two Napier Deltic engines](/images/skrei/IMG_2406.jpg)
