@@ -71,8 +71,12 @@ Calculation: 360° / 18 = 20° and 2,100 / 60 × 18 = 630 firings per second. Th
 
 ## Auxiliary engines and electrical system
 
-- **Auxiliary sets:** two diesel engines (historically stated as Perkins P4(M), **38 hp at 1,800 rpm**), each with a HANSA generator.
-- **HANSA generator SG 25 4:** **26 kVA · 440 V · 60 Hz · 1,800 rpm** according to one nameplate aboard. Historically stated: 27.5 kVA.
+- **Auxiliary engines:** two four-cylinder, four-stroke, fresh-water-cooled Perkins diesels, **38 BHP at 1,800 rpm**. Each has a 24 V electric starter, a 24 V DC dynamo, fresh-water and sea-water pumps and a pressure regulator.
+- **Mounting:** each set stands on six anti-vibration mounts on an aluminium foundation, secured to longitudinal girder “C” and the side frames.
+- **HANSA generator SG 25 4:** driven directly by the auxiliary engine. Self-regulating three-phase AC generator, 440 V, 60 Hz, **27.4 kVA** according to the handbook. One nameplate aboard reads **26 kVA · 1,800 rpm**.
+- **Voltage regulator:** on bulkhead 49 above each generator; choke coil, transformer, rectifier and capacitor (see Fig. 5.1.2).
+- **Compressor:** a Poppe **WP 2340 S** on each generator, driven by three V-belts and a Conax clutch from the generator’s through shaft. Single-cylinder two-stage high-pressure compressor, **0.127 m³/min at 30 kg/cm²**, cooled by sea water from the auxiliary engine’s cooling system.
+- **Starting-air receivers:** one per compressor, mounted in foundations on the frames above the auxiliary engines.
 - **440 V · 60 Hz:** the generators supply the main switchboard, with fuses and rotary switches.
 - **220 V and 115 V AC:** via transformers from the 440 V network.
 - **24 V DC:** rectifier and battery, used among other things for emergency lighting, navigation lights and alarms.
@@ -83,14 +87,14 @@ Details are on the [Electrical installation]({{< relref "/docs/electrical-instal
 
 ![Auxiliary diesel, generator and belt-driven equipment in the engine room](/images/skrei/IMG_2410.jpg)
 
-*The auxiliary set with belt-driven equipment above the generator.*
+*The auxiliary set with the compressor above the generator.*
 
 ![HANSA generator nameplate showing 26 kVA, 440 volts and 60 hertz](/images/skrei/IMG_2409.jpg)
 
 *HANSA generator nameplate.*
 
-The belt-driven unit may be a compressor. Its identity and function are to be established from its nameplate and connections. Starting air for the auxiliary engines is covered under [Starting air and start-up]({{< relref "/docs/project/presentation/part-2/_index.md#starting-air-and-start-up" >}}) in Part 2.
+The belt-driven unit above the generator is the starting-air compressor. The compressor was made in West Germany by Wilhelm Poppe GmbH, and the generator by Hansa-Motoren Fabrik. The V-belts are Continental 13 × 1250. For the auxiliary engines the handbook refers to the “Workshop Manual for Perkins Diesel”, and for compressor spare parts to the Poppe brochure. Starting air is covered under [Starting air and start-up]({{< relref "/docs/project/presentation/part-2/_index.md#starting-air-and-start-up" >}}) in Part 2.
 
-The generator plate also shows 34.1 A and a power factor of 0.8, corresponding to 20.8 kW at the stated power factor. The discrepancy with the 27.5 kVA in the handbook is to be resolved, and rating data recorded for each set.
+The generator plate also shows 34.1 A and a power factor of 0.8, corresponding to 20.8 kW at the stated power factor. The discrepancy with the handbook’s 27.4 kVA (27.5 kVA in Chapter 5) is to be resolved, and rating data recorded for each set.
 
 The handbook gives two 12 V batteries in series, 200 Ah, and 24 V starter motors for the auxiliary engines. These are historical installation data, not confirmation of every component aboard today.

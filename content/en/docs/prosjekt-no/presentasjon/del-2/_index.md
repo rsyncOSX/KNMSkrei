@@ -111,7 +111,7 @@ Smøringen omfatter også trykkreduksjon og oljefordeling til motor, turboblåse
 - **Oppstart:** hovedmotorene startes med trykkluft og har i tillegg kaldstartsystem.
 - **Startluftanlegg:** kartlegg luftveiene fra kompressorer og beholdere til hver forbruker.
 - **Kapasitet og trykk:** registrer beholdervolum, arbeidstrykk, trykkgrenser og sikkerhetsventiler.
-- **Åpne punkter:** 30 bar er en foreløpig antakelse og må bekreftes før prøving eller drift. Starter hjelpemotorene med trykkluft eller 24 V startmotor? Kildene spriker. Krav til sertifisering av trykkbeholdere avklares.
+- **Åpne punkter:** håndboken oppgir kompressorenes arbeidstrykk til 30 kg/cm² (ca. 29 bar); bekreft før prøving eller drift. Håndboken oppgir 24 V elektrisk starter for hjelpemotorene; kontroller om det også finnes luftstart. Krav til sertifisering av trykkbeholdere avklares.
 
 Startluft: Registrer kompressordrift og reserveforsyning. Et sentralt spørsmål er hvordan luftforsyningen bygges opp fra tomme beholdere, slik at det første hjelpeaggregatet kan startes.
 

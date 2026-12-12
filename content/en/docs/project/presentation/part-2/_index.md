@@ -111,7 +111,7 @@ Lubrication also includes pressure reduction and oil distribution to the engine,
 - **Starting:** the main engines are started with compressed air and also have a cold-starting system.
 - **Starting-air system:** trace the air lines from compressors and receivers to every consumer.
 - **Capacity and pressure:** record receiver volume, working pressure, pressure limits and safety valves.
-- **Open points:** 30 bar is a provisional assumption and must be confirmed before testing or operation. Do the auxiliary engines start with compressed air or a 24 V starter motor? The sources disagree. Requirements for certification of pressure vessels are to be clarified.
+- **Open points:** the handbook gives the compressors’ working pressure as 30 kg/cm² (about 29 bar); confirm before testing or operation. The handbook states a 24 V electric starter for the auxiliary engines; check whether air starting is also fitted. Requirements for certification of pressure vessels are to be clarified.
 
 Starting air: record compressor operation and reserve supply. A key question is how the air supply is built up from empty receivers so that the first auxiliary set can be started.
 

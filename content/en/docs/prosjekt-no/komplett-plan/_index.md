@@ -87,10 +87,12 @@ Se Vedlegg B for kildeliste.
 ### 2.4 Hjelpemaskineri og strøm
 | Opplysning | Verdi | Status |
 | :--- | :--- | :--- |
-| Hjelpemotorer | 2 × Perkins P4(M), 38 hk ved 1 800 o/min | 🟡 Historisk; firesylindret diesel på bilde |
+| Hjelpemotorer | 2 × Perkins, firesylindret firetakts diesel, ferskvannskjølt, 38 BHK ved 1 800 o/min; 24 V elektrisk starter og 24 V dynamo | 🟡 Håndboken; firesylindret diesel på bilde |
 | Generator (ett aggregat) | **HANSA SG 25 4**, Motorenfabrik Hamburg-Bahrenfeld. **26 kVA · 440 V · 34,1 A · cos φ 0,8 · 1 800 o/min · 60 Hz**. Gen.nr. 642 7?7. Magnetisering ca. 38 V | ✅ Merkeskilt (enkelte tegn uleselige) |
-| Generator, historisk oppgitt | 27,5 kVA | 🟡 Avvik mot skiltet avklares per aggregat |
-| Reimdrevet enhet over generatoren | Trolig kompressor | ❓ |
+| Generator, historisk oppgitt | 27,4 kVA (27,5 kVA i kapittel 5), selvregulert, 3-fase, 440 V, 60 Hz | 🟡 Avvik mot skiltet avklares per aggregat |
+| Spenningsregulator | På skott 49 over hver generator | 🟡 Håndboken |
+| Kompressor over generatoren | Poppe WP 2340 S, to-trinns, 0,127 m³/min ved 30 kg/cm²; 3 kileremmer Continental 13 × 1250 og Conax-clutch | 🟡 Håndboken; reimdrift på bilde |
+| Startluftbeholdere | Én per kompressor, over hjelpemotorene | 🟡 Håndboken |
 | Hovedtavle | Bygget i **Kristiansand S, Norway** (produsentskilt delvis lesbart) | ✅ Bilde |
 | Primærnett | **440 V, 3-fase, 60 Hz** | ✅ Merkeskilt og frekvensmåler 57–63 Hz for gen. I og II |
 | Sekundærnett | **220 V** og **115 V** via transformatorer (*Trafo 440/220* og *Trafo 440/115*) | ✅ Tavle og målepanel |
@@ -224,8 +226,8 @@ Hovedmotorene følger en egen plan (§7.1).
 * **Arbeidstrykk:** 30 bar er en foreløpig antakelse og må bekreftes.
 * **Trykkbeholdere:** registrer volum, trykk og merking. Avklar sertifiseringskrav; tykkelsesmåling og trykkprøving av godkjent kontrollorgan.
 * **Oppbygging fra tomme beholdere:** avklar hvordan første aggregat startes når beholderne er tomme (startmotor, landkompressor eller reserveflaske).
-* **Hjelpemotorer:** start skjer med trykkluft eller 24 V startmotor; kildene spriker og dette må kartlegges. Full mekanisk overhaling etter tilstand. Behold originale skilt.
-* **Reimdrevet enhet over generatoren:** identifiser (trolig kompressor).
+* **Hjelpemotorer:** håndboken oppgir 24 V elektrisk starter, mens møtet 10. desember 2026 omtalte luftstart; kontroller om bord. Full mekanisk overhaling etter tilstand, etter «Workshop Manual for Perkins Diesel». Behold originale skilt.
+* **Kompressorer (Poppe WP 2340 S):** demonter og overhal; kontroller kileremmer og Conax-clutch. Reservedeler etter Poppe-brosjyren.
 
 ### 7.4 Rørsystemer
 * **Smøreolje:** forsmøring, trykk- og returpumper, filtre, kjølere, trykkreduksjon og oljefordeling til motor, turboblåser, fasingsgir og reverseringsgir.
@@ -543,10 +545,9 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Hvilken løfteløsning og løftevei skal brukes når hovedmotorene løftes ut?
 * Er instrumentene på motorpanelet mekaniske eller elektriske?
 * Hva betyr skalaen 85–155 på «Pumpeåpning»?
-* Starter hjelpemotorene med trykkluft eller 24 V startmotor?
+* Håndboken oppgir 24 V elektrisk starter for hjelpemotorene. Finnes det også luftstart om bord?
 * Hva er arbeidstrykket i startluftanlegget?
 * Hvordan er eksosen ført på Skrei, og hva er isolasjonen laget av?
-* Hva er den reimdrevne enheten over generatoren?
 * Hvilken vernestatus har Skrei, og under hvilket regelverk skal hun seile? (Se §16.)
 * Skal STK-data synkroniseres til land, og hvem skal ha tilgang?
 
@@ -666,8 +667,8 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på 
 | **Reverseringsgir** | Hydrauliske koblinger |
 | **V-drev** | Ett per motor, med trykk- og temperaturmåling på panelet |
 | **Propellaksler** | Braketter og hylse |
-| **Hjelpemotorer** | Perkins P4(M), firesylindret diesel, 38 hk ved 1 800 o/min |
-| **Startluftanlegg** | Kompressor og trykkluftbeholdere |
+| **Hjelpemotorer** | Perkins, firesylindret firetakts diesel, 38 BHK ved 1 800 o/min |
+| **Startluftanlegg** | Poppe WP 2340 S-kompressor på hver generator og én startluftbeholder per kompressor |
 | **Generatorer** | HANSA SG 25 4, 26 kVA, 440 V, 3-fase, 60 Hz |
 | **Hovedtavle** | Produsent fra Kristiansand. Skrusikringer, pakkebrytere og jordvoltmetre for 440, 220 og 115 V |
 | **Transformatorer** | 440/220 V og 440/115 V |

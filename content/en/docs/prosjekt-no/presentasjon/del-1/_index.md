@@ -71,8 +71,12 @@ Beregning: 360° / 18 = 20° og 2100 / 60 × 18 = 630 forbrenninger per sekund. 
 
 ## Hjelpeaggregater og strømsystem
 
-- **Hjelpeaggregater:** to dieselmotorer (historisk oppgitt Perkins P4(M), **38 hk ved 1 800 o/min**) med HANSA-generator.
-- **HANSA-generator SG 25 4:** **26 kVA · 440 V · 60 Hz · 1 800 o/min** ifølge ett merkeskilt om bord. Historisk oppgitt: 27,5 kVA.
+- **Hjelpemotorer:** to firesylindrede firetakts dieselmotorer (Perkins), ferskvannskjølt, **38 BHK ved 1 800 o/min**. Hver har 24 V elektrisk starter, 24 V likestrømsdynamo, ferskvanns- og sjøvannspumpe og trykkregulator.
+- **Montering:** hvert aggregat står på seks vibrasjonsdempere på et aluminiumsfundament, festet til langskipsdrager «C» og sidespantene.
+- **HANSA-generator SG 25 4:** direkte drevet av hjelpemotoren. Selvregulert 3-fase vekselstrømsgenerator, 440 V, 60 Hz, **27,4 kVA** ifølge håndboken. Ett merkeskilt om bord viser **26 kVA · 1 800 o/min**.
+- **Spenningsregulator:** på skott 49 over hver generator; drosselspole, transformator, likeretter og kondensator (se fig. 5.1.2).
+- **Kompressor:** Poppe **WP 2340 S** på hver generator, drevet med tre kileremmer og Conax-clutch fra generatorens gjennomgående aksel. Ensylindret to-trinns høytrykkskompressor, **0,127 m³/min ved 30 kg/cm²**, sjøvannskjølt fra hjelpemotorens kjølesystem.
+- **Startluftbeholdere:** én per kompressor, montert i fundamenter på spantene over hjelpemotorene.
 - **440 V · 60 Hz:** generatorene leverer til hovedtavlen, med sikringer og pakkebrytere.
 - **220 V og 115 V vekselstrøm:** via transformatorer fra 440 V-nettet.
 - **24 V likestrøm:** likeretter og batteri, blant annet til nødlys, lanterner og alarmer.
@@ -83,14 +87,14 @@ Detaljer på siden [Electrical installation]({{< relref "/docs/electrical-instal
 
 ![Hjelpediesel, generator og reimdrevet utstyr i maskinrommet](/images/skrei/IMG_2410.jpg)
 
-*Hjelpeaggregatet med reimdrevet utstyr over generatoren.*
+*Hjelpeaggregatet med kompressoren over generatoren.*
 
 ![HANSA-generatorens merkeskilt med 26 kVA, 440 volt og 60 hertz](/images/skrei/IMG_2409.jpg)
 
 *HANSA-generatorens merkeskilt.*
 
-Den reimdrevne enheten kan være en kompressor. Identitet og funksjon avklares ut fra merkeskilt og tilkoblinger. Startluft for hjelpemotorene er omtalt under «Startluft og oppstart» i [del 2]({{< relref "/docs/prosjekt-no/presentasjon/del-2/_index.md#startluft-og-oppstart" >}}).
+Den reimdrevne enheten over generatoren er startluftkompressoren. Kompressoren er produsert i Vest-Tyskland av Wilhelm Poppe GmbH, og generatoren av Hansa-Motoren Fabrik. Kileremmene er Continental 13 × 1250. For hjelpemotorene viser håndboken til «Workshop Manual for Perkins Diesel», og for kompressorens reservedeler til Poppe-brosjyren. Startluft er omtalt under «Startluft og oppstart» i [del 2]({{< relref "/docs/prosjekt-no/presentasjon/del-2/_index.md#startluft-og-oppstart" >}}).
 
-Generatorskiltet viser også 34,1 A og effektfaktor 0,8, tilsvarende 20,8 kW ved oppgitt effektfaktor. Avviket mot 27,5 kVA i håndboken avklares, og merkedata registreres for hvert aggregat.
+Generatorskiltet viser også 34,1 A og effektfaktor 0,8, tilsvarende 20,8 kW ved oppgitt effektfaktor. Avviket mot håndbokens 27,4 kVA (27,5 kVA i kapittel 5) avklares, og merkedata registreres for hvert aggregat.
 
-Håndboken oppgir to 12 V batterier i serie, 200 Ah, og 24 V startmotorer for hjelpemotorene. Dette er historiske installasjonsdata, ikke bekreftelse på alle komponentene som står om bord i dag.
+Håndboken oppgir to 12 V batterier i serie, 200 Ah, og 24 V elektriske startere for hjelpemotorene. Dette er historiske installasjonsdata, ikke bekreftelse på alle komponentene som står om bord i dag.

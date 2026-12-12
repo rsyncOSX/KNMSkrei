@@ -98,10 +98,12 @@ See Appendix B for the list of sources.
 
 | Item | Value | Status |
 | :--- | :--- | :--- |
-| Auxiliary engines | 2 × Perkins P4(M), 38 hp at 1,800 rpm | 🟡 Historical; four-cylinder diesel in photograph |
+| Auxiliary engines | 2 × Perkins, four-cylinder four-stroke diesel, fresh-water cooled, 38 BHP at 1,800 rpm; 24 V electric starter and 24 V dynamo | 🟡 Handbook; four-cylinder diesel in photograph |
 | Generator (one set) | **HANSA SG 25 4**, Motorenfabrik Hamburg-Bahrenfeld. **26 kVA · 440 V · 34.1 A · cos φ 0.8 · 1,800 rpm · 60 Hz**. Gen. no. 642 7?7. Excitation approx. 38 V | ✅ Nameplate (some characters illegible) |
-| Generator, historically stated | 27.5 kVA | 🟡 Discrepancy with the nameplate to be resolved for each set |
-| Belt-driven unit above the generator | Probably a compressor | ❓ |
+| Generator, historically stated | 27.4 kVA (27.5 kVA in Chapter 5), self-regulating, three-phase, 440 V, 60 Hz | 🟡 Discrepancy with the nameplate to be resolved for each set |
+| Voltage regulator | On bulkhead 49 above each generator | 🟡 Handbook |
+| Compressor above the generator | Poppe WP 2340 S, two-stage, 0.127 m³/min at 30 kg/cm²; three Continental 13 × 1250 V-belts and Conax clutch | 🟡 Handbook; belt drive in photograph |
+| Starting-air receivers | One per compressor, above the auxiliary engines | 🟡 Handbook |
 | Main switchboard | Built in **Kristiansand S, Norway** (maker’s plate partly legible) | ✅ Photograph |
 | Primary network | **440 V, 3-phase, 60 Hz** | ✅ Nameplate and frequency meters 57–63 Hz for gen. I and II |
 | Secondary networks | **220 V** and **115 V** via transformers (*Trafo 440/220* and *Trafo 440/115*) | ✅ Switchboard and meter panel |
@@ -248,8 +250,8 @@ The main engines follow their own plan (section 7.1).
 - **Working pressure:** 30 bar is a provisional assumption and must be confirmed.
 - **Pressure vessels:** record volume, pressure and markings. Clarify certification requirements; thickness measurement and pressure testing by an approved inspection body.
 - **Build-up from empty receivers:** clarify how the first set is started when the receivers are empty (starter motor, shore compressor or reserve bottle).
-- **Auxiliary engines:** starting is by compressed air or a 24 V starter motor; the sources disagree and this must be surveyed. Full mechanical overhaul according to condition. Keep original plates.
-- **Belt-driven unit above the generator:** identify (probably a compressor).
+- **Auxiliary engines:** the handbook states a 24 V electric starter, while the meeting on 10 December 2026 mentioned air starting; check aboard. Full mechanical overhaul according to condition, following the “Workshop Manual for Perkins Diesel”. Keep original plates.
+- **Compressors (Poppe WP 2340 S):** dismantle and overhaul; check the V-belts and Conax clutch. Spare parts according to the Poppe brochure.
 
 ### 7.4 Piping systems
 
@@ -588,10 +590,9 @@ Alignment of the shaft line and testing of propulsion take place after launching
 - Which lifting solution and lifting route will be used when the main engines are lifted out?
 - Are the instruments on the engine panel mechanical or electrical?
 - What does the 85–155 scale on “Pumpeåpning” mean?
-- Do the auxiliary engines start with compressed air or a 24 V starter motor?
+- The handbook states a 24 V electric starter for the auxiliary engines. Is there also air starting aboard?
 - What is the working pressure of the starting-air system?
 - How is the exhaust routed on Skrei, and what is the insulation made of?
-- What is the belt-driven unit above the generator?
 - What heritage status does Skrei have, and under which regulations is she to sail? (See section 16.)
 - Should STK data be synchronised ashore, and who should have access?
 
@@ -717,8 +718,8 @@ The answers may change the work scope and budget significantly, and should there
 | **Reverse gearbox** | Hydraulic clutches |
 | **V-drive** | One per engine, with pressure and temperature gauges on the panel |
 | **Propeller shafts** | Brackets and stern tube |
-| **Auxiliary engines** | Perkins P4(M), four-cylinder diesel, 38 hp at 1,800 rpm |
-| **Starting-air system** | Compressor and compressed-air receivers |
+| **Auxiliary engines** | Perkins, four-cylinder four-stroke diesel, 38 BHP at 1,800 rpm |
+| **Starting-air system** | Poppe WP 2340 S compressor on each generator and one starting-air receiver per compressor |
 | **Generators** | HANSA SG 25 4, 26 kVA, 440 V, 3-phase, 60 Hz |
 | **Main switchboard** | Maker in Kristiansand. Screw-in fuses, rotary switches and earth voltmeters for 440, 220 and 115 V |
 | **Transformers** | 440/220 V and 440/115 V |
