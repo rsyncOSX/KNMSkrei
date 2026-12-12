@@ -12,8 +12,6 @@ Overordnet plan, første utkast desember 2026. Planen er et hovedtema på [møte
 ## Utgangspunkt
 
 - **Én reservemotor.** Prosjektet har bare én reservemotor, og den står på Marinemuseet (MMU). Vi ønsker to, men må klare oss med én hvis det ikke går å skaffe flere.
-- **Motoren på Fiskerimuseet** tas ikke med i planen. Det kan fort bli for vanskelig å få noe ut av den.
-- **Sverre (Svela)** har ikke motor, men har deler og kanskje verktøy som prosjektet kan få.
 - **Begge motorene om bord må ut.** Det er mye arbeid på rørsystemene i maskinrommet, og det krever trolig at motorene løftes ut.
 - **Ingen statussjekk om bord.** Vi forsøker ikke å vurdere eller prøvekjøre motorene mens de står i Skrei.
 - **Alle motorer sjekkes og gjøres klar på verksted** før de settes om bord.
