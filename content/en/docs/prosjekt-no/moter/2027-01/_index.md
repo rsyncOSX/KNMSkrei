@@ -27,11 +27,12 @@ aliases:
    - 3.3 Generatorene: hvem overhaler, og følger de hjelpemotorene til Mandal? (Leif Rune)
    - 3.4 Kontakt med Sverre (svela.no) om deler, drivaksler og motorer
    {.agenda-sub}
-4. Besøket i England 4.–7. mars 2027: hva ønsker vi å få ut av besøket?
-   - 4.1 Deltic-ressurser
-   - 4.2 Kompetanseoverføring satt i system
-   - 4.3 Erfaringer de har gjort
-   - 4.4 Det praktiske rundt besøket (reise, deltakere, program)
+4. [Besøket i England 4.–7. mars 2027](besok-england/): hva ønsker vi å få ut av besøket? Se [utkast til spørsmål](besok-england/)
+   - 4.1 Kontakt: Antony S Kornas, B Eng C Eng FIRSE FIET, Company Secretary i [Deltic Preservation Society](https://www.thedps.co.uk) (DPS), Barrow Hill, Storbritannia
+   - 4.2 Deltic-ressurser
+   - 4.3 Kompetanseoverføring satt i system
+   - 4.4 Erfaringer de har gjort
+   - 4.5 Det praktiske rundt besøket (reise, deltakere, program)
    {.agenda-sub}
 5. Hjelpemotorer til Mandal
    - 5.1 Med eller uten generatorer

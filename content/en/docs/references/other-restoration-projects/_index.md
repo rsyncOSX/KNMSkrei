@@ -13,6 +13,8 @@ Sources reviewed on **1 November 2026**. A restored vessel does not necessarily 
 
 The society maintains preserved Class 55 locomotives and Napier Deltic power units. Its restoration of **power unit 430 for 55009 Alycidon** is a particularly useful engine-level case study. The unit had last run in 1981; published work includes replacement hoses and injector-pocket seals, phasing-case overhaul and generator refurbishment. Its installation and return to use were reported in late 2025.
 
+The DPS is one of the project's main contacts in England. Our contact is Antony S Kornas, B Eng C Eng FIRSE FIET, DPS Company Secretary.
+
 - [Engine inspection and power unit 430 restoration report](https://www.thedps.co.uk/post/good-news-for-suspect-napier-power-unit) — a first-hand account with photographs and named specialist contractors.
 - [Completed power unit installation](https://www.railforum.uk/2025/12/volunteer-led-overhaul-sees-13-ton-napier-power-unit-fitted-to-iconic-deltic/) — Rail Forum's December 2025 report.
 - [Society workshop news](https://www.thedps.co.uk/news) — continuing maintenance and restoration reports, including further phasing-case work in September 2026.

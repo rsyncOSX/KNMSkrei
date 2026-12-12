@@ -7,6 +7,12 @@ description: "Background material, heritage sources, related restoration project
 
 All external web references for the KNM Skrei engine department documentation are collected in this section.
 
+## Main contacts in England
+
+- [Deltic Preservation Society](https://www.thedps.co.uk) (DPS), Barrow Hill, United Kingdom. Our contact is Antony S Kornas, B Eng C Eng FIRSE FIET, DPS Company Secretary. The project visits the society 4–7 March 2027. For the society's own Deltic restoration work, see [Other Deltic restoration projects](other-restoration-projects/#deltic-preservation-society--barrow-hill-united-kingdom).
+
+## Background and further reading
+
 - [Nasty/Tjeld class and Napier Deltic engines](vessels-and-engines/): background on the vessel class and its engines, including reported class machinery specifications.
 - [Napier heritage links](links/): English-language sources about Napier Deltic engines.
 - [Other Deltic restoration projects](other-restoration-projects/): engine rebuilds and related marine preservation projects, with links and status notes.
