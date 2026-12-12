@@ -19,7 +19,7 @@ Det er svært betryggende for maskinprosjektet på KNM Skrei at flere med samme 
 
 ## Videre arbeid
 
-1. Bent Smørsteen setter i gang asbestsaneringen (Isegran fartøyvernsenter). Isegran tar mål av alle isolasjonsmatter, slik at nye kan lages på mål, enten av Isegran eller av andre. Det gjelder:
+1. Bent Smørsteen setter i gang asbestsaneringen (Isegran Fartøyvernsenter). Isegran tar mål av alle isolasjonsmatter, slik at nye kan lages på mål, enten av Isegran eller av andre. Det gjelder:
    * eksos på hovedmotorene
    * eksos på hjelpemotorene
    * isolasjon på kompressor/turbiner

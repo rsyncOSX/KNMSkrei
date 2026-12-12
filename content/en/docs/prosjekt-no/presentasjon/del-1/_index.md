@@ -17,7 +17,8 @@ aliases:
 
 **Fagmiljøer og samarbeid.**
 
-- Isegran fartøyvernsenter: asbestsanering og nye isolasjonsmatter.
+- Isegran Fartøyvernsenter: asbestsanering og nye isolasjonsmatter. Har hovedansvaret for skrogarbeidene, som ikke er en del av dette prosjektet.
+- Engelsviken Slipp AS: møte og befaring 7. januar 2027.
 - Deltic-miljøer i Storbritannia: besøk i England 4.–7. mars 2027 for kompetanse og erfaringer.
 
 ## To Napier Deltic T18-37K

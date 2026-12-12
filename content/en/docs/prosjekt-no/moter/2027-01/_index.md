@@ -41,7 +41,7 @@ aliases:
    - 5.4 Maskinluken: settes den på igjen etter løftet?
    - 5.5 Demontering og overhaling av trykkluftkompressorene
    {.agenda-sub}
-6. Engelsviken slipp
+6. Engelsviken Slipp AS
    - 6.1 Status etter befaringen 7. januar 2027, og hva de tenker om innsatsen
    {.agenda-sub}
 7. Etablering av motorverksted på MMU

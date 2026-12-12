@@ -17,7 +17,8 @@ aliases:
 
 **Specialist communities and cooperation.**
 
-- Isegran fartøyvernsenter (vessel conservation centre): asbestos removal and new insulation mats.
+- Isegran Fartøyvernsenter (vessel conservation centre): asbestos removal and new insulation mats. Main responsibility for the hull work, which is not part of this project.
+- Engelsviken Slipp AS (slipway): meeting and inspection on 7 January 2027.
 - Deltic communities in the United Kingdom: visit to England on 4–7 March 2027 for competence and experience.
 
 ## Two Napier Deltic T18-37K engines
