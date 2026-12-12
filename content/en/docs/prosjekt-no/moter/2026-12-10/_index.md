@@ -42,7 +42,7 @@ Samtidig er det svært viktig å kontrollere og kartlegge tilstanden på motoren
 
 ## Hjelpemotorer
 
-Begge hjelpemotorene har drivremmer og en kompressor som lager trykkluft til luftstart av både hovedmotorene og hjelpemotorene. Mandal ønsker å ta ansvaret for å overhale hjelpemotorene. I utgangspunktet kan det være en fordel å sende begge hjelpemotorene med generator til Mandal.
+Begge hjelpemotorene har drivremmer og en kompressor som lager trykkluft til luftstart av hovedmotorene. Hjelpemotorene starter med 24 V elektrisk starter. Mandal ønsker å ta ansvaret for å overhale hjelpemotorene. I utgangspunktet kan det være en fordel å sende begge hjelpemotorene med generator til Mandal.
 
 Trykkluftkompressorene, én på hver hjelpemotor, bør demonteres og overhales av prosjektet.
 
