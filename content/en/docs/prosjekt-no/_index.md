@@ -23,6 +23,8 @@ Målet er at Skrei kan seile som museumsfartøy, med Napier Deltic-hovedmotorer 
 
 Den detaljerte planen for maskinrom, instrumentering og skipsteknisk kontrollsystem (STK) står i [Den komplette planen](komplett-plan/). Bakerst i den står en [liste over hovedkomponentene](komplett-plan/#liste-hovedkomponenter) om bord.
 
+Planen for å løfte ut, overhale og bytte hovedmotorene står under [Hovedmotorer](hovedmotorer/), med en [hovedplan for restaurering og bytte](hovedmotorer/hovedplan/).
+
 ## Deltakere
 
 Deltakerne i prosjektet for maskin- og elektrodetaljen (5. detaljen):
