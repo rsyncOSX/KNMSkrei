@@ -92,7 +92,7 @@ Rekkefølgen er: reservemotoren gjøres klar først, deretter byttes én side om
 
 Skrei ligger på slipp, og motorene kan ikke prøvekjøres om bord. Vi må derfor undersøke om det er mulig å prøvestarte motorene på land **før** de settes om bord. Da kan feil finnes og rettes på verksted, i stedet for etter et nytt løft. Punkter som må avklares:
 
-- **Prøvebenk:** Finnes det en benk, eller et verksted med benk, som kan ta en Napier Deltic? Kan vi bygge et enkelt stativ for prøvestart (se også stativ for hovedmotor på [møteagendaen](../../../meetings/2027-01/))?
+- **Prøvebenk:** Finnes det en benk, eller et verksted med benk, som kan ta en Napier Deltic? Kan vi bygge et enkelt stativ for prøvestart?
 - **Hjelpesystemer:** Kjølevann, drivstoff, smøreolje, startluft, eksos og instrumentering må kobles midlertidig.
 - **Belastning:** Uten vannbrems eller annen last kan motoren bare kjøres på tomgang og lav belastning. Hva er nok for å godkjenne en motor?
 - **Sted og tillatelser:** Støy, eksos og brannsikring der prøvestarten skal skje.
