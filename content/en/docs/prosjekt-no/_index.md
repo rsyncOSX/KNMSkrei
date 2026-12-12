@@ -27,6 +27,8 @@ Den detaljerte planen for maskinrom, instrumentering og skipsteknisk kontrollsys
 
 Planen for å løfte ut, overhale og bytte hovedmotorene står under [Hovedmotorer](hovedmotorer/), med en [hovedplan for restaurering og bytte](hovedmotorer/hovedplan/).
 
+Agenda og referater fra prosjektmøtene står under [Møter og agenda](moter/).
+
 ## Deltakere
 
 Deltakerne i prosjektet for maskin- og elektrodetaljen (5. detaljen):

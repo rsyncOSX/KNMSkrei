@@ -1,7 +1,7 @@
 ---
 title: "Plan for maskinrom, instrumentering og skipsteknisk kontrollsystem (STK)"
 linkTitle: "Den komplette planen"
-weight: 40
+weight: 10
 description: "Den komplette planen for kartlegging, restaurering og ny igangkjøring av maskinrommet på KNM Skrei, med instrumentering og nytt skipsteknisk kontrollsystem (STK). Første utkast, 30. november 2026."
 ---
 

@@ -1,9 +1,11 @@
 ---
 title: "Møte og befaring 10. desember 2026"
-linkTitle: "10. desember 2026 (NO)"
+linkTitle: "10. desember 2026"
 weight: 10
 date: 2026-12-10
 description: "Oppsummering av møte og befaring om bord på KNM Narvik og KNM Skrei, torsdag 10. desember 2026."
+aliases:
+  - /docs/meetings/2026-12-10/
 ---
 
 | | |

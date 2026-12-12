@@ -1,8 +1,10 @@
 ---
 title: "Neste møte, KNM Narvik, 28. januar 2027"
-linkTitle: "28. januar 2027 (NO, agenda)"
+linkTitle: "28. januar 2027 (agenda)"
 weight: 5
 description: "Foreløpig agenda og deltakere for neste møte i aktre messe på KNM Narvik, torsdag 28. januar 2027."
+aliases:
+  - /docs/meetings/2027-01/
 ---
 
 | | |
@@ -17,7 +19,7 @@ description: "Foreløpig agenda og deltakere for neste møte i aktre messe på K
 1. Velkommen og godkjenning av [referatet fra 10. desember 2026](../2026-12-10/)
 2. Hovedmotorer
    - 2.1 Status for motoren på Marinemuseet (MMU)
-   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer](../../prosjekt-no/hovedmotorer/hovedplan/)
+   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer](../../hovedmotorer/hovedplan/)
    {.agenda-sub}
 3. Oppfølging fra forrige møte
    - 3.1 Asbestsanering og oppmåling av isolasjonsmatter (Isegran)

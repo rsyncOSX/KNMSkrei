@@ -1,7 +1,7 @@
 ---
 title: "Hovedmotorer"
 linkTitle: "Hovedmotorer"
-weight: 35
+weight: 20
 description: "Restaurering og bytte av de to Napier Deltic-hovedmotorene på KNM Skrei."
 ---
 

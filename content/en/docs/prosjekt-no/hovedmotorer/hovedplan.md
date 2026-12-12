@@ -10,7 +10,7 @@ Begge hovedmotorene løftes ut av Skrei. Det gjøres ingen statussjekk av motore
 {{% /alert %}}
 
 {{% alert title="Arbeidsdokument" color="info" %}}
-Overordnet plan, første utkast desember 2026. Planen er et hovedtema på [møtet i januar 2027](../../../meetings/2027-01/) og blir revidert etter hvert som vi lærer motorene å kjenne.
+Overordnet plan, første utkast desember 2026. Planen er et hovedtema på [møtet i januar 2027](../../moter/2027-01/) og blir revidert etter hvert som vi lærer motorene å kjenne.
 {{% /alert %}}
 
 ## Utgangspunkt
