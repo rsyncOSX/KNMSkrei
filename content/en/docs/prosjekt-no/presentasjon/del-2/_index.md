@@ -3,12 +3,14 @@ title: "Del 2: Omfang"
 linkTitle: "Del 2"
 weight: 20
 description: "Restaureringsprosjektet og driften når Skrei er sjøklar."
+aliases:
+  - /docs/prosjekt-no/del-2/
 ---
 
 ## Restaurering: kartlegging først
 
 - **Kartlegg** tilstand og historikk før arbeidsomfang og ressursbehov fastsettes.
-- **Sikkerhet først:** ingen dreiing, trykksetting eller spenning før kartleggingen. Asbestprøver før arbeid på isolasjon, pakninger og tavler.
+- **Sikkerhet først:** ingen dreiing, trykksetting eller spenning før kartleggingen. Hovedmotorene dreies ikke om bord. Asbestprøver før arbeid på isolasjon, pakninger og tavler.
 - **Hovedmotorene løftes ut.** Begge hovedmotorene løftes ut, uten statussjekk om bord. Alt arbeid på hovedmotorene gjøres på land. Se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}).
 - **Arbeidsplan per system** med ansvar, fagfolk, deler og godkjenningskriterier, samordnet med skrog-, dekks- og dokkarbeid.
 
@@ -28,11 +30,11 @@ Hver fase har krav som må være oppfylt før neste fase starter. STK bygges par
 
 | Fase | Maskinrom og elektrisk anlegg | STK | Krav før neste fase |
 |---|---|---|---|
-| 0. Forarbeid | Dokumentasjon, løftevurdering, avfukting, foto og merking | – | Dokumentasjon samlet, løft vurdert |
-| 1. Kartlegging | Boroskop, oljeprøver, asbestprøver, isolasjonsmåling | Alle instrumenter og givere kartlagt | Tilstandsrapport per system |
+| 0. Forarbeid | Dokumentasjon, løfteplan for hovedmotorene, avfukting, foto og merking | – | Dokumentasjon samlet, løfteplan klar |
+| 1. Kartlegging | Boroskop og oljeprøver (hovedmotorene på verksted), asbestprøver, isolasjonsmåling | Alle instrumenter og givere kartlagt | Tilstandsrapport per system |
 | 2. Avklaring og plan | Omfang: om bord eller på land (hovedmotorene alltid på land), overhaling eller reparasjon | Konsept avklart med vernemyndighet | Godkjent plan og budsjett |
 | 3. Demontering og løft | Komponenter til verksted, tomt rom inspiseres | Prototyp på benk | Komponenter i land |
-| 4. Overhaling | Overhaling og benketesting | Benktest | Komponenter godkjent |
+| 4. Overhaling | Overhaling og benketesting; prøvestart av hovedmotorene på land, hvis mulig | Benktest | Komponenter godkjent |
 | 5. Montering | Gjeninstallasjon, oppretting av aksellinjen etter sjøsetting | Installasjon, én motor av gangen | Isolasjonsmåling godkjent |
 | 6. Igangkjøring | Trinnvis igangkjøring og prøvetur | Logging fra første oppstart | Prøveprotokoll og driftskort |
 
@@ -78,7 +80,7 @@ Roller, eksterne kontakter og 14 spørsmål om regelverk (R1–R14) står i [Den
 - **Forberedelse:** inspeksjon, rengjøring og trykktest av kjølesystem og startluft.
 - **Forsmøring og dreiing:** motoren dreies for hånd med full oljesirkulasjon.
 - **Motoring:** motoren dreies med startluft uten drivstoff; trykk og lekkasjer kontrolleres.
-- **Første start:** kort tomgang ved kai med overvåking av trykk og temperaturer.
+- **Første start:** kort tomgang ved kai med overvåking av trykk og temperaturer. Hovedmotorene kan ikke prøvekjøres om bord mens Skrei står på slipp; de prøvestartes på land før de settes om bord, hvis det er mulig.
 - **Belastning:** gradvis økt last, først ved kai og deretter på prøvetur.
 
 ## Hovedmotor og sentrale komponenter
@@ -102,7 +104,7 @@ Roller, eksterne kontakter og 14 spørsmål om regelverk (R1–R14) står i [Den
 - **Drivstoff:** sirkulasjon, filtrering og priming.
 - **Innsprøytning:** én innsprøytningspumpe og dyse per sylinder.
 
-Kartlegg utførelse og tilstand for hver motor. Kartlegg kraftuttak, hjelpedrifter og reverseringsgirets hydraulikk. Dokumenter aksellinjen og propellen videre akterover i underlaget for installasjonen om bord.
+Kartlegg utførelse og tilstand for hver motor på verksted, etter at den er løftet ut. Kartlegg kraftuttak, hjelpedrifter og reverseringsgirets hydraulikk. Dokumenter aksellinjen og propellen videre akterover i underlaget for installasjonen om bord.
 
 Smøringen omfatter også trykkreduksjon og oljefordeling til motor, turboblåser, fasingsgir og reverseringsgir. Følg smøre-, kjøle- og drivstoffsystemene gjennom pumper, filtre, ventiler, forbrukere og retur. Knytt motorens systembeskrivelse til tanker, rør og ventiler om bord.
 
@@ -177,9 +179,11 @@ Intervallene er utvalgte historiske servicepunkter, ikke komplette sjekklister. 
 
 ### Reservemotorer
 
-- Vurder behovet for **én eller to reservemotorer** ut fra tilstand, deletilgang og konsekvens av driftsstans.
+- **Én reservemotor i dag.** Den står på Marinemuseet (MMU), gjøres klar på verksted og settes inn først.
+- **Etter byttet** blir én overhalt motor stående som reservemotor på land.
+- **På sikt to reservemotorer.** Når Skrei er sjøsatt, begynner arbeidet med å skaffe en ny (gammel) Deltic, slik at det står to nyoverhalte motorer på land.
 - Kontroller utførelse, kompatibilitet og tilstand før en eventuell anskaffelse.
-- Avklar verksted, lagring og om overhaling kan skje på land uavhengig av seilingssesongen.
+- Avklar verksted og lagring, og om overhaling kan skje på land uavhengig av seilingssesongen.
 
 Felles oversikt over delenumre, beholdning, lagersted og ansvar for etterfylling. Bruk tilstandsfunn og arbeidsplan til å prioritere.
 
