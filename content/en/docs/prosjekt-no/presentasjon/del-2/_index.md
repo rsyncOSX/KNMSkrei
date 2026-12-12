@@ -111,9 +111,9 @@ Smøringen omfatter også trykkreduksjon og oljefordeling til motor, turboblåse
 - **Oppstart:** hovedmotorene startes med trykkluft og har i tillegg kaldstartsystem.
 - **Startluftanlegg:** kartlegg luftveiene fra kompressorer og beholdere til hver forbruker.
 - **Kapasitet og trykk:** registrer beholdervolum, arbeidstrykk, trykkgrenser og sikkerhetsventiler.
-- **Åpne punkter:** håndboken oppgir kompressorenes arbeidstrykk til 30 kg/cm² (ca. 29 bar); bekreft før prøving eller drift. Håndboken oppgir 24 V elektrisk starter for hjelpemotorene; kontroller om det også finnes luftstart. Krav til sertifisering av trykkbeholdere avklares.
+- **Åpne punkter:** håndboken oppgir kompressorenes arbeidstrykk til 30 kg/cm² (ca. 29 bar); bekreft før prøving eller drift. Hjelpemotorene starter med 24 V elektrisk starter. Krav til sertifisering av trykkbeholdere avklares.
 
-Startluft: Registrer kompressordrift og reserveforsyning. Et sentralt spørsmål er hvordan luftforsyningen bygges opp fra tomme beholdere, slik at det første hjelpeaggregatet kan startes.
+Startluft: Registrer kompressordrift og reserveforsyning. Luftforsyningen bygges opp fra tomme beholdere ved at hjelpemotorene startes med 24 V og driver kompressorene. Et ladet batteri er derfor utgangspunktet.
 
 Betjening: turtallsregulator, servo og mekaniske overføringer; hydraulisk kontrollenhet for gir, sperrer og forsinkelse ved girskift; stoppmekanisme og indikator for drivstoffpådrag; luftfordeler, startventiler og tilførsel. Registrer hva som faktisk er montert og i bruk på Skrei. Historisk omtale av kaldstartutstyr er ikke en anbefaling om å bruke det uten en verifisert prosedyre.
 

@@ -98,7 +98,7 @@ See Appendix B for the list of sources.
 
 | Item | Value | Status |
 | :--- | :--- | :--- |
-| Auxiliary engines | 2 × Perkins, four-cylinder four-stroke diesel, fresh-water cooled, 38 BHP at 1,800 rpm; 24 V electric starter and 24 V dynamo | 🟡 Handbook; four-cylinder diesel in photograph |
+| Auxiliary engines | 2 × Perkins, four-cylinder four-stroke diesel, fresh-water cooled, 38 BHP at 1,800 rpm; 24 V electric starter and 24 V dynamo | ✅ 24 V starting confirmed; other data from the handbook |
 | Generator (one set) | **HANSA SG 25 4**, Motorenfabrik Hamburg-Bahrenfeld. **26 kVA · 440 V · 34.1 A · cos φ 0.8 · 1,800 rpm · 60 Hz**. Gen. no. 642 7?7. Excitation approx. 38 V | ✅ Nameplate (some characters illegible) |
 | Generator, historically stated | 27.4 kVA (27.5 kVA in Chapter 5), self-regulating, three-phase, 440 V, 60 Hz | 🟡 Discrepancy with the nameplate to be resolved for each set |
 | Voltage regulator | On bulkhead 49 above each generator | 🟡 Handbook |
@@ -249,8 +249,8 @@ The main engines follow their own plan (section 7.1).
 - **Starting air is a prerequisite for starting the main engines.** Survey the whole air path: compressors, receivers, reducing valves, non-return valves, safety valves, air distributor and consumers.
 - **Working pressure:** 30 bar is a provisional assumption and must be confirmed.
 - **Pressure vessels:** record volume, pressure and markings. Clarify certification requirements; thickness measurement and pressure testing by an approved inspection body.
-- **Build-up from empty receivers:** clarify how the first set is started when the receivers are empty (starter motor, shore compressor or reserve bottle).
-- **Auxiliary engines:** the handbook states a 24 V electric starter, while the meeting on 10 December 2026 mentioned air starting; check aboard. Full mechanical overhaul according to condition, following the “Workshop Manual for Perkins Diesel”. Keep original plates.
+- **Build-up from empty receivers:** the auxiliary engines start on 24 V and drive the compressors, which fill the receivers. The battery must therefore be charged; shore power and the rectifier can charge it.
+- **Auxiliary engines:** started by a 24 V electric starter. Full mechanical overhaul according to condition, following the “Workshop Manual for Perkins Diesel”. Keep original plates.
 - **Compressors (Poppe WP 2340 S):** dismantle and overhaul; check the V-belts and Conax clutch. Spare parts according to the Poppe brochure.
 
 ### 7.4 Piping systems
@@ -590,7 +590,6 @@ Alignment of the shaft line and testing of propulsion take place after launching
 - Which lifting solution and lifting route will be used when the main engines are lifted out?
 - Are the instruments on the engine panel mechanical or electrical?
 - What does the 85–155 scale on “Pumpeåpning” mean?
-- The handbook states a 24 V electric starter for the auxiliary engines. Is there also air starting aboard?
 - What is the working pressure of the starting-air system?
 - How is the exhaust routed on Skrei, and what is the insulation made of?
 - What heritage status does Skrei have, and under which regulations is she to sail? (See section 16.)

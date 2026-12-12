@@ -87,7 +87,7 @@ Se Vedlegg B for kildeliste.
 ### 2.4 Hjelpemaskineri og strøm
 | Opplysning | Verdi | Status |
 | :--- | :--- | :--- |
-| Hjelpemotorer | 2 × Perkins, firesylindret firetakts diesel, ferskvannskjølt, 38 BHK ved 1 800 o/min; 24 V elektrisk starter og 24 V dynamo | 🟡 Håndboken; firesylindret diesel på bilde |
+| Hjelpemotorer | 2 × Perkins, firesylindret firetakts diesel, ferskvannskjølt, 38 BHK ved 1 800 o/min; 24 V elektrisk starter og 24 V dynamo | ✅ 24 V start bekreftet; øvrige data fra håndboken |
 | Generator (ett aggregat) | **HANSA SG 25 4**, Motorenfabrik Hamburg-Bahrenfeld. **26 kVA · 440 V · 34,1 A · cos φ 0,8 · 1 800 o/min · 60 Hz**. Gen.nr. 642 7?7. Magnetisering ca. 38 V | ✅ Merkeskilt (enkelte tegn uleselige) |
 | Generator, historisk oppgitt | 27,4 kVA (27,5 kVA i kapittel 5), selvregulert, 3-fase, 440 V, 60 Hz | 🟡 Avvik mot skiltet avklares per aggregat |
 | Spenningsregulator | På skott 49 over hver generator | 🟡 Håndboken |
@@ -225,8 +225,8 @@ Hovedmotorene følger en egen plan (§7.1).
 * **Startluft er en forutsetning for å starte hovedmotorene.** Kartlegg hele luftveien: kompressorer, beholdere, reduksjonsventiler, tilbakeslagsventiler, sikkerhetsventiler, luftfordeler og forbrukere.
 * **Arbeidstrykk:** 30 bar er en foreløpig antakelse og må bekreftes.
 * **Trykkbeholdere:** registrer volum, trykk og merking. Avklar sertifiseringskrav; tykkelsesmåling og trykkprøving av godkjent kontrollorgan.
-* **Oppbygging fra tomme beholdere:** avklar hvordan første aggregat startes når beholderne er tomme (startmotor, landkompressor eller reserveflaske).
-* **Hjelpemotorer:** håndboken oppgir 24 V elektrisk starter, mens møtet 10. desember 2026 omtalte luftstart; kontroller om bord. Full mekanisk overhaling etter tilstand, etter «Workshop Manual for Perkins Diesel». Behold originale skilt.
+* **Oppbygging fra tomme beholdere:** hjelpemotorene starter med 24 V og driver kompressorene, som fyller beholderne. Batteriet må derfor være ladet; landstrøm og likeretter kan lade det.
+* **Hjelpemotorer:** start med 24 V elektrisk starter. Full mekanisk overhaling etter tilstand, etter «Workshop Manual for Perkins Diesel». Behold originale skilt.
 * **Kompressorer (Poppe WP 2340 S):** demonter og overhal; kontroller kileremmer og Conax-clutch. Reservedeler etter Poppe-brosjyren.
 
 ### 7.4 Rørsystemer
@@ -545,7 +545,6 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Hvilken løfteløsning og løftevei skal brukes når hovedmotorene løftes ut?
 * Er instrumentene på motorpanelet mekaniske eller elektriske?
 * Hva betyr skalaen 85–155 på «Pumpeåpning»?
-* Håndboken oppgir 24 V elektrisk starter for hjelpemotorene. Finnes det også luftstart om bord?
 * Hva er arbeidstrykket i startluftanlegget?
 * Hvordan er eksosen ført på Skrei, og hva er isolasjonen laget av?
 * Hvilken vernestatus har Skrei, og under hvilket regelverk skal hun seile? (Se §16.)
