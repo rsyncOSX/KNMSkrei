@@ -11,7 +11,7 @@ The [T18-37K technical manual]({{< relref "/docs/T18_37K/_index.md" >}}) provide
 
 ## Identification recorded so far
 
-The project contributor has identified one main engine as **engine number 534**, with the modification inscription **PLUS C308-312-313-319**. The associated photograph is shown below.
+The identification recorded so far is summarised below, with the associated photograph.
 
 | Item | Current record |
 | --- | --- |

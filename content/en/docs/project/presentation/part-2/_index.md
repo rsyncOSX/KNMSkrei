@@ -10,7 +10,7 @@ aliases:
 ## Restoration: survey first
 
 - **Survey** condition and history before the work scope and resource needs are defined.
-- **Safety first:** no turning, pressurising or energising before the survey. The main engines are not turned aboard. Asbestos samples before any work on insulation, gaskets and switchboards.
+- **Safety first:** no turning, pressurising or energising before the survey. Asbestos samples before any work on insulation, gaskets and switchboards.
 - **The main engines are lifted out.** Both main engines are lifted out, with no condition check aboard. All work on the main engines is done ashore. See the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian).
 - **A work plan for each system** with responsibilities, specialists, parts and acceptance criteria, coordinated with hull, deck and docking work.
 
@@ -32,13 +32,11 @@ Each phase has requirements that must be met before the next phase starts. The S
 |---|---|---|---|
 | 0. Preparation | Documentation, lifting plan for the main engines, dehumidification, photography and labelling | – | Documentation collected, lifting plan ready |
 | 1. Survey | Borescope and oil samples (main engines in the workshop), asbestos samples, insulation testing | All instruments and sensors surveyed | Condition report for each system |
-| 2. Clarification and plan | Scope: aboard or ashore (main engines always ashore), overhaul or repair | Concept agreed with the heritage authority | Approved plan and budget |
+| 2. Clarification and plan | Scope: aboard or ashore, overhaul or repair | Concept agreed with the heritage authority | Approved plan and budget |
 | 3. Dismantling and lifting | Components to the workshop, empty space inspected | Prototype on the bench | Components ashore |
-| 4. Overhaul | Overhaul and bench testing; test start of the main engines ashore, if possible | Bench test | Components approved |
+| 4. Overhaul | Overhaul and bench testing | Bench test | Components approved |
 | 5. Installation | Reinstallation, shaft-line alignment after launching | Installation, one engine at a time | Insulation test approved |
 | 6. Commissioning | Step-by-step commissioning and sea trial | Logging from the first start-up | Trial report and operating card |
-
-The main engines follow their own plan: they are lifted out without any condition check aboard, and survey, overhaul and test start are done ashore. See the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian).
 
 The project owner approves that the requirements of each phase have been met, on the recommendation of the chief engineer. The phases are described in [The complete plan, section 5]({{< relref "/docs/project/complete-plan/_index.md" >}}#5-phases-and-requirements).
 
@@ -64,7 +62,7 @@ Documentation: establish which documents are needed aboard and at the workshops,
 
 - **Roles:** project owner, project manager, chief engineer, electrical lead, STK lead, documentation lead and health and safety lead.
 - **External specialists:** Napier Deltic, marine electrical, instrument workshop, lifting, asbestos and inspection of pressure vessels.
-- **Governance:** the project owner approves the phase requirements. Changes and deviations are logged.
+- **Governance:** changes and deviations are logged.
 - **Volunteers:** training before working independently.
 
 ### Regulations and heritage status
@@ -80,7 +78,7 @@ Roles, external contacts and 14 questions on regulations (R1–R14) are in [The 
 - **Preparation:** inspection, cleaning and pressure testing of the cooling system and starting air.
 - **Pre-lubrication and barring:** the engine is turned by hand with full oil circulation.
 - **Motoring:** the engine is turned on starting air without fuel; pressures and leaks are checked.
-- **First start:** a short idle at the quay while pressures and temperatures are monitored. The main engines cannot be run aboard while Skrei is on the slipway; they are test-started ashore before going aboard, if possible.
+- **First start:** a short idle at the quay while pressures and temperatures are monitored.
 - **Loading:** load is increased gradually, first at the quay and then on a trial run.
 
 ## Main engine and key components
@@ -104,7 +102,7 @@ Roles, external contacts and 14 questions on regulations (R1–R14) are in [The 
 - **Fuel:** circulation, filtration and priming.
 - **Injection:** one injection pump and injector per cylinder.
 
-Survey the build and condition of each engine in the workshop, after it has been lifted out. Survey power take-offs, auxiliary drives and the reversing gearbox hydraulics. Document the shaft line and propeller further aft in the records for the installation aboard.
+Survey the build and condition of each engine. Survey power take-offs, auxiliary drives and the reversing gearbox hydraulics. Document the shaft line and propeller further aft in the records for the installation aboard.
 
 Lubrication also includes pressure reduction and oil distribution to the engine, turbo-blower, phasing gears and reversing gearbox. Follow the lubrication, cooling and fuel systems through pumps, filters, valves, consumers and returns. Link the engine’s system description to the tanks, pipes and valves aboard.
 
@@ -114,7 +112,6 @@ Lubrication also includes pressure reduction and oil distribution to the engine,
 - **Starting-air system:** trace the air lines from compressors and receivers to every consumer.
 - **Capacity and pressure:** record receiver volume, working pressure, pressure limits and safety valves.
 - **Open points:** 30 bar is a provisional assumption and must be confirmed before testing or operation. Do the auxiliary engines start with compressed air or a 24 V starter motor? The sources disagree. Requirements for certification of pressure vessels are to be clarified.
-- **Controls and protection:** governor, gearbox controls, stop mechanism and starting interlocks.
 
 Starting air: record compressor operation and reserve supply. A key question is how the air supply is built up from empty receivers so that the first auxiliary set can be started.
 
@@ -134,7 +131,7 @@ Details are in [The complete plan, section 8]({{< relref "/docs/project/complete
 
 *Engine instruments: speed, pressures and temperatures.*
 
-The engine watch must be able to read lubricating-oil pressure, coolant temperature, gearbox pressure, shaft bearings, starting air and electrical load. The measuring points are to be linked to the operating card and the approved limit values. Record changes in the equipment register and on the drawings.
+The measuring points are to be linked to the [operating card](#operating-card) and the approved limit values. Record changes in the equipment register and on the drawings.
 
 ## Power: main switchboard and monitoring
 
@@ -175,19 +172,17 @@ The intervals are selected historical service points, not complete checklists. A
 
 - Distinguish between tools aboard and equipment for workshop work ashore. Survey special tools and lifting equipment.
 - Clarify what should be kept in **Horten and Mandal**, and what can be shared.
-- Prioritise parts by how critical they are and how long their lead time is. Keep one shared list.
+- Prioritise parts by how critical they are and how long their lead time is.
 
 ### Spare engines
 
-- **One spare engine today.** It is kept at the Royal Norwegian Navy Museum (MMU), is made ready in the workshop and goes in first.
+- **One spare engine today.** It is kept at the Royal Norwegian Navy Museum (MMU), is made ready in the workshop and goes in first. See the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian).
 - **After the exchange,** one overhauled engine remains ashore as the spare engine.
 - **Two spare engines in the long run.** Once Skrei is afloat, work starts on finding another (old) Deltic, so that two freshly overhauled engines are kept ashore.
 - Check build standard, compatibility and condition before any acquisition.
 - Clarify workshop and storage, and whether overhaul can take place ashore independently of the sailing season.
 
 Keep a shared list of part numbers, stock, storage location and responsibility for replenishment. Use condition findings and the work plan to set priorities.
-
-Both main engines are exchanged according to the [main engine plan]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}}) (in Norwegian): the spare engine from the Royal Norwegian Navy Museum (Marinemuseet) goes in first, and the engines that are lifted out are overhauled ashore.
 
 ## Testing and trial running
 
@@ -213,7 +208,7 @@ Record critical equipment, spare parts, maintenance deadlines and open deviation
 
 This is a basis for the vessel’s own checklists, not a starting procedure for the Napier Deltic engines. Sequence, valve line-up, measured values and actions must be taken from verified handbooks and the installation aboard. Skrei’s certificates, operating conditions and safety management determine which operations can be carried out.
 
-Volunteers must receive practical instruction and exercises before standing a watch on their own. Document who is qualified to operate each installation. Historical performance figures are not evidence of today’s operating limits. Also clarify which requirements apply to the actual museum operation; preservation status alone is not permission to sail.
+Document who is qualified to operate each installation. Historical performance figures are not evidence of today’s operating limits. Also clarify which requirements apply to the actual museum operation; preservation status alone is not permission to sail.
 
 ## Operating card, speed and load
 

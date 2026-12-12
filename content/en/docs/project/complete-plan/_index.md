@@ -19,7 +19,7 @@ The plan summarises and extends [Part 1]({{< relref "/docs/project/presentation/
 
 ### 1.1 Purpose
 
-The plan describes how the engine room of KNM Skrei is to be surveyed, restored and put into service. It covers the instrumentation and the ship technical control system (STK, from the Norwegian *skipsteknisk kontrollsystem*). The aim is for Skrei to sail as a museum vessel, with the Napier Deltic main engines and all other original equipment aboard that has been preserved.
+The plan describes how the engine room of KNM Skrei is to be surveyed, restored and put into service. It covers the instrumentation and the ship technical control system (STK, from the Norwegian *skipsteknisk kontrollsystem*).
 
 ### 1.2 Scope
 
@@ -128,7 +128,7 @@ See Appendix B for the list of sources.
 
 ### 4.1 Machinery
 
-- **Do not turn the main engines aboard.** The engines are lifted out without any condition check aboard. In the workshop they are turned only when their condition has been examined with a borescope, the oil has been checked and a turning procedure has been established. A seized Deltic can suffer damage to the phasing gears or cylinder blocks if forced round.
+- **Do not turn the main engines aboard.** In the workshop they are turned only when their condition has been examined with a borescope, the oil has been checked and a turning procedure has been established. A seized Deltic can suffer damage to the phasing gears or cylinder blocks if forced round.
 - **Do not pressurise the starting-air system** until receivers, pipes and safety valves have been checked and approved.
 - **Do not lift machinery** until its weight is known and the lifting equipment is approved for it (section 6.1).
 
@@ -162,21 +162,20 @@ The work is divided into phases. Each phase has **requirements** that must be me
 | :--- | :--- | :--- | :--- |
 | **0. Preparation** | Documentation, lifting equipment, environmental control, photography and labelling | – | Documentation collected; lifting assessment completed; RH stable |
 | **1. Survey** | Borescope, oil samples, asbestos samples, insulation testing, equipment register | Survey of all instruments and sensors; signal list completed | Condition report for each system; signal list “Surveyed” |
-| **2. Clarification and plan** | Work scope per system: aboard or ashore (main engines always ashore), overhaul or repair | Agreement with the heritage authority; method per signal; engineering design | Approved work plan and budget; approved STK concept |
+| **2. Clarification and plan** | Work scope per system: aboard or ashore, overhaul or repair | Agreement with the heritage authority; method per signal; engineering design | Approved work plan and budget; approved STK concept |
 | **3. Dismantling and lifting** | Lifting of components that must go ashore; empty space inspected | Prototype on the bench | Components ashore; space inspected |
-| **4. Overhaul** | Overhaul and bench testing ashore and aboard (main engines ashore) | Bench test with simulated sensors | Components tested and approved |
+| **4. Overhaul** | Overhaul and bench testing ashore and aboard | Bench test with simulated sensors | Components tested and approved |
 | **5. Installation** | Reinstallation, shaft-line alignment after launching, pipes and cables | Installation, one engine at a time | Mechanically complete; insulation test approved |
 | **6. Commissioning** | Step-by-step commissioning (section 10) and sea trial | Calibration against the original instruments; logging from the first start | Trial report approved; operating card established |
 
-The main engines follow their own plan: they are lifted out without any condition check aboard, and survey, overhaul and test start are done ashore. See the [main engine plan](../../prosjekt-no/hovedmotorer/hovedplan/) (in Norwegian).
+The main engines follow their own plan (section 7.1).
 
 ## 6. Phase 0: Preparation and infrastructure
 
 ### 6.1 Lifting and lifting equipment
 
-- The dry weight of a Napier Deltic is **over 5 tonnes**.
 - **Actions:**
-  1. Both main engines are lifted out, one at a time, according to the [main engine plan](../../prosjekt-no/hovedmotorer/hovedplan/) (in Norwegian).
+  1. The main engines (over 5 tonnes, section 2.2) are lifted out one at a time, according to the [main engine plan](../../prosjekt-no/hovedmotorer/hovedplan/) (in Norwegian).
   2. Choose a lifting solution (for example a mobile crane), lifting route and lifting beam.
   3. Establish the exact weight of the engine, gearbox and V-drive from the Napier documentation.
   4. Prepare a lifting plan with a certified person responsible for lifting.
@@ -293,7 +292,7 @@ The main engines follow their own plan: they are lifted out without any conditio
 
 ### 7.6 Electrical installation (as it concerns the engine room and STK)
 
-- **Generators:** clean, dry and insulation-test the windings; replace bearings; overhaul the voltage regulation. Record rating data for each set (26 kVA on the plate versus 27.5 kVA in the handbook).
+- **Generators:** clean, dry and insulation-test the windings; replace bearings; overhaul the voltage regulation. Record rating data for each set (section 2.4).
 - **Main switchboard:** clean (after asbestos samples), check fuse holders, rotary switches, busbars and terminals. Repair and calibrate the voltmeters, ammeters, kW meters, frequency meters and the synchroscope.
 - **Insulation monitoring:** the original earth voltmeters are restored and used. Also consider a concealed modern insulation monitoring device (IMD) with a signal to the STK.
 - **Protection:** survey whether the present fuses give adequate protection. Where modern protection is required, it is fitted out of sight behind the switchboard.
@@ -321,7 +320,6 @@ The STK is a modern monitoring system that runs **in parallel** with the origina
 4. **Reversibility.** All interventions can be removed without leaving permanent marks: T-pieces, new thermowells, clamps and existing penetrations.
 5. **Concealed installation.** I/O modules on DIN rail in existing switchboards or in separate enclosures. Display on a tablet or removable screen. No fixed modern screens on the bridge or in the engine room.
 6. **Isolated networks are respected.** The STK must not earth the 440/220/115 V or 24 V systems. Check with the original earth voltmeters before and after each connection.
-7. **Agreement with the heritage authority** before installation.
 
 ### 8.3 Three connection methods
 
@@ -566,7 +564,7 @@ Alignment of the shaft line and testing of propulsion take place after launching
 - A shared list of part numbers, stock, storage location and responsibility. Prioritise by criticality and lead time.
 - Many gaskets and seals will probably have to be made from samples.
 - Distinguish between tools aboard and workshop equipment ashore. Clarify what should be kept in **Horten and Mandal**.
-- Assess the need for **one or two spare engines** based on condition, parts availability and the consequences of a breakdown. Check build and modification standard against Skrei’s engines (standard IV + C308-312-313-319).
+- Spare engines: see the [main engine plan](../../prosjekt-no/hovedmotorer/hovedplan/) (in Norwegian).
 
 ## 13. Risks and open questions
 
@@ -602,7 +600,7 @@ Alignment of the shaft line and testing of propulsion take place after launching
 | Week | Machinery | Electrical, instrumentation and STK |
 | :--- | :--- | :--- |
 | **1** | Dehumidifiers; record plates and serial numbers on both engines, gearbox casings and sets; start the lifting plan for the main engines (exact weight, lifting solution, lifting beam). | Temporary 230 V working power; LOTO on the installation; photography and labelling of switchboards and engine panels. |
-| **2** | Oil samples from gearboxes and V-drives. The main engines are surveyed in the workshop after they have been lifted out. | Asbestos samples (switchboards, exhaust insulation, deckhead); start surveying instruments (mechanical/electrical) for the signal list. |
+| **2** | Oil samples from gearboxes and V-drives. | Asbestos samples (switchboards, exhaust insulation, deckhead); start surveying instruments (mechanical/electrical) for the signal list. |
 | **3** | Inspect sea chests, sea valves and exhaust routing; survey the starting-air system. | Insulation testing of main circuits; open generators for inspection; check batteries and rectifier. |
 | **4** | Review of findings; proposed work scope for pipe systems and auxiliary systems. | Signal list “Surveyed”; first draft of the STK engineering design and agreement with the heritage authority. |
 
