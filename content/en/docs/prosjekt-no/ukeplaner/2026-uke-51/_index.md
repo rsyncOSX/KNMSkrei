@@ -25,6 +25,8 @@ Utførere merket *ikke avklart* vil bli avklart senere.
 
 Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren.
 
+Et forslag til plassbehov og innredning, med truck i stedet for traverskran, ligger her: [Forslag: verkstedtelt for Deltic-motorer i Hangar B](verkstedtelt/).
+
 | Nr. | Oppgave | Utføres av | Frist | Status |
 |---|---|---|---|---|
 | 1.1 | Vurdere hvor mye plass vi trenger rundt motoren | Thomas Evensen med 5. detaljen | Snarest | {{< status "ikke utført" >}} |
