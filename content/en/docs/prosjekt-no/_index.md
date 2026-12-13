@@ -25,6 +25,8 @@ Planen for å løfte ut, overhale og bytte hovedmotorene står under [Hovedmotor
 
 Agenda og referater fra prosjektmøtene står under [Møter og agenda](moter/).
 
+Oppdrag og oppgaver uke for uke, med bestiller, utfører og status, står under [Ukeplaner](ukeplaner/).
+
 Tekniske data og spesifikasjoner fra håndboken for Tjeld-klassen (07.1964), med henvisning til kapittel og side, står under [Tekniske data Håndbok Tjeld](tekniske-data-handbok/).
 
 ## Deltakere

@@ -1,0 +1,9 @@
+{{- /* Statusmerke for oppgaver. Bruk: {{< status "ikke utført" >}}, {{< status "pågår" >}} eller {{< status "utført" >}} */ -}}
+{{- $s := lower (.Get 0 | default "ikke utført") -}}
+{{- if eq $s "utført" -}}
+<span class="badge text-bg-success">Utført</span>
+{{- else if eq $s "pågår" -}}
+<span class="badge text-bg-info">Pågår</span>
+{{- else -}}
+<span class="badge text-bg-warning">Ikke utført</span>
+{{- end -}}
