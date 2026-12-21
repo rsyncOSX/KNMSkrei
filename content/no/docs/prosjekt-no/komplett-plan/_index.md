@@ -8,7 +8,7 @@ description: "Hovedplan for kartlegging, restaurering og ny igangkjøring av mas
 **Første utkast · 30. november 2026**
 
 {{% alert title="Status" color="warning" %}}
-Arbeidsutkast til gjennomgang. Opplysningene i planen er merket etter hvor sikre de er (se punkt 1.4). Hovedkomponentene er samlet i **Liste hovedkomponenter** bakerst. Ingen grenseverdier, prosedyrer eller måleverdier i denne planen skal brukes i drift før de er verifisert mot Skreis håndbøker og anlegget om bord.
+Arbeidsutkast til gjennomgang. Hovedkomponentene er samlet i **Liste hovedkomponenter** bakerst. Ingen grenseverdier, prosedyrer eller måleverdier i denne planen skal brukes i drift før de er verifisert mot Skreis håndbøker og anlegget om bord.
 {{% /alert %}}
 
 **Tilhørende dokument:** *Kartleggingsskjema for befaring*, med de åpne punktene fra punkt 13.2.
@@ -36,73 +36,63 @@ Planen bygger på:
 
 Se Vedlegg B for kildeliste.
 
-### 1.4 Statusmerking
-| Merke | Betydning |
-| :--- | :--- |
-| ✅ **Bekreftet** | Sett på merkeskilt eller bilde om bord, eller står i Skreis håndbok/kursnotater. |
-| 🟡 **Historisk / sannsynlig** | Står i historisk dokumentasjon, men er ikke kontrollert mot anlegget slik det står i dag. |
-| ❓ **Ikke verifisert** | Antakelse, tommelfingerregel eller opplysning om andre båter i klassen. Må kontrolleres. |
-| ❌ **Avkreftet** | Stemmer ikke med det som er funnet om bord. |
-
 ## 2. Fartøyet og maskinanlegget
 
 ### 2.1 Fartøyet
-| Opplysning | Verdi | Status |
-| :--- | :--- | :--- |
-| Navn og nummer | KNM Skrei, **P380**, levert 14. januar 1966 | ✅ |
-| Klasse | Motortorpedobåt (MTB) i **Tjeld-klassen** | ✅ |
-| Verft | A/S Westermoen Båtbyggeri og Mek Verksted, Mandal | ✅ |
-| Konstruktør | Jan Herman Linge | ✅ |
-| Skrog | Tre | ✅ |
-| Lengde / deplasement | 24,5 m (80 ft 5 in) / ca. 80 tonn fullastet | ✅ |
-| Nåværende plassering | På land i flyhangar Karljohansvern | ✅ Bilde |
+| Opplysning | Verdi |
+| :--- | :--- |
+| Navn og nummer | KNM Skrei, **P380**, levert 14. januar 1966 |
+| Klasse | Motortorpedobåt (MTB) i **Tjeld-klassen** |
+| Verft | A/S Westermoen Båtbyggeri og Mek Verksted, Mandal |
+| Konstruktør | Jan Herman Linge |
+| Skrog | Tre |
+| Lengde / deplasement | 24,5 m (80 ft 5 in) / ca. 80 tonn fullastet |
+| Nåværende plassering | På land i flyhangar Karljohansvern |
 
 ### 2.2 Hovedmotorer
-| Opplysning | Verdi | Status |
-| :--- | :--- | :--- |
-| Type | 2 × **Napier Deltic T18-37K** | ✅ Girhusskilt |
-| Identifisert enhet | Phasing gear casing **serienr. 534**, *Modification standard IV plus C308-312-313-319* | ✅ Ett skilt fotografert; plassering (BB/SB) avklares |
-| Den andre motoren | Ikke registrert | ❓ |
-| Oppbygging | 18 sylindre i tre banker (A, B, C), 36 motstående stempler, tre veivaksler | ✅ |
-| Veivaksler | AB og BC roterer med klokka, CA mot klokka (sett fra fri ende) | ✅ Deltic-håndbok, art. 1.5 |
-| Arbeidsprinsipp | Totakt, væskekjølt, mekanisk drevet turboblåser, trykkluftstart, kaldstartsystem | ✅ |
-| Kontinuerlig effekt | **2 400 bhp ved 1 800 o/min** | ✅ Kursnotater 1967 |
-| Maksimal effekt | **3 100 bhp ved 2 100 o/min**, maks. 15 min over 1 800 o/min | ✅ Kursnotater 1967 |
-| Driftsgrenser for Skrei | Fastsettes etter prøvedrift | – |
-| Innsprøytning | Én innsprøytningspumpe og én dyse per sylinder (18 per motor) | ✅ |
-| Girutveksling | **1,8574 : 1** (ca. 1 131 o/min ut ved 2 100 o/min) | ✅ |
-| Motorvekt | Tørrvekt **over 5 tonn** | ✅ Oppgitt av prosjektet. Eksakt vekt hentes fra Napier-dokumentasjonen til løfteplanen (punkt 6.1) |
-| Farge i dag | Kremhvit/beige, «NAPIER DELTIC» i rødt på bankdekslene | ✅ Bilde |
-| Opprinnelig farge | Ikke kjent | ❓ |
+| Opplysning | Verdi |
+| :--- | :--- |
+| Type | 2 × **Napier Deltic T18-37K** |
+| Identifisert enhet | Phasing gear casing **serienr. 534**, *Modification standard IV plus C308-312-313-319*. Plassering (BB/SB) avklares |
+| Den andre motoren | Ikke registrert |
+| Oppbygging | 18 sylindre i tre banker (A, B, C), 36 motstående stempler, tre veivaksler |
+| Veivaksler | AB og BC roterer med klokka, CA mot klokka (sett fra fri ende) |
+| Arbeidsprinsipp | Totakt, væskekjølt, mekanisk drevet turboblåser, trykkluftstart, kaldstartsystem |
+| Kontinuerlig effekt | **2 400 bhp ved 1 800 o/min** |
+| Maksimal effekt | **3 100 bhp ved 2 100 o/min**, maks. 15 min over 1 800 o/min |
+| Driftsgrenser for Skrei | Fastsettes etter prøvedrift |
+| Innsprøytning | Én innsprøytningspumpe og én dyse per sylinder (18 per motor) |
+| Girutveksling | **1,8574 : 1** (ca. 1 131 o/min ut ved 2 100 o/min) |
+| Motorvekt | Tørrvekt **over 5 tonn**. Eksakt vekt hentes fra Napier-dokumentasjonen til løfteplanen (punkt 6.1) |
+| Farge i dag | Kremhvit/beige, «NAPIER DELTIC» i rødt på bankdekslene |
+| Opprinnelig farge | Ikke kjent |
 
 ### 2.3 Kraftoverføring
-| Opplysning | Status |
-| :--- | :--- |
-| Reverseringsgir med hydrauliske koblinger og oljeforsyning | ✅ Instrumentpanel viser *Clutch trykk* |
-| V-drev | ✅ Instrumentpanel viser *V-drive trykk* og *V-drive temp* |
-| Kardangaksel mellom gir og V-drev, og V-drevets vinkel | ❓ |
-| To aksellinjer med propell og braketter | ✅ Bilde av styrbord propell og aksling |
-| Propellstørrelse, stigning, bladantall | ❓ Måles |
+* Reverseringsgir med hydrauliske koblinger og oljeforsyning
+* V-drev
+* Kardangaksel mellom gir og V-drev, og V-drevets vinkel
+* To aksellinjer med propell og braketter
+* Propellstørrelse, stigning, bladantall (måles)
 
 ### 2.4 Hjelpemaskineri og strøm
-| Opplysning | Verdi | Status |
-| :--- | :--- | :--- |
-| Hjelpemotorer | 2 × Perkins, firesylindret firetakts diesel, ferskvannskjølt, 38 BHK ved 1 800 o/min; 24 V elektrisk starter og 24 V dynamo | ✅ 24 V start bekreftet; øvrige data fra håndboken |
-| Generator (ett aggregat) | **HANSA SG 25 4**, Motorenfabrik Hamburg-Bahrenfeld. **26 kVA · 440 V · 34,1 A · cos φ 0,8 · 1 800 o/min · 60 Hz**. Gen.nr. 642 7?7. Magnetisering ca. 38 V | ✅ Merkeskilt (enkelte tegn uleselige) |
-| Generator, historisk oppgitt | 27,4 kVA (27,5 kVA i kapittel 5), selvregulert, 3-fase, 440 V, 60 Hz | 🟡 Avvik mot skiltet avklares per aggregat |
-| Spenningsregulator | På skott 49 over hver generator | 🟡 Håndboken |
-| Kompressor over generatoren | Poppe WP 2340 S, to-trinns, 0,127 m³/min ved 30 kg/cm²; 3 kileremmer Continental 13 × 1250 og Conax-clutch | 🟡 Håndboken; reimdrift på bilde |
-| Startluftbeholdere | Én per kompressor, over hjelpemotorene | 🟡 Håndboken |
-| Hovedtavle | Bygget i **Kristiansand S, Norway** (produsentskilt delvis lesbart) | ✅ Bilde |
-| Primærnett | **440 V, 3-fase, 60 Hz** | ✅ Merkeskilt og frekvensmåler 57–63 Hz for gen. I og II |
-| Sekundærnett | **220 V** og **115 V** via transformatorer (*Trafo 440/220* og *Trafo 440/115*) | ✅ Tavle og målepanel |
-| Likestrøm | **24 V** med likeretter (trinnkobler 1–4) og batterilading st.b./b.b. | ✅ Målepanel |
-| Batterier | 2 × 12 V i serie, 200 Ah | 🟡 Håndbok |
-| Landstrøm | Inntak for 440 V (3 × 10 mm², 35 A) og 220 V (3 × 10 mm², 60 A); velger «1 Land / 2 Trafo» | ✅ Tavle |
-| Vern i tavlen | Hovedsakelig porselens skrusikringer og pakkebrytere; «Hovedsikringer gen. I/II 50 A» | ✅ Bilde (detaljer avklares) |
-| Synkronisering | Synkroniseringsinstrument («langsamer/schneller») og to frekvensmålere | ✅ |
-| Isolasjonsovervåking | **Jordvoltmeter for 440 V, 220 V og 115 V** med velger (R-S, S-T, R-T, R-⏚, S-⏚, T-⏚); 440 V-instrumentet har kΩ-skala | ✅ Tyder på **isolerte nett (IT-system)** |
-| Røykanlegg | Egen bryter «Røkanlegg» på tavlen | ✅ Funksjon avklares |
+| Opplysning | Verdi |
+| :--- | :--- |
+| Hjelpemotorer | 2 × Perkins, firesylindret firetakts diesel, ferskvannskjølt, 38 BHK ved 1 800 o/min; 24 V elektrisk starter og 24 V dynamo |
+| Generator (ett aggregat) | **HANSA SG 25 4**, Motorenfabrik Hamburg-Bahrenfeld. **26 kVA · 440 V · 34,1 A · cos φ 0,8 · 1 800 o/min · 60 Hz**. Gen.nr. 642 7?7. Magnetisering ca. 38 V |
+| Generator, historisk oppgitt | 27,4 kVA (27,5 kVA i kapittel 5), selvregulert, 3-fase, 440 V, 60 Hz. Avvik mot merkeskiltet avklares per aggregat |
+| Spenningsregulator | På skott 49 over hver generator |
+| Kompressor over generatoren | Poppe WP 2340 S, to-trinns, 0,127 m³/min ved 30 kg/cm²; 3 kileremmer Continental 13 × 1250 og Conax-clutch |
+| Startluftbeholdere | Én per kompressor, over hjelpemotorene |
+| Hovedtavle | Bygget i **Kristiansand S, Norway** (produsentskilt delvis lesbart) |
+| Primærnett | **440 V, 3-fase, 60 Hz** |
+| Sekundærnett | **220 V** og **115 V** via transformatorer (*Trafo 440/220* og *Trafo 440/115*) |
+| Likestrøm | **24 V** med likeretter (trinnkobler 1–4) og batterilading st.b./b.b. |
+| Batterier | 2 × 12 V i serie, 200 Ah |
+| Landstrøm | Inntak for 440 V (3 × 10 mm², 35 A) og 220 V (3 × 10 mm², 60 A); velger «1 Land / 2 Trafo» |
+| Vern i tavlen | Hovedsakelig porselens skrusikringer og pakkebrytere; «Hovedsikringer gen. I/II 50 A» |
+| Synkronisering | Synkroniseringsinstrument («langsamer/schneller») og to frekvensmålere |
+| Isolasjonsovervåking | **Jordvoltmeter for 440 V, 220 V og 115 V** med velger (R-S, S-T, R-T, R-⏚, S-⏚, T-⏚); 440 V-instrumentet har kΩ-skala. Tyder på **isolerte nett (IT-system)** |
+| Røykanlegg | Egen bryter «Røkanlegg» på tavlen. Funksjon avklares |
 
 ## 3. Prinsipper for restaureringen
 
@@ -536,8 +526,8 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | Hovedmotorene veier over 5 tonn | Krever egen løfteløsning | Løfteplan, løfteåk og mobilkran (punkt 6.1) |
 | Asbest | Helsefare, stans, saneringskostnad | Prøver tidlig; godkjent firma |
 | STK påvirker originalen | Feilvisning, oljelekkasje, jordfeil | Prinsippene i punkt 8.2; sjekkliste punkt 8.10 |
-| Regelverk og vernestatus uavklart | Krav til brannvern, alarmer, el-anlegg | Avklar tidlig med Sjøfartsdirektoratet og vernemyndighet (punkt 16) |
-| Uklare roller og for få fagfolk | Arbeid stopper eller gjøres feil | Roller og eksterne kontakter (punkt 15) |
+| Regelverk og vernestatus uavklart | Krav til brannvern, alarmer, el-anlegg | Avklar tidlig med Sjøfartsdirektoratet og vernemyndighet (punkt 15) |
+| Uklare roller og for få fagfolk | Arbeid stopper eller gjøres feil | Roller og eksterne kontakter |
 | Kostnader | Prosjektet stopper | Budsjett etter kartlegging; søknader |
 
 ### 13.2 Åpne spørsmål
@@ -547,7 +537,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Hva betyr skalaen 85–155 på «Pumpeåpning»?
 * Hva er arbeidstrykket i startluftanlegget?
 * Hvordan er eksosen ført på Skrei, og hva er isolasjonen laget av?
-* Hvilken vernestatus har Skrei, og under hvilket regelverk skal hun seile? (Se punkt 16.)
+* Hvilken vernestatus har Skrei, og under hvilket regelverk skal hun seile? (Se punkt 15.)
 * Skal STK-data synkroniseres til land, og hvem skal ha tilgang?
 
 ## 14. De første 30 dagene
@@ -559,67 +549,14 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | **3** | Inspiser sjøkister, sjøventiler og eksosføring; kartlegg startluftanlegget. | Isolasjonsmåling av hovedkurser; åpne generatorer for inspeksjon; kontroller batterier og likeretter. |
 | **4** | Gjennomgang av funn; forslag til arbeidsomfang for rørsystemer og hjelpesystemer. | Signallisten «Kartlagt»; første utkast til STK-prosjektering og avklaring med vernemyndighet. |
 
-Befaringene i uke 1–3 gjennomføres med *kartleggingsskjemaet*. Parallelt avklares organisering (punkt 15) og regelverk (punkt 16).
+Befaringene i uke 1–3 gjennomføres med *kartleggingsskjemaet*. Parallelt avklares organisering og regelverk (punkt 15).
 
-## 15. Organisering
-
-{{% alert color="info" %}}
-Rollene under er et forslag. Navn fylles inn når rollene er avklart. Én person kan ha flere roller, men den som godkjenner et arbeid, bør ikke være den samme som har utført det.
-{{% /alert %}}
-### 15.1 Roller og ansvar
-
-| Rolle | Ansvar | Navn |
-| :--- | :--- | :--- |
-| **Prosjekteier** | Eier av Skrei eller den eier har gitt ansvaret (styre/stiftelse). Godkjenner mål, budsjett og overgang til neste fase. | |
-| **Prosjektleder** | Fremdrift, budsjett, samordning med skrog, dekk og dokk, rapportering til prosjekteier. | |
-| **Teknisk ansvarlig maskin (maskinsjef)** | Faglig ansvar for hovedmotorer, gir, aksellinjer og hjelpemaskineri. Godkjenner arbeidsprosedyrer og prøveprogram. | |
-| **Elektroansvarlig** | Faglig ansvar for det elektriske anlegget. Må ha nødvendige kvalifikasjoner; avklar om arbeidet krever registrert elektrovirksomhet. | |
-| **STK-ansvarlig** | Signalliste, prosjektering, installasjon og drift av STK. Samarbeider tett med elektro- og maskinansvarlig. | |
-| **Dokumentansvarlig** | Arkiv, utstyrsregister, fotoarkiv, komponentliste og revisjoner. | |
-| **HMS-ansvarlig** | Risikovurderinger, asbest, varmt arbeid, LOTO, trange rom, førstehjelp og brannberedskap. | |
-| **Kontakt mot myndigheter og vern** | Sjøfartsdirektoratet, Riksantikvaren / vernemyndighet og eventuelt Forsvaret/Marinemuseet. | |
-
-### 15.2 Eksterne fagfolk og leverandører
-
-| Fagområde | Behov | Mulige kontakter |
-| :--- | :--- | :--- |
-| Napier Deltic | Rådgivning ved kartlegging, dreiing, overhaling og igangkjøring | Napier Power Heritage Trust; Deltic-miljøer i Storbritannia; andre som driver Deltic-motorer |
-| Marin elektro | Isolasjonsmåling, tavle, vern, generatorer | Marint elektrofirma med erfaring fra eldre skip |
-| Instrumenter | Reparasjon og kalibrering av analoge instrumenter | Instrumentverksted |
-| Løft | Løfteplan og løfteansvarlig; eventuelt mobilkran | Kranfirma / sertifisert løfteansvarlig |
-| Asbest | Prøvetaking, analyse og sanering | Godkjent asbestfirma og laboratorium |
-| Trykkbeholdere | Kontroll og sertifisering av startluftbeholdere | Godkjent kontrollorgan |
-| Fartøyvern | Antikvariske avklaringer og erfaringsdeling | Riksantikvaren; fartøyvernsentre; Norsk Forening for Fartøyvern |
-| Dokumentasjon | Originale tegninger, håndbøker og bilder | Marinemuseet; Forsvarets arkiver |
-
-### 15.3 Arbeidsform
-* **Faste møter:** kort arbeidsmøte ukentlig eller etter hver arbeidsøkt; statusmøte med prosjekteier månedlig.
-* **Fasekrav:** prosjekteier godkjenner at kravene for hver fase er oppfylt, etter innstilling fra teknisk ansvarlig (punkt 5).
-* **Endringer:** alle endringer i omfang, tekniske løsninger eller inngrep i originalt utstyr føres i en endringslogg med begrunnelse og godkjenning.
-* **Arbeidsordre:** større arbeid utføres etter skriftlig arbeidsordre med ansvarlig, prosedyre, sikkerhetstiltak og kontroll.
-* **Avvik:** funn og avvik føres i utstyrsregisteret og følges opp til de er lukket.
-* **Frivillige:** opplæring før selvstendig arbeid; oversikt over hvem som er godkjent for hvilke oppgaver.
-
-### 15.4 Ansvar per fase
-
-A = ansvarlig (utfører/leder), G = godkjenner, M = medvirker.
-
-| Fase | Prosjekt­leder | Maskin­sjef | Elektro | STK | Doku­ment | HMS | Prosjekt­eier |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 0. Forarbeid | A | M | M | – | A | M | G |
-| 1. Kartlegging | M | A | A | A | A | M | – |
-| 2. Avklaring og plan | A | M | M | M | M | M | G |
-| 3. Demontering og løft | M | A | M | – | M | A | G |
-| 4. Overhaling | M | A | A | A | M | M | – |
-| 5. Montering | M | A | A | A | M | M | – |
-| 6. Igangkjøring | M | A | A | A | M | M | G |
-
-## 16. Regelverk og vernestatus
+## 15. Regelverk og vernestatus
 
 {{% alert title="Status" color="warning" %}}
 Ingen av punktene under er avklart. Kapitlet beskriver **hva som må avklares** og hvorfor. Konkrete regler og krav hentes fra Sjøfartsdirektoratet og vernemyndigheten, ikke fra denne planen.
 {{% /alert %}}
-### 16.1 Hvorfor dette må avklares tidlig
+### 15.1 Hvorfor dette må avklares tidlig
 Regelverket Skrei skal seile under, bestemmer blant annet:
 * krav til **brannvern** (deteksjon, fast slokkeanlegg i maskinrommet, brannpumpe);
 * krav til **lensing og lensealarmer**;
@@ -629,32 +566,6 @@ Regelverket Skrei skal seile under, bestemmer blant annet:
 * hvor mange personer som kan være om bord, og i hvilket fartsområde.
 
 Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på plass før fase 2 avsluttes (punkt 5).
-
-### 16.2 Spørsmål som må besvares
-
-| Nr. | Spørsmål | Hvem avklarer | Svar |
-| :--- | :--- | :--- | :--- |
-| R1 | Hvem eier Skrei i dag, og hvem er ansvarlig rederi/operatør? | Prosjekteier | |
-| R2 | Er Skrei registrert i skipsregister? Hvilke papirer og sertifikater finnes? | Prosjekteier / Sjøfartsdirektoratet | |
-| R3 | Har Skrei vernestatus (vernet skip, fredet, eller annet)? Hvilke krav og tilskuddsmuligheter følger av det? | Riksantikvaren | |
-| R4 | Hvordan skal Skrei brukes: bare med eget mannskap, med inviterte gjester, eller med betalende passasjerer? | Prosjekteier | |
-| R5 | Hvilket regelverk gjelder ut fra lengde, bruk og vernestatus (for eksempel regler for fritidsfartøy, passasjerfartøy eller skip med vernestatus)? Lengden ligger nær 24 m og må måles etter regelverkets definisjon. | Sjøfartsdirektoratet | |
-| R6 | Hvilket fartsområde er aktuelt (for eksempel Horten–Mandal)? | Prosjekteier / Sjøfartsdirektoratet | |
-| R7 | Hvilke krav gjelder for maskinmannskapets sertifikater og opplæring, med 2 × 2 400 bhp? | Sjøfartsdirektoratet | |
-| R8 | Hvilke krav gjelder for det elektriske anlegget, og kan originalanlegget med sikringer og jordvoltmetre godtas med tillegg? | Sjøfartsdirektoratet / elektroansvarlig | |
-| R9 | Kreves fast slokkeanlegg i maskinrommet? Kan det eventuelle røykanlegget («Røkanlegg») inngå? | Sjøfartsdirektoratet | |
-| R10 | Kan STK regnes som et tilleggssystem uten sikkerhetsfunksjon? | Sjøfartsdirektoratet | |
-| R11 | Hvilke krav gjelder for startluftbeholderne (kontroll, sertifisering, tidsfrister)? | Kontrollorgan / Sjøfartsdirektoratet | |
-| R12 | Hvilke antikvariske krav gjelder for inngrep i maskinanlegget (STK, vern, kabler, maling)? | Riksantikvaren / vernemyndighet | |
-| R13 | Gjelder det særlige forhold fordi Skrei er et tidligere marinefartøy (for eksempel avtaler med Forsvaret eller Marinemuseet)? | Prosjekteier | |
-| R14 | Hvilke krav stiller forsikringsselskapet? | Prosjektleder | |
-
-### 16.3 Fremgangsmåte
-1. **Samle fakta** om eierskap, registrering, papirer og tiltenkt bruk (R1–R4, R6).
-2. **Forhåndsmøte med Sjøfartsdirektoratet:** presenter fartøyet, bruken og planen, og få avklart regelverk og krav (R5, R7–R11).
-3. **Møte med vernemyndigheten:** presenter prinsippene for bevaring og STK (punkt 3 og 8.2), og få avklart vernestatus og antikvariske krav (R3, R12).
-4. **Oppdater planen:** krav som følger av avklaringene, legges inn i punkt 7, 8 og 9, og i budsjettet.
-5. **Hold kontakten:** avtal hvordan myndighetene skal følge opp underveis (tegningsgodkjenning, tilsyn, prøvetur).
 
 ## Liste hovedkomponenter
 
