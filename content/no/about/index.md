@@ -20,16 +20,16 @@ Har du kommentarer eller forslag til nettstedet, må du gjerne kontakte meg på 
 
 Jeg har bakgrunn fra marint maskineri og IT, med tjeneste i Sjøforsvaret og deretter lederstillinger innen IT i bank og høyere utdanning. Jeg gikk av med pensjon i 2022.
 
-- **1979–1983:** Sjøkrigsskolen (SKSK).
-- **1983–1984:** Verkstedtjeneste ved BMV Laksevåg.
-- **1984–1987:** Sjøtjeneste som 1. maskinist og maskinsjef ved henholdsvis 21. og 26. MTB-skvadron.
-- **1987–1990:** Sivilt arbeid.
-- **1990–1992:** Sjøforsvaret; studerte informatikk ved Universitetet i Bergen. Tok graden cand.scient. i 1993.
-- **1992–1996:** IT-prosjekter i Fellesstaben ved Forsvarets overkommando (FO), Huseby.
-- **1996–2008:** Leder for en IT-avdeling i DNB.
-- **2008–2014:** IT-direktør ved Universitetet i Bergen.
-- **2014–2017:** Assisterende IT-direktør ved Universitetet i Oslo.
-- **2017–2022:** IT-sjef ved Universitetet i Sørøst-Norge.
+- **1979–1983:** Sjøkrigsskolen (SKSK) Marineingeniør linjen
+- **1983–1984:** Verkstedtjeneste ved BMV Laksevåg, vedlikhold og overhaling MTB
+- **1984–1987:** Sjøtjeneste som 1.maskinist og maskinmester ved henholdsvis 21. og 26. MTB-skvadron
+- **1987–1990:** Sivilt arbeid
+- **1990–1992:** Sjøforsvaret; studerte informatikk ved Universitetet i Bergen, tok graden cand.scient. i 1993
+- **1992–1996:** IT-prosjekter i Fellesstaben ved Forsvarets overkommando (FO), Huseby
+- **1996–2008:** Leder for en IT-avdeling i DNB
+- **2008–2014:** IT-direktør ved Universitetet i Bergen
+- **2014–2017:** Underdirektør ved Universitetet i Oslo sin IT-avdeling
+- **2017–2022:** IT-sjef ved Universitetet i Sørøst-Norge
 - **2022–i dag:** Pensjonist.
 
 ## Om nettstedet
