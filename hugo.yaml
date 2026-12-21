@@ -1,7 +1,7 @@
 # Sett baseURL til den endelige offentlige adressen før publisering.
 baseURL: /
 title: KNM Skrei – restaurering av maskinrommet
-contentDir: content/en
+contentDir: content/no
 defaultContentLanguage: "no"
 enableRobotsTXT: true
 enableGitInfo: false

@@ -18,7 +18,7 @@ Sett `baseURL` i `hugo.yaml` til den bekreftede offentlige adressen før publise
 
 ## Legge til dokumentasjon
 
-Innholdet ligger i `content/en/`. Mappen har beholdt navnet sitt, selv om innholdet er på norsk. Delen `docs/prosjekt-no/` inneholder foreslått arbeidsomfang og planer. Legg til daterte Markdown-sider under `docs/prosjekt-no/` etter hvert som arbeidet skrider frem, med tittel, dato, beskrivelse og kildebilder eller referanser. Hold observasjoner atskilt fra foreslått og utført arbeid.
+Innholdet ligger i `content/no/`. Delen `docs/prosjekt-no/` inneholder foreslått arbeidsomfang og planer. Legg til daterte Markdown-sider under `docs/prosjekt-no/` etter hvert som arbeidet skrider frem, med tittel, dato, beskrivelse og kildebilder eller referanser. Hold observasjoner atskilt fra foreslått og utført arbeid.
 
 ## Bilder
 
