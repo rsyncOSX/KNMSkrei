@@ -30,6 +30,7 @@ Planen beskriver hvordan maskinrommet på KNM Skrei skal kartlegges, restaureres
 ### 1.3 Grunnlag
 Planen bygger på:
 * kursnotater og håndbok for Napier Deltic T18-37K (desember 1967), slik de er gjengitt i presentasjonen *KNM Skrei – maskinrommet*;
+* [tekniske data fra *Håndbok for «Tjeld» klasse MTB*](../tekniske-data-handbok/) (juli 1964), omtalt som Tjeld-håndboken;
 * presentasjonene *Skipsteknisk kontrollsystem (STK)* og *Elektrisk anlegg*;
 * fotografier tatt om bord og i hangaren;
 * generell praksis for restaurering og drift av eldre maskinanlegg.
@@ -58,21 +59,23 @@ Se Vedlegg B for kildeliste.
 | Oppbygging | 18 sylindre i tre banker (A, B, C), 36 motstående stempler, tre veivaksler |
 | Veivaksler | AB og BC roterer med klokka, CA mot klokka (sett fra fri ende) |
 | Arbeidsprinsipp | Totakt, væskekjølt, mekanisk drevet turboblåser, trykkluftstart, kaldstartsystem |
-| Kontinuerlig effekt | **2 400 bhp ved 1 800 o/min** |
+| Kontinuerlig effekt | Kildene er uenige. Tjeld-håndboken: **2 200 bhp ved 1 700 o/min** uten tidsgrense, og 2 400 bhp ved 1 800 o/min i maks. 2 timer. Deltic-manualen: 2 400 bhp ved 1 800 o/min uten tidsgrense. Den strengeste grensen brukes til driftsgrensene for Skrei er fastsatt |
 | Maksimal effekt | **3 100 bhp ved 2 100 o/min**, maks. 15 min over 1 800 o/min |
 | Driftsgrenser for Skrei | Fastsettes etter prøvedrift |
 | Innsprøytning | Én innsprøytningspumpe og én dyse per sylinder (18 per motor) |
 | Girutveksling | **1,8574 : 1** (ca. 1 131 o/min ut ved 2 100 o/min) |
-| Motorvekt | Tørrvekt **over 5 tonn**. Eksakt vekt hentes fra Napier-dokumentasjonen til løfteplanen (punkt 6.1) |
+| Motorvekt | Tørrvekt med girkasse **ca. 6 183 kg** (13 630 lb) ifølge Deltic-manualen. Bekreftes før løfteplanen godkjennes (punkt 6.1) |
 | Farge i dag | Kremhvit/beige, «NAPIER DELTIC» i rødt på bankdekslene |
 | Opprinnelig farge | Ikke kjent |
 
 ### 2.3 Kraftoverføring
 * Reverseringsgir med hydrauliske koblinger og oljeforsyning
-* V-drev
-* Kardangaksel mellom gir og V-drev, og V-drevets vinkel
+* V-drev: vinkel 18°, utveksling 1:1
+* Kardangaksel mellom gir og V-drev, med tannhjulskobling i hver ende
 * To aksellinjer med propell og braketter
-* Propellstørrelse, stigning, bladantall (måles)
+* Propeller: diameter 47″, stigning 62,4″, 120 kg per stk. Bladantall er ikke oppgitt
+
+Tallene er fra Tjeld-håndboken og kontrolleres om bord.
 
 ### 2.4 Hjelpemaskineri og strøm
 | Opplysning | Verdi |
@@ -82,7 +85,7 @@ Se Vedlegg B for kildeliste.
 | Generator, historisk oppgitt | 27,4 kVA (27,5 kVA i kapittel 5), selvregulert, 3-fase, 440 V, 60 Hz. Avvik mot merkeskiltet avklares per aggregat |
 | Spenningsregulator | På skott 49 over hver generator |
 | Kompressor over generatoren | Poppe WP 2340 S, to-trinns, 0,127 m³/min ved 30 kg/cm²; 3 kileremmer Continental 13 × 1250 og Conax-clutch |
-| Startluftbeholdere | Én per kompressor, over hjelpemotorene |
+| Startluftbeholdere | Én per kompressor, over hjelpemotorene. 126,5 l per stk., arbeidstrykk 30 kg/cm² |
 | Hovedtavle | Bygget i **Kristiansand S, Norway** (produsentskilt delvis lesbart) |
 | Primærnett | **440 V, 3-fase, 60 Hz** |
 | Sekundærnett | **220 V** og **115 V** via transformatorer (*Trafo 440/220* og *Trafo 440/115*) |
@@ -119,7 +122,7 @@ Se Vedlegg B for kildeliste.
 
 ### 4.3 Asbest og andre farlige materialer
 Behandle følgende som mulig asbest til prøver viser noe annet:
-* isolasjon på eksosrør og varme rør (også eldre lag under nyere bekledning);
+* isolasjon på eksosrør og varme rør (også eldre lag under nyere bekledning). Tjeld-håndboken oppgir asbestmatter på eksosrørene;
 * pakninger, flenspakninger og pakkbokser;
 * materialer i tavler, sikringsholdere, brytere og kabelisolasjon;
 * gammelt skumisolasjonsmateriale i himlingen (avklares).
@@ -150,9 +153,9 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 ### 6.1 Løft og løfteutstyr
 * **Tiltak:**
-  1. Hovedmotorene (over 5 tonn, punkt 2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
+  1. Hovedmotorene (ca. 6,2 tonn tørrvekt, punkt 2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
   2. Velg løfteløsning (for eksempel mobilkran), løftevei og løfteåk.
-  3. Fastsett eksakt vekt av motoren, girkassen og V-drevet fra Napier-dokumentasjonen.
+  3. Bekreft vekten av motor med girkasse (ca. 6 183 kg tørr ifølge Deltic-manualen), og fastsett vekten av V-drevet. Ta med væsker og løfteutstyr i beregningen.
   4. Lag løfteplan med sertifisert løfteansvarlig.
 * **Krav:** Dokumentert vekt, godkjent løfteutstyr og løfteplan før noe løftes.
 
@@ -205,16 +208,16 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 ### 7.2 Kraftoverføring: reverseringsgir, V-drev og aksellinjer
 * **Reverseringsgir:** tapp og analyser olje; inspiser tannhjul, hydrauliske koblinger, pumpe og kontrollenhet (sperrer og forsinkelse ved girskift).
-* **V-drev:** tapp og analyser olje; inspiser tannhjul og trykklagre. Registrer type, vinkel og utvekslingsforhold.
+* **V-drev:** tapp og analyser olje; inspiser tannhjul og trykklagre. Registrer type, og kontroller vinkel (18°) og utvekslingsforhold (1:1) mot Tjeld-håndboken.
 * **Koblinger og eventuelle kardangaksler:** registrer type; inspiser ledd, lagre og spor.
 * **Aksellinjer:** trekk akslinger ved behov; sprekkontroll (penetrant) av konuser og kilespor; kontroller lagre i braketter og hylse, og akseltetninger.
-* **Propeller:** registrer data; kontroller skader og balanse.
+* **Propeller:** kontroller data mot Tjeld-håndboken (punkt 2.3), og registrer bladantall; kontroller skader og balanse.
 * **Oppretting:** endelig oppretting av aksellinjen gjøres **etter sjøsetting**, når treskroget har fått sin naturlige form.
 
 ### 7.3 Startluft og hjelpemaskineri
 * **Startluft er en forutsetning for å starte hovedmotorene.** Kartlegg hele luftveien: kompressorer, beholdere, reduksjonsventiler, tilbakeslagsventiler, sikkerhetsventiler, luftfordeler og forbrukere.
-* **Arbeidstrykk:** 30 bar er en foreløpig antakelse og må bekreftes.
-* **Trykkbeholdere:** registrer volum, trykk og merking. Avklar sertifiseringskrav; tykkelsesmåling og trykkprøving av godkjent kontrollorgan.
+* **Arbeidstrykk:** 30 kg/cm² (ca. 29,4 bar) ifølge Tjeld-håndboken. Sikkerhetsventilen på beholderen åpner ved 31,5 kg/cm². Kontrolleres mot anlegget om bord.
+* **Trykkbeholdere:** Tjeld-håndboken oppgir 126,5 l per beholder og prøvetrykk 41 kg/cm². Kontroller volum, trykk og merking mot beholderne. Avklar sertifiseringskrav; tykkelsesmåling og trykkprøving av godkjent kontrollorgan.
 * **Oppbygging fra tomme beholdere:** hjelpemotorene starter med 24 V og driver kompressorene, som fyller beholderne. Batteriet må derfor være ladet; landstrøm og likeretter kan lade det.
 * **Hjelpemotorer:** start med 24 V elektrisk starter. Full mekanisk overhaling etter tilstand, etter «Workshop Manual for Perkins Diesel». Behold originale skilt.
 * **Kompressorer (Poppe WP 2340 S):** demonter og overhal; kontroller kileremmer og Conax-clutch. Reservedeler etter Poppe-brosjyren.
@@ -223,9 +226,9 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 * **Smøreolje:** forsmøring, trykk- og returpumper, filtre, kjølere, trykkreduksjon og oljefordeling til motor, turboblåser, fasingsgir og reverseringsgir.
 * **Kjøling:** ferskvannskrets med pumper, termostater og varmevekslere; sjøvannskrets med sjøkister, sjøventiler, siler og pumper. Rengjøring, trykkprøving og nye anoder der det er aktuelt.
 * **Drivstoff:** tanker, sirkulasjon, filtre og priming. Rengjør tanker. Vurder diskret vannutskiller foran originale filtre.
-* **Eksos:** kartlegg hvordan eksosen er ført på Skrei, inkludert om sjøvann sprøytes inn, hvor utløpene sitter (bunn eller akterspeil) og hvilke klaffer eller lokk som finnes. Eksosrør og isolasjon kontrolleres for lekkasjer og asbest. Lekkasje i eksossystemet kan gi sjøvann inn i sylindrene.
+* **Eksos:** Tjeld-håndboken oppgir 17″ hovedrør, 8″ utløp gjennom akterspeilet og undervannsutløp med spjeld, med 1″ spylerør for sjøvann i grenrøret. **Isolasjonen er oppgitt som asbestmatter.** Kontroller at eksosen er ført slik på Skrei. Rør kontrolleres for lekkasjer, og isolasjonen behandles som asbest (punkt 4.3). Lekkasje i eksossystemet kan gi sjøvann inn i sylindrene.
 * **Sjøventiler og skroggjennomføringer:** overhal alle ventiler og kontroller gjennomføringene mens båten står på land.
-* **Lensing og brannvern:** overhal lensepumper, brannpumpe og tilbakeslagsventiler. Kartlegg røykanlegget og eventuelt fast slokkeanlegg.
+* **Lensing og brannvern:** overhal lensepumper, brannpumpe og tilbakeslagsventiler. Tjeld-håndboken oppgir et fast CO₂-anlegg med 4 flasker à 20 kg; kontroller om det finnes om bord. Kartlegg røykanlegget.
 * **Bevaring:** Originale ventiler, seglass og målere i messing og bronse repareres og beholdes.
 
 ### 7.5 Betjening og original instrumentering
@@ -368,7 +371,7 @@ STK er et moderne overvåkingssystem som går **parallelt** med den originale in
 | `EX-AVG-A/B/C` | Snitt eksostemperatur per bank |
 | `EX-DEV` | Største avvik fra snitt; peker på innsprøytning eller forbrenning i én sylinder |
 | `RUN` | Motor går (fra turtall); gir gangtimer og antall starter |
-| `LOAD-T` | Tid over 1 800 o/min (grensen på 15 min ved maksimal effekt) |
+| `LOAD-T` | Tid over 1 800 o/min (maks. 15 min) og tid over 1 700 o/min (maks. 2 timer ifølge Tjeld-håndboken, punkt 2.2) |
 
 #### Fellessystemer (FE)
 
@@ -385,7 +388,7 @@ STK er et moderne overvåkingssystem som går **parallelt** med den originale in
 | `FO-L1` / `FO-L2` | Nivå i drivstofftankene | Kartlegges |
 | `SHORE` | Landstrøm tilkoblet | Velger på tavlen |
 
-**Grenseverdier** (alarm lav/høy og forsinkelse) fylles ut fra motorhåndboken og godkjennes av teknisk ansvarlig. De fylles **ikke** ut med antakelser.
+**Grenseverdier** (alarm lav/høy og forsinkelse) fylles ut fra motorhåndboken og godkjennes av teknisk ansvarlig. De fylles **ikke** ut med antakelser. Kildene er uenige om clutchtrykket ved 2 100 o/min: Tjeld-håndboken oppgir 125–130 lb/in², Deltic-manualen 165–175 lb/in². Dette må avklares før grensen settes.
 
 ### 8.7 Systemarkitektur (forslag)
 
@@ -523,11 +526,10 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | Hovedmotorenes tilstand ukjent | Omfang og kostnad kan øke kraftig | Kartlegging og overhaling på verksted; reservemotoren settes inn først (punkt 7.1, hovedplan for hovedmotorene) |
 | Få fagfolk med Deltic-erfaring | Feil ved overhaling og drift | Knytte til seg eksterne fagmiljøer tidlig |
 | Mangel på deler og dokumentasjon | Forsinkelser, spesialtilvirking | Dokumentjakt i fase 0; reservedelsoversikt |
-| Hovedmotorene veier over 5 tonn | Krever egen løfteløsning | Løfteplan, løfteåk og mobilkran (punkt 6.1) |
+| Hovedmotorene veier ca. 6,2 tonn | Krever egen løfteløsning | Løfteplan, løfteåk og mobilkran (punkt 6.1) |
 | Asbest | Helsefare, stans, saneringskostnad | Prøver tidlig; godkjent firma |
 | STK påvirker originalen | Feilvisning, oljelekkasje, jordfeil | Prinsippene i punkt 8.2; sjekkliste punkt 8.10 |
 | Regelverk og vernestatus uavklart | Krav til brannvern, alarmer, el-anlegg | Avklar tidlig med Sjøfartsdirektoratet og vernemyndighet (punkt 15) |
-| Uklare roller og for få fagfolk | Arbeid stopper eller gjøres feil | Roller og eksterne kontakter |
 | Kostnader | Prosjektet stopper | Budsjett etter kartlegging; søknader |
 
 ### 13.2 Åpne spørsmål
@@ -535,8 +537,9 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Hvilken løfteløsning og løftevei skal brukes når hovedmotorene løftes ut?
 * Er instrumentene på motorpanelet mekaniske eller elektriske?
 * Hva betyr skalaen 85–155 på «Pumpeåpning»?
-* Hva er arbeidstrykket i startluftanlegget?
-* Hvordan er eksosen ført på Skrei, og hva er isolasjonen laget av?
+* Stemmer arbeidstrykket i startluftanlegget (30 kg/cm² ifølge Tjeld-håndboken) med anlegget om bord?
+* Hvilken grense for kontinuerlig effekt gjelder for Skreis motorer? (Se punkt 2.2.)
+* Er eksosen ført slik Tjeld-håndboken beskriver, og er asbestmattene fortsatt der?
 * Hvilken vernestatus har Skrei, og under hvilket regelverk skal hun seile? (Se punkt 15.)
 * Skal STK-data synkroniseres til land, og hvem skal ha tilgang?
 
@@ -544,7 +547,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 
 | Uke | Maskin | Elektro, instrumentering og STK |
 | :--- | :--- | :--- |
-| **1** | Avfuktere; registrer skilt og serienumre på begge motorer, girhus og aggregater; start løfteplan for hovedmotorene (eksakt vekt, løfteløsning, løfteåk). | Midlertidig 230 V arbeidsstrøm; LOTO på anlegget; foto og merking av tavler og motorpaneler. |
+| **1** | Avfuktere; registrer skilt og serienumre på begge motorer, girhus og aggregater; start løfteplan for hovedmotorene (bekreftet vekt, løfteløsning, løfteåk). | Midlertidig 230 V arbeidsstrøm; LOTO på anlegget; foto og merking av tavler og motorpaneler. |
 | **2** | Oljeprøver fra gir og V-drev. | Asbestprøver (tavler, eksosisolasjon, himling); start kartlegging av instrumenter (mekanisk/elektrisk) til signallisten. |
 | **3** | Inspiser sjøkister, sjøventiler og eksosføring; kartlegg startluftanlegget. | Isolasjonsmåling av hovedkurser; åpne generatorer for inspeksjon; kontroller batterier og likeretter. |
 | **4** | Gjennomgang av funn; forslag til arbeidsomfang for rørsystemer og hjelpesystemer. | Signallisten «Kartlagt»; første utkast til STK-prosjektering og avklaring med vernemyndighet. |
@@ -572,26 +575,29 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på 
 | Komponent | Beskrivelse |
 | :--- | :--- |
 | **Fartøy** | MTB i Tjeld-klassen, bygget av A/S Westermoen Båtbyggeri og Mek Verksted, Mandal, levert 14. januar 1966. Skrognummer P380. Treskrog, 24,5 m og ca. 80 tonn fullastet |
-| **Hovedmotorer** | 2 × Napier Deltic T18-37K. 18 sylindre (3 banker × 6), 36 stempler, 3 veivaksler. 2 400 bhp ved 1 800 o/min kontinuerlig, maks. 3 100 bhp ved 2 100 o/min. Én innsprøytningspumpe og dyse per sylinder. Trykkluftstart. Tørrvekt over 5 tonn |
+| **Hovedmotorer** | 2 × Napier Deltic T18-37K. 18 sylindre (3 banker × 6), 36 stempler, 3 veivaksler. Maks. 3 100 bhp ved 2 100 o/min; kontinuerlig effekt, se punkt 2.2. Én innsprøytningspumpe og dyse per sylinder. Trykkluftstart. Tørrvekt med girkasse ca. 6 183 kg |
 | **Girhus** | Serienr. 534, modifikasjonsstandard IV + C308-312-313-319. Utveksling 1,8574 : 1 |
 | **Reverseringsgir** | Hydrauliske koblinger |
-| **V-drev** | Ett per motor, med trykk- og temperaturmåling på panelet |
+| **V-drev** | Ett per motor, vinkel 18°, utveksling 1:1, med trykk- og temperaturmåling på panelet |
 | **Propellaksler** | Braketter og hylse |
+| **Propeller** | Diameter 47″, stigning 62,4″, 120 kg per stk. |
 | **Hjelpemotorer** | Perkins, firesylindret firetakts diesel, 38 BHK ved 1 800 o/min |
-| **Startluftanlegg** | Poppe WP 2340 S-kompressor på hver generator og én startluftbeholder per kompressor |
+| **Startluftanlegg** | Poppe WP 2340 S-kompressor på hver generator og én startluftbeholder (126,5 l, 30 kg/cm²) per kompressor |
 | **Generatorer** | HANSA SG 25 4, 26 kVA, 440 V, 3-fase, 60 Hz |
 | **Hovedtavle** | Produsent fra Kristiansand. Skrusikringer, pakkebrytere og jordvoltmetre for 440, 220 og 115 V |
 | **Transformatorer** | 440/220 V og 440/115 V |
 | **24 V-anlegg** | Likeretter med trinnkobler og batterier 2 × 12 V, 200 Ah |
 | **Landstrøm** | 440 V 35 A og 220 V 60 A |
 | **Instrumentpanel** | 18 pyrometre per motor (ett per sylinder), måler i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, varsellampe for smøreolje |
-| **Eksosanlegg** | Eksosrør med nyere sølvfarget bekledning |
+| **Eksosanlegg** | Eksosrør med nyere sølvfarget bekledning. Opprinnelig isolasjon oppgitt som asbestmatter |
 
 ## Vedlegg B: Kilder
 
 | Kilde | Innhold | Brukt til |
 | :--- | :--- | :--- |
 | *KNM Skrei – maskinrommet* (maskinrom.md) | Kursnotater og håndbok T18-37K (des. 1967), effekt, utveksling, innsprøytning, startluft, intervaller | Punkt 2, 7 og 10–12 |
+| [Tekniske data fra *Håndbok for «Tjeld» klasse MTB*](../tekniske-data-handbok/) (juli 1964) | Ytelsesgrenser, V-drev, propeller, startluft, eksos, CO₂-anlegg | Punkt 2, 4.3, 7 og 8.6 |
+| [Deltic-manualen T18-37K](../../T18_37K/) | Motorvekt, ytelsesgrenser, trykk og temperaturer | Punkt 2.2, 6.1 og 8.6 |
 | Deltic-håndbok, art. 1.5, fig. 1.8–1.9, kap. 15 | Veivakselfasing og porttider | Punkt 2.2 |
 | *Skipsteknisk kontrollsystem (STK)* (skipsteknisk.md) | STK-konsept, metoder, arkitektur, signalliste, faser | Punkt 8 |
 | *Elektrisk anlegg* (elektro.md) | Strømsystem, batterier, startmotorer | Punkt 2.4 og 7.6 |
