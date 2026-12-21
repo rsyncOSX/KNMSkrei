@@ -2,7 +2,7 @@
 title: "Hovedplan for restaurering og bytte av hovedmotorer"
 linkTitle: "Hovedplan"
 weight: 10
-description: "Overordnet plan for å løfte ut, overhale og bytte de to Napier Deltic-hovedmotorene på KNM Skrei, med reservemotoren fra Marinemuseet."
+description: "Overordnet plan for å løfte ut, overhale Napier Deltic-hovedmotorene på KNM Skrei."
 ---
 
 {{% alert title="Arbeidsdokument" color="info" %}}
@@ -11,11 +11,11 @@ Overordnet plan, første utkast desember 2026. Planen er et hovedtema på [møte
 
 ## Utgangspunkt
 
-- **Én reservemotor.** Prosjektet har bare én reservemotor, og den står på Marinemuseet (MMU). Vi ønsker to, men må klare oss med én hvis det ikke går å skaffe flere.
+- **Én reservemotor.** Prosjektet har bare én reservemotor, og den står på Marinemuseet (MMU).
 - **Traverskranen i hangaren kan ikke brukes.** Kranen står i hangaren, men kan ikke brukes til løft i prosjektet. Alle løft må gjøres med annet løfteutstyr, for eksempel mobilkran.
 - **Begge motorene om bord løftes ut.** Det er mye arbeid på rørsystemene i maskinrommet, og det krever at motorene løftes ut. Vi gjør ingen statussjekk av motorene mens de står i Skrei.
-- **Alt arbeid på hovedmotorene gjøres på land.** Kartlegging, overhaling og prøvestart skjer på verksted, og hver motor sjekkes og gjøres klar der før den settes om bord.
-- **Ingen prøvekjøring om bord.** Se [Prøvestart på land](#prøvestart-på-land).
+- **Overhaling av hovedmotorene gjøres på land.** Kartlegging, overhaling og prøvestart skjer på verksted, og hver motor sjekkes og gjøres klar der før den settes om bord.
+- **Ingen første prøvekjøring om bord.** Se [Prøvestart på land](#prøvestart-på-land).
 - **Alltid én motor om bord.** Så lenge prosjektet pågår, skal det stå en motor om bord. Vi løfter bare én om gangen.
 
 ### Funn om bord
@@ -44,11 +44,11 @@ Rekkefølgen er: reservemotoren gjøres klar først, deretter byttes én side om
 - Få status på motoren, lær den å kjenne og overhal den om nødvendig.
 - Sjekk og godkjenn motoren på verksted før den skal om bord. Bruk erfaringen til å lage sjekklister for de neste motorene.
 - Kontroller at utførelse og modifikasjonsstandard stemmer med Skreis motorer.
-- Gå gjennom tegninger og manualer for **løftevei, vekt og løftepunkter**, og skaff **løfteåk**. En hovedmotor veier over 5 tonn (se [§6.1](../../komplett-plan/#61-løft-og-løfteutstyr)).
+- Gå gjennom tegninger og manualer for **løftevei, vekt og løftepunkter**, og skaff **løfteåk**. En hovedmotor veier over 5 tonn (se [punkt 6.1](../../komplett-plan/#61-løft-og-løfteutstyr)).
 
 ### 2. SB motor løftes ut
 
-- Tøm olje, kjølevann og drivstoff før løftet.
+- Verifisere at alle væsker i motor er tømt, som f.eks motor olje.
 - Fotografer og merk alle tilkoblinger før de kobles fra.
 - Løft etter godkjent løfteplan.
 

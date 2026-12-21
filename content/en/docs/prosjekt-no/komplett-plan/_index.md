@@ -8,10 +8,10 @@ description: "Hovedplan for kartlegging, restaurering og ny igangkjøring av mas
 **Første utkast · 30. november 2026**
 
 {{% alert title="Status" color="warning" %}}
-Arbeidsutkast til gjennomgang. Opplysningene i planen er merket etter hvor sikre de er (se §1.4). Hovedkomponentene er samlet i **Liste hovedkomponenter** bakerst. Ingen grenseverdier, prosedyrer eller måleverdier i denne planen skal brukes i drift før de er verifisert mot Skreis håndbøker og anlegget om bord.
+Arbeidsutkast til gjennomgang. Opplysningene i planen er merket etter hvor sikre de er (se punkt 1.4). Hovedkomponentene er samlet i **Liste hovedkomponenter** bakerst. Ingen grenseverdier, prosedyrer eller måleverdier i denne planen skal brukes i drift før de er verifisert mot Skreis håndbøker og anlegget om bord.
 {{% /alert %}}
 
-**Tilhørende dokument:** *Kartleggingsskjema for befaring*, med de åpne punktene fra §13.2.
+**Tilhørende dokument:** *Kartleggingsskjema for befaring*, med de åpne punktene fra punkt 13.2.
 
 ## 1. Om planen
 
@@ -71,7 +71,7 @@ Se Vedlegg B for kildeliste.
 | Driftsgrenser for Skrei | Fastsettes etter prøvedrift | – |
 | Innsprøytning | Én innsprøytningspumpe og én dyse per sylinder (18 per motor) | ✅ |
 | Girutveksling | **1,8574 : 1** (ca. 1 131 o/min ut ved 2 100 o/min) | ✅ |
-| Motorvekt | Tørrvekt **over 5 tonn** | ✅ Oppgitt av prosjektet. Eksakt vekt hentes fra Napier-dokumentasjonen til løfteplanen (§6.1) |
+| Motorvekt | Tørrvekt **over 5 tonn** | ✅ Oppgitt av prosjektet. Eksakt vekt hentes fra Napier-dokumentasjonen til løfteplanen (punkt 6.1) |
 | Farge i dag | Kremhvit/beige, «NAPIER DELTIC» i rødt på bankdekslene | ✅ Bilde |
 | Opprinnelig farge | Ikke kjent | ❓ |
 
@@ -120,10 +120,10 @@ Se Vedlegg B for kildeliste.
 ### 4.1 Maskineri
 * **Ikke dreie hovedmotorene om bord.** På verksted dreies de først når tilstanden er undersøkt med boroskop, oljen er kontrollert og en dreieprosedyre er fastsatt. En fastsatt Deltic kan få skader på fasingsgiret eller sylinderblokkene hvis den tvinges rundt.
 * **Ikke trykksett startluftanlegget** før beholdere, rør og sikkerhetsventiler er kontrollert og godkjent.
-* **Ikke løft maskineri** før vekten er kjent og løfteutstyret er godkjent for den (§6.1).
+* **Ikke løft maskineri** før vekten er kjent og løfteutstyret er godkjent for den (punkt 6.1).
 
 ### 4.2 Elektrisk
-* **Hold anlegget spenningsløst.** Bruk midlertidig 230 V arbeidsstrøm fra land. Ikke sett spenning på 440 V-, 220 V-, 115 V- eller 24 V-anlegget før isolasjonsmåling og inspeksjon er gjort (§9).
+* **Hold anlegget spenningsløst.** Bruk midlertidig 230 V arbeidsstrøm fra land. Ikke sett spenning på 440 V-, 220 V-, 115 V- eller 24 V-anlegget før isolasjonsmåling og inspeksjon er gjort (punkt 9).
 * **Lås og merk (LOTO).** Landstrøm, generatorsikringer og batteribrytere åpnes, låses og merkes. Bekreft spenningsløs tilstand med et CAT III/IV-instrument.
 * **Isolerte nett.** Anlegget ser ut til å være bygget som isolerte nett (IT-system) med jordvoltmetre. Ingen midlertidige eller nye installasjoner (heller ikke STK) må koble anlegget til skrog eller jord.
 
@@ -152,15 +152,15 @@ Arbeidet deles i faser. Hver fase har **krav** som må være oppfylt før neste 
 | **3. Demontering og løft** | Løft av komponenter som må på land; tomt rom inspiseres | Prototyp på benk | Komponenter i land; rom inspisert |
 | **4. Overhaling** | Overhaling og benketesting på land og om bord | Benktest med simulerte givere | Komponenter testet og godkjent |
 | **5. Montering** | Gjeninstallasjon, oppretting av aksellinjen etter sjøsetting, rør og kabler | Installasjon, én motor av gangen | Mekanisk ferdig; isolasjonsmåling godkjent |
-| **6. Igangkjøring** | Trinnvis igangkjøring (§10) og prøvetur | Kalibrering mot originalinstrumentene; logging fra første start | Prøveprotokoll godkjent; driftskort fastsatt |
+| **6. Igangkjøring** | Trinnvis igangkjøring (punkt 10) og prøvetur | Kalibrering mot originalinstrumentene; logging fra første start | Prøveprotokoll godkjent; driftskort fastsatt |
 
-Hovedmotorene følger en egen plan (§7.1).
+Hovedmotorene følger en egen plan (punkt 7.1).
 
 ## 6. Fase 0: Forarbeid og infrastruktur
 
 ### 6.1 Løft og løfteutstyr
 * **Tiltak:**
-  1. Hovedmotorene (over 5 tonn, §2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
+  1. Hovedmotorene (over 5 tonn, punkt 2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
   2. Velg løfteløsning (for eksempel mobilkran), løftevei og løfteåk.
   3. Fastsett eksakt vekt av motoren, girkassen og V-drevet fra Napier-dokumentasjonen.
   4. Lag løfteplan med sertifisert løfteansvarlig.
@@ -261,12 +261,12 @@ Hovedmotorene følger en egen plan (§7.1).
 | Rød lampe nederst på panelet | – | Funksjon avklares |
 
 **Arbeid:**
-* Avklar for hvert instrument om det er **mekanisk** (Bourdon-rør, kapillær) eller **elektrisk** (resistiv giver, termoelement, tachogenerator). Dette styrer STK-tilkoblingen (§8).
+* Avklar for hvert instrument om det er **mekanisk** (Bourdon-rør, kapillær) eller **elektrisk** (resistiv giver, termoelement, tachogenerator). Dette styrer STK-tilkoblingen (punkt 8).
 * Reparer og kalibrer instrumentene hos spesialist før prøvedrift, deretter årlig.
 * Prøv varsellamper og alarmer.
 
 ### 7.6 Elektrisk anlegg (det som angår maskinrom og STK)
-* **Generatorer:** rengjør, tørk og isolasjonsmål viklinger; skift lagre; overhal spenningsregulering. Registrer merkedata for hvert aggregat (§2.4).
+* **Generatorer:** rengjør, tørk og isolasjonsmål viklinger; skift lagre; overhal spenningsregulering. Registrer merkedata for hvert aggregat (punkt 2.4).
 * **Hovedtavle:** rengjør (etter asbestprøver), kontroller sikringsholdere, pakkebrytere, samleskinner og klemmer. Reparer og kalibrer volt-, ampere-, kW- og frekvensmålere og synkroniseringsinstrumentet.
 * **Isolasjonsovervåking:** de originale jordvoltmetrene restaureres og brukes. Vurder i tillegg en skjult moderne isolasjonsovervåker (IMD) med signal til STK.
 * **Vern:** kartlegg om dagens sikringer gir forsvarlig vern. Der moderne vern kreves, monteres det skjult bak tavlen.
@@ -530,14 +530,14 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 ### 13.1 Største risikoer
 | Risiko | Konsekvens | Tiltak |
 | :--- | :--- | :--- |
-| Hovedmotorenes tilstand ukjent | Omfang og kostnad kan øke kraftig | Kartlegging og overhaling på verksted; reservemotoren settes inn først (§7.1, hovedplan for hovedmotorene) |
+| Hovedmotorenes tilstand ukjent | Omfang og kostnad kan øke kraftig | Kartlegging og overhaling på verksted; reservemotoren settes inn først (punkt 7.1, hovedplan for hovedmotorene) |
 | Få fagfolk med Deltic-erfaring | Feil ved overhaling og drift | Knytte til seg eksterne fagmiljøer tidlig |
 | Mangel på deler og dokumentasjon | Forsinkelser, spesialtilvirking | Dokumentjakt i fase 0; reservedelsoversikt |
-| Hovedmotorene veier over 5 tonn | Krever egen løfteløsning | Løfteplan, løfteåk og mobilkran (§6.1) |
+| Hovedmotorene veier over 5 tonn | Krever egen løfteløsning | Løfteplan, løfteåk og mobilkran (punkt 6.1) |
 | Asbest | Helsefare, stans, saneringskostnad | Prøver tidlig; godkjent firma |
-| STK påvirker originalen | Feilvisning, oljelekkasje, jordfeil | Prinsippene i §8.2; sjekkliste §8.10 |
-| Regelverk og vernestatus uavklart | Krav til brannvern, alarmer, el-anlegg | Avklar tidlig med Sjøfartsdirektoratet og vernemyndighet (§16) |
-| Uklare roller og for få fagfolk | Arbeid stopper eller gjøres feil | Roller og eksterne kontakter (§15) |
+| STK påvirker originalen | Feilvisning, oljelekkasje, jordfeil | Prinsippene i punkt 8.2; sjekkliste punkt 8.10 |
+| Regelverk og vernestatus uavklart | Krav til brannvern, alarmer, el-anlegg | Avklar tidlig med Sjøfartsdirektoratet og vernemyndighet (punkt 16) |
+| Uklare roller og for få fagfolk | Arbeid stopper eller gjøres feil | Roller og eksterne kontakter (punkt 15) |
 | Kostnader | Prosjektet stopper | Budsjett etter kartlegging; søknader |
 
 ### 13.2 Åpne spørsmål
@@ -547,7 +547,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Hva betyr skalaen 85–155 på «Pumpeåpning»?
 * Hva er arbeidstrykket i startluftanlegget?
 * Hvordan er eksosen ført på Skrei, og hva er isolasjonen laget av?
-* Hvilken vernestatus har Skrei, og under hvilket regelverk skal hun seile? (Se §16.)
+* Hvilken vernestatus har Skrei, og under hvilket regelverk skal hun seile? (Se punkt 16.)
 * Skal STK-data synkroniseres til land, og hvem skal ha tilgang?
 
 ## 14. De første 30 dagene
@@ -559,7 +559,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | **3** | Inspiser sjøkister, sjøventiler og eksosføring; kartlegg startluftanlegget. | Isolasjonsmåling av hovedkurser; åpne generatorer for inspeksjon; kontroller batterier og likeretter. |
 | **4** | Gjennomgang av funn; forslag til arbeidsomfang for rørsystemer og hjelpesystemer. | Signallisten «Kartlagt»; første utkast til STK-prosjektering og avklaring med vernemyndighet. |
 
-Befaringene i uke 1–3 gjennomføres med *kartleggingsskjemaet*. Parallelt avklares organisering (§15) og regelverk (§16).
+Befaringene i uke 1–3 gjennomføres med *kartleggingsskjemaet*. Parallelt avklares organisering (punkt 15) og regelverk (punkt 16).
 
 ## 15. Organisering
 
@@ -594,7 +594,7 @@ Rollene under er et forslag. Navn fylles inn når rollene er avklart. Én person
 
 ### 15.3 Arbeidsform
 * **Faste møter:** kort arbeidsmøte ukentlig eller etter hver arbeidsøkt; statusmøte med prosjekteier månedlig.
-* **Fasekrav:** prosjekteier godkjenner at kravene for hver fase er oppfylt, etter innstilling fra teknisk ansvarlig (§5).
+* **Fasekrav:** prosjekteier godkjenner at kravene for hver fase er oppfylt, etter innstilling fra teknisk ansvarlig (punkt 5).
 * **Endringer:** alle endringer i omfang, tekniske løsninger eller inngrep i originalt utstyr føres i en endringslogg med begrunnelse og godkjenning.
 * **Arbeidsordre:** større arbeid utføres etter skriftlig arbeidsordre med ansvarlig, prosedyre, sikkerhetstiltak og kontroll.
 * **Avvik:** funn og avvik føres i utstyrsregisteret og følges opp til de er lukket.
@@ -628,7 +628,7 @@ Regelverket Skrei skal seile under, bestemmer blant annet:
 * krav til **trykkbeholdere** (startluft) og **maskinmannskapets kvalifikasjoner**;
 * hvor mange personer som kan være om bord, og i hvilket fartsområde.
 
-Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på plass før fase 2 avsluttes (§5).
+Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på plass før fase 2 avsluttes (punkt 5).
 
 ### 16.2 Spørsmål som må besvares
 
@@ -652,8 +652,8 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på 
 ### 16.3 Fremgangsmåte
 1. **Samle fakta** om eierskap, registrering, papirer og tiltenkt bruk (R1–R4, R6).
 2. **Forhåndsmøte med Sjøfartsdirektoratet:** presenter fartøyet, bruken og planen, og få avklart regelverk og krav (R5, R7–R11).
-3. **Møte med vernemyndigheten:** presenter prinsippene for bevaring og STK (§3 og §8.2), og få avklart vernestatus og antikvariske krav (R3, R12).
-4. **Oppdater planen:** krav som følger av avklaringene, legges inn i §7, §8 og §9, og i budsjettet.
+3. **Møte med vernemyndigheten:** presenter prinsippene for bevaring og STK (punkt 3 og 8.2), og få avklart vernestatus og antikvariske krav (R3, R12).
+4. **Oppdater planen:** krav som følger av avklaringene, legges inn i punkt 7, 8 og 9, og i budsjettet.
 5. **Hold kontakten:** avtal hvordan myndighetene skal følge opp underveis (tegningsgodkjenning, tilsyn, prøvetur).
 
 ## Liste hovedkomponenter
@@ -680,10 +680,10 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på 
 
 | Kilde | Innhold | Brukt til |
 | :--- | :--- | :--- |
-| *KNM Skrei – maskinrommet* (maskinrom.md) | Kursnotater og håndbok T18-37K (des. 1967), effekt, utveksling, innsprøytning, startluft, intervaller | §2, §7, §10–12 |
-| Deltic-håndbok, art. 1.5, fig. 1.8–1.9, kap. 15 | Veivakselfasing og porttider | §2.2 |
-| *Skipsteknisk kontrollsystem (STK)* (skipsteknisk.md) | STK-konsept, metoder, arkitektur, signalliste, faser | §8 |
-| *Elektrisk anlegg* (elektro.md) | Strømsystem, batterier, startmotorer | §2.4, §7.6 |
-| Bilder om bord og i hangaren (IMG_2370–2410) | Merkeskilt, tavler, instrumentpanel, skrog | §2, §7.5, Liste hovedkomponenter |
-| PTF 17–22 Boat Manual, kap. II (ptfnasty.com) | Eksos og kjøling på amerikanske PTF-båter | Bare som sammenligning (§7.4) |
-| IEC 60364-6 | Testspenning og minimumsverdier for isolasjonsmåling | §9.3 |
+| *KNM Skrei – maskinrommet* (maskinrom.md) | Kursnotater og håndbok T18-37K (des. 1967), effekt, utveksling, innsprøytning, startluft, intervaller | Punkt 2, 7 og 10–12 |
+| Deltic-håndbok, art. 1.5, fig. 1.8–1.9, kap. 15 | Veivakselfasing og porttider | Punkt 2.2 |
+| *Skipsteknisk kontrollsystem (STK)* (skipsteknisk.md) | STK-konsept, metoder, arkitektur, signalliste, faser | Punkt 8 |
+| *Elektrisk anlegg* (elektro.md) | Strømsystem, batterier, startmotorer | Punkt 2.4 og 7.6 |
+| Bilder om bord og i hangaren (IMG_2370–2410) | Merkeskilt, tavler, instrumentpanel, skrog | Punkt 2 og 7.5, Liste hovedkomponenter |
+| PTF 17–22 Boat Manual, kap. II (ptfnasty.com) | Eksos og kjøling på amerikanske PTF-båter | Bare som sammenligning (punkt 7.4) |
+| IEC 60364-6 | Testspenning og minimumsverdier for isolasjonsmåling | Punkt 9.3 |

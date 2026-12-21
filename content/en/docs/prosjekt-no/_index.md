@@ -19,8 +19,8 @@ Målet er at Skrei kan seile som museumsfartøy, med Napier Deltic-hovedmotorer 
 
 Prosjektet har kontakt med to fagmiljøer i Fredrikstad:
 
-- [Engelsviken Slipp AS](https://www.engelsvikenslipp.no/): slipp og verksted for reparasjon og ombygging av fartøy. De kommer på befaring på Skrei 7. januar 2027.
-- [Isegran Fartøyvernsenter AS](https://www.isegran-fartoyvern.no/): regionalt fartøyvernsenter. De er tiltenkt asbestsaneringen og oppmålingen av isolasjonsmattene.
+- [Engelsviken Slipp AS](https://www.engelsvikenslipp.no/): slipp og verksted for reparasjon og ombygging av fartøy. 
+- [Isegran Fartøyvernsenter AS](https://www.isegran-fartoyvern.no/): regionalt fartøyvernsenter. 
 
 Den detaljerte planen for maskinrom, instrumentering og skipsteknisk kontrollsystem (STK) står i [Hovedplanen](komplett-plan/). Bakerst i den står en [liste over hovedkomponentene](komplett-plan/#liste-hovedkomponenter) om bord.
 
