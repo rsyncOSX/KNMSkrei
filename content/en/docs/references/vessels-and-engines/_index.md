@@ -1,41 +1,41 @@
 ---
-title: "Nasty/Tjeld class and Napier Deltic engines"
+title: "Nasty/Tjeld-klassen og Napier Deltic-motorene"
 weight: 10
 aliases: ["/docs/vessels-and-engines/"]
-description: "Background to the vessel class and its engines."
+description: "Bakgrunn om fartøyklassen og motorene."
 ---
 
-## From Nasty to the Tjeld class
+## Fra Nasty til Tjeld-klassen
 
-The Norwegian Tjeld class is closely associated with the Nasty design. According to [KNM Skreis Venneforening’s history](https://knmskrei.no/?page_id=73) (Norwegian), Jan Herman Linge’s concept combined a fast motor torpedo boat with two compact Napier Deltic diesel engines. The prototype Nasty was launched in Mandal in 1957, followed by a Norwegian naval order in 1958.
+Den norske Tjeld-klassen er nært knyttet til Nasty-konstruksjonen. Ifølge [historien hos KNM Skreis Venneforening](https://knmskrei.no/?page_id=73) kombinerte Jan Herman Linges konsept en rask motortorpedobåt med to kompakte Napier Deltic-dieselmotorer. Prototypen Nasty ble sjøsatt i Mandal i 1957, og Sjøforsvaret bestilte båter i 1958.
 
-For English-language context, see [Tjeld-class patrol boat on Wikipedia](https://en.wikipedia.org/wiki/Tjeld-class_patrol_boat), including its overview of Norwegian service and the related Nasty boats used overseas. This is a general reference, not an official naval history.
+En engelskspråklig oversikt finnes i artikkelen [Tjeld-class patrol boat på Wikipedia](https://en.wikipedia.org/wiki/Tjeld-class_patrol_boat), som blant annet omtaler tjenesten i Norge og de beslektede Nasty-båtene som ble brukt i utlandet. Dette er en generell referanse, ikke en offisiell marinehistorie.
 
-## The Napier Deltic
+## Napier Deltic
 
-The Deltic is a two-stroke, opposed-piston diesel engine. Three banks of cylinders form a triangle, with a crankshaft at each corner. Its compact layout and low weight made it attractive for fast naval craft. The 18-cylinder version has two pistons per cylinder.
+Deltic er en totakts dieselmotor med motgående stempler. Tre sylinderrekker danner en trekant med en veivaksel i hvert hjørne. Den kompakte utformingen og lave vekten gjorde motoren attraktiv for raske marinefartøyer. Utgaven med 18 sylindre har to stempler per sylinder.
 
-The [Napier Power Heritage Trust’s Deltic history](https://npht.org/about-napier/products/marine-engines/deltic/) explains the marine requirement and the engine’s development. Skrei’s friends association also describes how the Deltic influenced Linge’s vessel concept in its [historical account](https://knmskrei.no/?page_id=73).
+[Napier Power Heritage Trusts Deltic-historie](https://npht.org/about-napier/products/marine-engines/deltic/) forklarer det marine behovet og utviklingen av motoren. Skreis venneforening beskriver også hvordan Deltic påvirket Linges fartøykonsept i sin [historiske omtale](https://knmskrei.no/?page_id=73).
 
-Skrei’s main engines have been identified by the project contributor as Napier Deltic T18-37K. See [Main engines]({{< relref "/docs/main-engines/_index.md" >}}) for the recorded number 534, the photographed casing plate and modification markings, and [auxiliary engines and electrical system]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#24-hjelpemaskineri-og-strøm) (in Norwegian) for generator nameplate readings and provisional engine identification. General engine-family descriptions should not be treated as specifications for the installed machinery.
+Prosjektets bidragsyter har identifisert hovedmotorene på Skrei som Napier Deltic T18-37K. Se [Hovedmotorer]({{< relref "/docs/main-engines/_index.md" >}}) for det registrerte nummeret 534, det fotograferte skiltet på girkassen og modifikasjonsmerkingen, og [hjelpemaskineri og strøm]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#24-hjelpemaskineri-og-strøm) for avlesninger av generatorskiltene og foreløpig identifikasjon av motorene. Generelle beskrivelser av motorfamilien må ikke brukes som spesifikasjoner for det installerte maskineriet.
 
-## Reported class machinery specifications
+## Oppgitte maskinspesifikasjoner for klassen
 
-The Norwegian Wikipedia article’s [specifications section](https://no.wikipedia.org/wiki/Tjeld-klassen#Spesifikasjoner), checked on 3 November 2026, reports the following class-level equipment. These are reference figures to verify against Skrei’s plates, manuals and installation records, not confirmed ratings for every installed unit. HK is retained as metric horsepower from the source.
+[Spesifikasjonene i den norske Wikipedia-artikkelen](https://no.wikipedia.org/wiki/Tjeld-klassen#Spesifikasjoner), kontrollert 3. november 2026, oppgir følgende utstyr for klassen. Dette er referansetall som må kontrolleres mot skilt, manualer og installasjonsdokumentasjon for Skrei, ikke bekreftede ytelser for hver installerte enhet. HK er metriske hestekrefter, som i kilden.
 
-| Equipment | Reported class specification |
+| Utstyr | Oppgitt spesifikasjon for klassen |
 | --- | --- |
-| Main engines | Two Napier Deltic T 18-37K diesels, each rated at 3,100 HK at 2,100 rpm; reduction ratio 1.8574:1. |
-| Auxiliary engines | Two Perkins P 4(M) diesels, each rated at 38 HK at 1,800 rpm. |
-| Transmission arrangement | V-drive with an 18° angle; the source’s placement under auxiliary machinery leaves its intended association unclear. Verify against propulsion drawings. |
-| HANSA generators | Two self-regulating three-phase AC generators, type SG. 25 4, rated at 27.4 kVA each. |
-| Alternative generators | Two Onan self-regulating single-phase AC generators, each 15 kVA, 220 V, 60 Hz; presented as an alternative class fit. |
-| Compressors | Two Wilhelm Poppe GmbH WP 2340 S units, each reported at 127.4 l/min at 30.3 bar. |
+| Hovedmotorer | To Napier Deltic T 18-37K-dieselmotorer, hver på 3 100 HK ved 2 100 o/min; utveksling 1,8574:1. |
+| Hjelpemotorer | To Perkins P 4(M)-dieselmotorer, hver på 38 HK ved 1 800 o/min. |
+| Kraftoverføring | V-drev med 18° vinkel; kilden plasserer opplysningen under hjelpemaskineri, så det er uklart hva den gjelder. Kontroller mot tegningene av fremdriftsanlegget. |
+| HANSA-generatorer | To selvregulerende trefase vekselstrømsgeneratorer, type SG. 25 4, hver på 27,4 kVA. |
+| Alternative generatorer | To Onan selvregulerende enfase vekselstrømsgeneratorer, hver på 15 kVA, 220 V, 60 Hz; oppgitt som alternativt utstyr i klassen. |
+| Kompressorer | To Wilhelm Poppe GmbH WP 2340 S, hver oppgitt til 127,4 l/min ved 30,3 bar. |
 
-The photographed HANSA plate aboard Skrei reads **26 kVA**, differing from the class reference’s **27.4 kVA**. Retain both with their sources until resolved; the Onan alternative does not establish that Onan equipment is installed aboard Skrei. See [main-engine records]({{< relref "/docs/main-engines/_index.md" >}}), [auxiliary engines and electrical system]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#24-hjelpemaskineri-og-strøm) (in Norwegian) and the [starting-air notes]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#73-startluft-og-hjelpemaskineri) (in Norwegian) for equipment-specific verification.
+Det fotograferte HANSA-skiltet om bord på Skrei viser **26 kVA**, mens klassereferansen oppgir **27,4 kVA**. Behold begge verdiene med kilde til dette er avklart; Onan-alternativet viser ikke at det er installert Onan-utstyr på Skrei. Se [opplysningene om hovedmotorene]({{< relref "/docs/main-engines/_index.md" >}}), [hjelpemaskineri og strøm]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#24-hjelpemaskineri-og-strøm) og [startluft og hjelpemaskineri]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#73-startluft-og-hjelpemaskineri) for kontroll av det enkelte utstyret.
 
-## Further references
+## Flere referanser
 
-- [KNM Skreis Venneforening](https://knmskrei.no/) — the vessel’s friends association; Norwegian-language material.
-- [Napier Deltic — Wikipedia](https://en.wikipedia.org/wiki/Napier_Deltic) — general engine overview.
-- [English-language Napier heritage links](../links/) — further engine background.
+- [KNM Skreis Venneforening](https://knmskrei.no/) – fartøyets venneforening.
+- [Napier Deltic – Wikipedia](https://en.wikipedia.org/wiki/Napier_Deltic) – generell oversikt over motoren, på engelsk.
+- [Lenker om Napier-historien](../links/) – mer bakgrunn om motorene, på engelsk.

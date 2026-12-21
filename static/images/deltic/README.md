@@ -1,8 +1,8 @@
-# T18-37K educational illustrations
+# Forklarende illustrasjoner av T18-37K
 
-- `t18-37k-phasing-verified.svg` shows cylinders A1, B1 and C1 from the free end at C1 exhaust top dead centre. The schematic labels the shared crankpins, the direction of shaft rotation and the angles of all six pistons. All six port belts are closed at this instant.
-- `t18-37k-cycle-verified.svg` shows five cylinder states across one two-stroke cycle and compares the inlet port timing in the handbook and the 1967 Napier course notes.
+- `t18-37k-phasing-verified.svg` viser sylindrene A1, B1 og C1 fra den frie enden, med eksosstempelet i C1 i øvre dødpunkt. Skissen angir de felles veivtappene, akslenes rotasjonsretning og vinklene for alle seks stemplene. Alle seks portbeltene er lukket i dette øyeblikket.
+- `t18-37k-cycle-verified.svg` viser fem sylindertilstander gjennom én totaktssyklus og sammenligner innsugsportenes åpningstider i håndboken og Napiers kursnotater fra 1967.
 
-The illustrations cite handbook figures 1.8 and 1.9 and figure 4.2 of the Napier course notes. The course notes are transcribed in `content/en/docs/T18_37K/T1837K.md`.
+Illustrasjonene viser til figur 1.8 og 1.9 i håndboken og figur 4.2 i Napiers kursnotater. Kursnotatene er transkribert i `content/en/docs/T18_37K/_index.md`.
 
-Both SVGs are used on the restoration documentation landing page at `content/en/docs/_index.md`.
+Begge SVG-filene brukes på forsiden av dokumentasjonen, `content/en/docs/_index.md`.

@@ -1,5 +1,5 @@
-# Contributing
+# Bidra
 
-Coordinate documentation changes with the restoration project manager. Write in English, cite historical and technical sources, and identify the dates and equipment associated with project records. Do not publish personal contact details without consent.
+Avklar endringer i dokumentasjonen med prosjektlederen for restaureringen. Skriv på norsk, oppgi historiske og tekniske kilder, og før opp dato og utstyr i prosjektdokumentasjonen. T18-37K-manualen beholdes på engelsk. Ikke publiser personlige kontaktopplysninger uten samtykke.
 
-Keep original photographs and publish optimized copies. Add confirmed captions and credits. Run `npm run build` before submitting changes.
+Ta vare på originalbildene og publiser optimaliserte kopier. Legg til bekreftede bildetekster og krediteringer. Kjør `npm run build` før du sender inn endringer.

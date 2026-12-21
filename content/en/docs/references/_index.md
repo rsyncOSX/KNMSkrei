@@ -1,29 +1,29 @@
 ---
-title: "References and further reading"
-linkTitle: "References"
+title: "Referanser og videre lesning"
+linkTitle: "Referanser"
 weight: 50
-description: "Background material, heritage sources, related restoration projects and other web references."
+description: "Bakgrunnsstoff, historiske kilder, beslektede restaureringsprosjekter og andre nettreferanser."
 ---
 
-All external web references for the KNM Skrei engine department documentation are collected in this section.
+Alle eksterne nettreferanser i dokumentasjonen av maskinrommet på KNM Skrei er samlet her.
 
-## Main contacts in England
+## Hovedkontakter i England
 
-- [Deltic Preservation Society](https://www.thedps.co.uk) (DPS), Barrow Hill, United Kingdom. Our contact is Antony S Kornas, B Eng C Eng FIRSE FIET, DPS Company Secretary. The project visits the society 4–7 March 2027. For the society's own Deltic restoration work, see [Other Deltic restoration projects](other-restoration-projects/#deltic-preservation-society--barrow-hill-united-kingdom).
+- [Deltic Preservation Society](https://www.thedps.co.uk) (DPS), Barrow Hill, Storbritannia. Vår kontakt er Antony S Kornas, B Eng C Eng FIRSE FIET, Company Secretary i DPS. Prosjektet besøker foreningen 4.–7. mars 2027. Foreningens eget arbeid med restaurering av Deltic-motorer er omtalt under [Andre Deltic-restaureringer](other-restoration-projects/#deltic-preservation-society--barrow-hill-storbritannia).
 
-## Background and further reading
+## Bakgrunn og videre lesning
 
-- [Nasty/Tjeld class and Napier Deltic engines](vessels-and-engines/): background on the vessel class and its engines, including reported class machinery specifications.
-- [Napier heritage links](links/): English-language sources about Napier Deltic engines.
-- [Other Deltic restoration projects](other-restoration-projects/): engine rebuilds and related marine preservation projects, with links and status notes.
+- [Nasty/Tjeld-klassen og Napier Deltic-motorene](vessels-and-engines/): bakgrunn om fartøyklassen og motorene, med oppgitte maskinspesifikasjoner for klassen.
+- [Lenker om Napier-historien](links/): engelskspråklige kilder om Napier Deltic-motorer.
+- [Andre Deltic-restaureringer](other-restoration-projects/): motoroverhalinger og beslektede fartøyvernprosjekter, med lenker og merknader om status.
 
-## Organisations
+## Organisasjoner
 
-- [Marinens Veteranskip](https://www.marinensveteranskip.no): official documentation of KNM Skrei (Norwegian).
-- [KNM Skreis Venneforening](https://knmskrei.no/): the vessel’s friends association (Norwegian).
-- [Napier Power Heritage Trust](https://npht.org/): Napier engine heritage and research.
+- [Marinens Veteranskip](https://www.marinensveteranskip.no): offisiell dokumentasjon av KNM Skrei.
+- [KNM Skreis Venneforening](https://knmskrei.no/): fartøyets venneforening.
+- [Napier Power Heritage Trust](https://npht.org/): Napier-motorenes historie og forskning på dem.
 
-## Sources cited elsewhere in this documentation
+## Kilder brukt andre steder i dokumentasjonen
 
-- [Tjeld-klassen: specifications (Norwegian Wikipedia)](https://no.wikipedia.org/wiki/Tjeld-klassen#Spesifikasjoner): class machinery figures used on the [Main engines]({{< relref "/docs/main-engines/_index.md" >}}) page. Checked on 3 November 2026.
-- [Short video of KNM Skrei (YouTube)](https://youtu.be/t1PoBmxvgOA): linked from [Some photos November 2026]({{< relref "/docs/images/_index.md" >}}).
+- [Tjeld-klassen: spesifikasjoner (norsk Wikipedia)](https://no.wikipedia.org/wiki/Tjeld-klassen#Spesifikasjoner): maskindata for klassen, brukt på siden [Hovedmotorer]({{< relref "/docs/main-engines/_index.md" >}}). Kontrollert 3. november 2026.
+- [Kort video av KNM Skrei (YouTube)](https://youtu.be/t1PoBmxvgOA): lenket fra [Noen bilder fra november 2026]({{< relref "/docs/images/_index.md" >}}).

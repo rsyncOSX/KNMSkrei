@@ -1,15 +1,15 @@
 ---
-title: "Some photos November 2026"
+title: "Noen bilder fra november 2026"
 weight: 20
-description: "Photographs of KNM Skrei, its bridge and engine department."
+description: "Bilder av KNM Skrei, broen og maskinrommet."
 ---
 
-Photographs of KNM Skrei ashore, on the bridge and inside the engine department. Select a photograph to open the larger web version.
+Bilder av KNM Skrei på land, på broen og i maskinrommet. Velg et bilde for å åpne en større versjon.
 
-Captions describe visible features; detailed component identifications will be added as the restoration record develops.
+Bildetekstene beskriver det som er synlig; nærmere identifikasjon av komponentene legges til etter hvert som dokumentasjonen av restaureringen vokser.
 
 {{< project-gallery >}}
 
-## Short video
+## Kort video
 
-[Watch a short video of KNM Skrei on YouTube](https://youtu.be/t1PoBmxvgOA).
+[Se en kort video av KNM Skrei på YouTube](https://youtu.be/t1PoBmxvgOA).

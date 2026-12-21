@@ -1,54 +1,54 @@
 ---
-title: "Restoration documentation"
+title: "Dokumentasjon av restaureringen"
 weight: 10
 menu:
   main:
     weight: 10
-description: "The project record, photographs and background references."
+description: "Prosjektdokumentasjon, bilder og bakgrunnsreferanser."
 ---
 
-{{% alert title="Private documentation project" color="info" %}}
-This website is a private documentation project. For the official documentation of KNM Skrei, visit [Marinens Veteranskip](https://www.marinensveteranskip.no).
+{{% alert title="Privat dokumentasjonsprosjekt" color="info" %}}
+Dette nettstedet er et privat dokumentasjonsprosjekt. Offisiell dokumentasjon av KNM Skrei finnes hos [Marinens Veteranskip](https://www.marinensveteranskip.no).
 {{% /alert %}}
 
-This is the English documentation for the restoration of the engine department of **HNoMS Skrei (KNM Skrei)**.
+Dette er dokumentasjonen av restaureringen av maskinrommet på **KNM Skrei**.
 
-## Prosjektsider (norsk)
+## Prosjektsider
 
-- [Restaureringsprosjektet](prosjekt-no/): Prosjekt sider på norsk.
+- [Restaureringsprosjektet](prosjekt-no/): planer, møter og oppgaver i prosjektet.
 
-## Explore the documentation (English)
+## Utforsk dokumentasjonen
 
-- [Napier Deltic T18-37K manual]({{< relref "/docs/T18_37K/_index.md" >}}): illustrated course notes and original PDF scans.
-- [Main engines](main-engines/): Napier Deltic T18-37K identification and machinery records.
-- [Electrical installation]({{< relref "/docs/electrical-installation/index.md" >}}): Chapter 5 of the Tjeld handbook in English, with original Norwegian drawings.
-- [Some photos November 2026](images/): photographs of Skrei before restoration.
-- [References and further reading](references/): vessel and engine background, Napier heritage links, other Deltic restoration projects and all other web references.
+- [Napier Deltic T18-37K-manual]({{< relref "/docs/T18_37K/_index.md" >}}) (på engelsk): illustrerte kursnotater og de originale PDF-skanningene.
+- [Hovedmotorer](main-engines/): identifikasjon av Napier Deltic T18-37K og opplysninger om maskineriet.
+- [Elektrisk anlegg]({{< relref "/docs/electrical-installation/index.md" >}}): kapittel 5 i Tjeld-håndboken, med originaltegningene.
+- [Noen bilder fra november 2026](images/): bilder av Skrei før restaureringen.
+- [Referanser og videre lesning](references/): bakgrunn om fartøyet og motorene, lenker til Napier-historien, andre Deltic-restaureringer og alle øvrige nettreferanser.
 
-## Understanding the Napier Deltic
+## Slik virker Napier Deltic
 
-These schematics illustrate the crankshaft phasing and opposed-piston two-stroke cycle of the Napier Deltic T18-37K. They draw on the handbook and the [1967 Napier course notes]({{< relref "/docs/T18_37K/_index.md" >}}).
+Skissene viser veivakselfasingen og totaktssyklusen med motgående stempler i Napier Deltic T18-37K. De bygger på håndboken og [Napiers kursnotater fra 1967]({{< relref "/docs/T18_37K/_index.md" >}}).
 
-### One-way airflow through each cylinder
+### Luften strømmer én vei gjennom hver sylinder
 
-The Deltic uses **uniflow scavenging**: blower air enters through inlet ports near one end of each cylinder, sweeps burnt gas towards the other end, and leaves through the exhaust ports. The pistons uncover these openings in the cylinder wall as they move apart. This one-way flow is through each individual cylinder; the gas does not circulate around the triangle.
+Deltic-motoren bruker **langsspyling** (*uniflow scavenging*): Luft fra blåseren kommer inn gjennom innsugsportene nær den ene enden av hver sylinder, skyver forbrent gass mot den andre enden og går ut gjennom eksosportene. Stemplene avdekker disse åpningene i sylinderveggen når de beveger seg fra hverandre. Enveisstrømmen går gjennom hver enkelt sylinder; gassen sirkulerer ikke rundt trekanten.
 
-Viewed from the free end, the inlet and exhaust ends alternate around the triangle: **inlet / exhaust / inlet / exhaust / inlet / exhaust**. The arrangement repeats after a 120° rotation. Each corner crankshaft serves an inlet piston in one adjacent bank and an exhaust piston in the other.
+Sett fra den frie enden veksler innsugs- og eksosendene rundt trekanten: **innsug / eksos / innsug / eksos / innsug / eksos**. Mønsteret gjentar seg etter 120° dreining. Veivakselen i hvert hjørne betjener et innsugsstempel i den ene tilstøtende sylinderrekken og et eksosstempel i den andre.
 
-![Free-end view of cylinders A1, B1 and C1 at C1 exhaust top dead centre. Both upper crankshafts turn clockwise, the lower crankshaft turns anticlockwise, and all six port belts are closed.](/images/deltic/t18-37k-phasing-verified.svg)
+![Sylindrene A1, B1 og C1 sett fra den frie enden, med eksosstempelet i C1 i øvre dødpunkt. Begge de øvre veivakslene roterer med klokken, den nedre veivakselen roterer mot klokken, og alle seks portbeltene er lukket.](/images/deltic/t18-37k-phasing-verified.svg)
 
-*Crankshaft phasing at C1 exhaust top dead centre (TDC). Each corner shows the shared crankpin for the two adjacent cylinders.*
+*Veivakselfasing med eksosstempelet i C1 i øvre dødpunkt (ØD). Hvert hjørne viser den felles veivtappen for de to tilstøtende sylindrene.*
 
-The gears fix the relative crankshaft angles and therefore the piston sequence. At the instant shown, the exhaust pistons in B1 and A1 are 40° and 80° before their own TDC, respectively. In each cylinder, the inlet piston reaches TDC 20° after the exhaust piston. The other five cylinders along each bank are at different stages of the cycle.
+Tannhjulene låser vinklene mellom veivakslene og dermed rekkefølgen på stempelbevegelsene. I øyeblikket som vises, er eksosstemplene i B1 og A1 henholdsvis 40° og 80° før sitt eget ØD. I hver sylinder når innsugsstempelet ØD 20° etter eksosstempelet. De fem andre sylindrene langs hver rekke er på andre stadier i syklusen.
 
-In sectional drawings, the larger bulb-shaped passages represent the exhaust manifolds, which collect gas along each bank; the smaller passages represent inlet air ducts. The diagram above uses simple port symbols rather than reproducing those manifold shapes.
+I snittegninger er de større, pæreformede kanalene eksosmanifoldene, som samler gassen langs hver sylinderrekke; de mindre kanalene er innsugsluftkanaler. Figuren over bruker enkle portsymboler i stedet for å gjengi formen på manifoldene.
 
-### Why the blower and piston timing matter
+### Hvorfor blåseren og stempelfasingen er viktige
 
-The engine has no separate intake stroke, so it depends on the blower to supply the airflow needed for scavenging and a fresh air charge. On the T18-37K, the turbo-blower is mechanically geared to the crankshafts and assisted by an exhaust turbine.
+Motoren har ikke noe eget innsugsslag og er derfor avhengig av at blåseren leverer luftstrømmen som trengs til spyling og ny luftfylling. På T18-37K er turboblåseren mekanisk drevet fra veivakslene via tannhjul, med hjelp fra en eksosturbin.
 
-The exhaust piston leads the inlet piston by **20° of crankshaft rotation**. The exhaust ports open first, allowing cylinder pressure to fall before the inlet ports open. While both are open, blower air sweeps through the cylinder. The exhaust ports also close first; the inlet ports remain open briefly afterwards, allowing the blower to continue charging the cylinder. This sequence is described in the technical manual's [phasing and timing section]({{< relref "/docs/T18_37K/_index.md" >}}#figure-4-2).
+Eksosstempelet ligger **20° veivakseldreining** foran innsugsstempelet. Eksosportene åpner først, slik at sylindertrykket faller før innsugsportene åpner. Mens begge er åpne, strømmer luft fra blåseren gjennom sylinderen. Eksosportene lukker også først; innsugsportene er åpne en kort stund etterpå, slik at blåseren kan fortsette å fylle sylinderen. Rekkefølgen er beskrevet i manualens [avsnitt om fasing og porttider]({{< relref "/docs/T18_37K/_index.md" >}}#figure-4-2).
 
-![Five stages of the opposed-piston cycle: expansion, exhaust release, scavenging, charging and compression. The timing chart shows the exhaust ports opening and closing ahead of the inlet ports.](/images/deltic/t18-37k-cycle-verified.svg)
+![Fem stadier i syklusen med motgående stempler: ekspansjon, eksosutslipp, spyling, fylling og kompresjon. Portdiagrammet viser at eksosportene åpner og lukker før innsugsportene.](/images/deltic/t18-37k-cycle-verified.svg)
 
-*Port timing through one revolution, measured from exhaust-piston TDC. Both sources show the exhaust ports opening at 112° and closing at 248°. The handbook shows the inlet ports open from 145° to 255°, while the 1967 Napier course notes give 146.5° to 253.5°.*
+*Porttider gjennom én omdreining, målt fra eksosstempelets ØD. Begge kildene viser at eksosportene åpner ved 112° og lukker ved 248°. Håndboken viser innsugsportene åpne fra 145° til 255°, mens Napiers kursnotater fra 1967 oppgir 146,5° til 253,5°.*

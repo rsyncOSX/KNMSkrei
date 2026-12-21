@@ -1,25 +1,25 @@
 ---
 title: KNM Skrei
-description: Restoring the engine department of HNoMS Skrei and documenting its Napier Deltic engines.
+description: Restaurering av maskinrommet på KNM Skrei og dokumentasjon av Napier Deltic-motorene.
 ---
 
 {{< blocks/cover title="KNM Skrei" height="auto" >}}
-<p class="lead">Engine department restoration · Norway</p>
-<img class="home-vessel-image" src="images/knmskrei.png" alt="KNM Skrei (P380) in profile" width="2710" height="865">
-<p><strong>This website is a private documentation project.</strong> Official documentation of KNM Skrei is available from <a href="https://www.marinensveteranskip.no">Marinens Veteranskip</a>.</p>
-<p>Restoring the engine department as part of returning KNM Skrei to sea.</p>
-<p>One of several projects undertaken by <a href="https://www.marinensveteranskip.no">Marinens Veteranskip</a>.</p>
-<a class="btn btn-lg btn-primary" href="{{< relref "docs/_index.md" >}}">Explore the documentation</a>
+<p class="lead">Restaurering av maskinrommet · Norge</p>
+<img class="home-vessel-image" src="images/knmskrei.png" alt="KNM Skrei (P380) i profil" width="2710" height="865">
+<p><strong>Dette nettstedet er et privat dokumentasjonsprosjekt.</strong> Offisiell dokumentasjon av KNM Skrei finnes hos <a href="https://www.marinensveteranskip.no">Marinens Veteranskip</a>.</p>
+<p>Maskinrommet restaureres som en del av arbeidet med å få KNM Skrei til sjøs igjen.</p>
+<p>Ett av flere prosjekter i regi av <a href="https://www.marinensveteranskip.no">Marinens Veteranskip</a>.</p>
+<a class="btn btn-lg btn-primary" href="{{< relref "docs/_index.md" >}}">Utforsk dokumentasjonen</a>
 {{< /blocks/cover >}}
 
 {{% blocks/lead color="primary" %}}
-This website records the restoration of the engine department of **HNoMS Skrei**, known in Norwegian as **KNM Skrei**. The work will prepare the engine department for sea trials as part of the wider effort to make Skrei seaworthy again. Documentation is in English to support collaboration with the English Napier heritage community.
+Dette nettstedet dokumenterer restaureringen av maskinrommet på **KNM Skrei**. Arbeidet skal gjøre maskinrommet klart for prøvetur til sjøs, som en del av det større arbeidet med å gjøre Skrei sjødyktig igjen.
 {{% /blocks/lead %}}
 
 {{% blocks/section color="white" %}}
-## A record as the work progresses
+## Dokumentasjon etter hvert som arbeidet skrider frem
 
-The project log will grow with the restoration. Start with the photographs, explore the Nasty/Tjeld class and its Napier Deltic engines, or browse the heritage reference links.
+Prosjektloggen vokser i takt med restaureringen. Begynn med bildene, les om Nasty/Tjeld-klassen og Napier Deltic-motorene, eller se gjennom lenkene til Napier-historien.
 
-[Open the project documentation](docs/)
+[Åpne prosjektdokumentasjonen](docs/)
 {{% /blocks/section %}}

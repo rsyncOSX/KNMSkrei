@@ -1,6 +1,6 @@
 ---
-title: About the restoration
-linkTitle: About
+title: Om restaureringen
+linkTitle: Om
 menu:
   main:
     weight: 20
@@ -8,34 +8,34 @@ menu:
 
 {{% about-document %}}
 
-# About the restoration
+# Om restaureringen
 
-The restoration of KNM Skrei is one of several projects undertaken by [Marinens Veteranskip](https://www.marinensveteranskip.no). This website documents the restoration of her engine department as part of the wider effort to make her seaworthy again.
+Restaureringen av KNM Skrei er ett av flere prosjekter i regi av [Marinens Veteranskip](https://www.marinensveteranskip.no). Dette nettstedet dokumenterer restaureringen av maskinrommet, som en del av det større arbeidet med å gjøre henne sjødyktig igjen.
 
-My name is Thomas, and I am a volunteer coordinating the work to prepare the engine department for sea trials as part of the effort to return KNM Skrei to sea.
+Jeg heter Thomas og er frivillig. Jeg koordinerer arbeidet med å gjøre maskinrommet klart for prøvetur, som en del av arbeidet med å få KNM Skrei til sjøs igjen.
 
-If you have any comments or suggestions about this website, please feel free to contact me at thomeven@gmail.com.
+Har du kommentarer eller forslag til nettstedet, må du gjerne kontakte meg på thomeven@gmail.com.
 
-## Background
+## Bakgrunn
 
-My background spans naval engineering and IT, with service in the Royal Norwegian Navy followed by IT management roles in banking and higher education. I retired in 2022.
+Jeg har bakgrunn fra marint maskineri og IT, med tjeneste i Sjøforsvaret og deretter lederstillinger innen IT i bank og høyere utdanning. Jeg gikk av med pensjon i 2022.
 
-- **1979–1983:** Royal Norwegian Naval Academy (SKSK).
-- **1983–1984:** Workshop service at BMV Laksevåg.
-- **1984–1987:** Sea service as First Engineer and Chief Engineer with the 21st and 26th Motor Torpedo Boat Squadrons, respectively.
-- **1987–1990:** Civilian employment.
-- **1990–1992:** Royal Norwegian Navy; studying computer science at the University of Bergen. Awarded a master’s degree (cand.scient.) in 1993.
-- **1992–1996:** IT projects in the Joint Staff at Defence Command Norway (FO), Huseby.
-- **1996–2008:** Head of an IT department at DNB.
-- **2008–2014:** IT Director at the University of Bergen.
-- **2014–2017:** Deputy Director of IT at the University of Oslo.
-- **2017–2022:** Head of IT at the University of South-Eastern Norway.
-- **2022–present:** Retired.
+- **1979–1983:** Sjøkrigsskolen (SKSK).
+- **1983–1984:** Verkstedtjeneste ved BMV Laksevåg.
+- **1984–1987:** Sjøtjeneste som 1. maskinist og maskinsjef ved henholdsvis 21. og 26. MTB-skvadron.
+- **1987–1990:** Sivilt arbeid.
+- **1990–1992:** Sjøforsvaret; studerte informatikk ved Universitetet i Bergen. Tok graden cand.scient. i 1993.
+- **1992–1996:** IT-prosjekter i Fellesstaben ved Forsvarets overkommando (FO), Huseby.
+- **1996–2008:** Leder for en IT-avdeling i DNB.
+- **2008–2014:** IT-direktør ved Universitetet i Bergen.
+- **2014–2017:** Assisterende IT-direktør ved Universitetet i Oslo.
+- **2017–2022:** IT-sjef ved Universitetet i Sørøst-Norge.
+- **2022–i dag:** Pensjonist.
 
-## About this website
+## Om nettstedet
 
-Documentation is written in English to support collaboration with the Napier heritage community and to make the experience accessible to other preservation projects.
+Dokumentasjonen er skrevet på norsk. T18-37K-manualen er gjengitt på engelsk, slik den er i originalen.
 
-This website is at an early stage. Photographs and background references are available now; the project log will grow as work proceeds.
+Nettstedet er på et tidlig stadium. Bilder og bakgrunnsreferanser er tilgjengelige nå; prosjektloggen vokser etter hvert som arbeidet skrider frem.
 
 {{% /about-document %}}

@@ -1,15 +1,15 @@
 <div class="project-gallery">
   {{ range hugo.Data.project_photos }}
   <figure>
-    <a href="{{ printf "images/skrei/%s.jpg" .id | relURL }}" aria-label="{{ printf "Open larger photograph: %s" .caption }}">
+    <a href="{{ printf "images/skrei/%s.jpg" .id | relURL }}" aria-label="{{ printf "Åpne større bilde: %s" .caption }}">
       <img src="{{ printf "images/skrei/%s-thumb.jpg" .id | relURL }}" alt="{{ .caption }}" loading="lazy" decoding="async" width="640" height="480">
     </a>
     <figcaption>{{ .caption }} <span class="project-gallery-reference">{{ .id }}</span></figcaption>
   </figure>
   {{ end }}
 </div>
-<dialog class="project-gallery-dialog" aria-label="Enlarged photograph">
-  <button type="button" class="project-gallery-dialog__close" autofocus>Close <span aria-hidden="true">&times;</span></button>
+<dialog class="project-gallery-dialog" aria-label="Forstørret bilde">
+  <button type="button" class="project-gallery-dialog__close" autofocus>Lukk <span aria-hidden="true">&times;</span></button>
   <figure>
     <img alt="">
     <figcaption></figcaption>

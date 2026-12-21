@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title description">
-<title id="title">Napier Deltic T18-37K crankshaft phasing</title>
-<desc id="description">Free-end view at C1 exhaust top dead centre. A1 lies on the left, B1 across the top, C1 on the right. Each crankpin is shared by two rods. All six piston angles follow handbook Figure 1.8. Linear dimensions are schematic.</desc>
+<title id="title">Veivakselfasing i Napier Deltic T18-37K</title>
+<desc id="description">Sett fra den frie enden med eksosstempelet i C1 i øvre dødpunkt. A1 ligger til venstre, B1 øverst og C1 til høyre. Hver veivtapp deles av to veivstenger. Alle seks stempelvinklene følger håndbokens figur 1.8. Lengdemålene er skjematiske.</desc>
 <defs>
   <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#183448"/></marker>
   <style>
@@ -24,7 +24,7 @@
 </defs>
 <rect width="1280" height="900" fill="#fff"/>
 <text x="52" y="66" font-size="39" font-weight="700">Napier Deltic T18-37K</text>
-<text x="52" y="103" font-size="22" class="muted">Crankshaft phasing at C1 exhaust TDC · Free-end view</text>
+<text x="52" y="103" font-size="22" class="muted">Veivakselfasing, eksosstempel C1 i ØD · Sett fra den frie enden</text>
 <path d="M52 127 H1228 M825 161 V799 M52 837 H1228" class="rule"/>
 
 <g id="bank-A1" transform="translate(140 215) rotate(60)">
@@ -100,10 +100,10 @@
   <text x="665" y="498" text-anchor="middle" font-size="24">C1</text>
 </g>
 <g transform="translate(866 0)">
-  <text y="194" font-size="26" font-weight="700">Manual-verified phasing</text>
-  <text y="225" font-size="16" class="muted">Angles before each piston’s own TDC</text>
+  <text y="194" font-size="26" font-weight="700">Fasing etter håndboken</text>
+  <text y="225" font-size="16" class="muted">Vinkler før hvert stempels eget ØD</text>
   <g font-size="17" font-weight="700">
-    <text y="272">Bank</text><text x="95" y="272" class="E">E · Exhaust</text><text x="241" y="272" class="I">I · Inlet</text>
+    <text y="272">Rekke</text><text x="95" y="272" class="E">E · Eksos</text><text x="241" y="272" class="I">I · Innsug</text>
   </g>
   <path d="M0 283 H350 M0 327 H350 M0 371 H350 M0 415 H350" class="rule"/>
   <g font-size="19">
@@ -111,17 +111,17 @@
     <text y="355">B1</text><text x="95" y="355">40° · AB</text><text x="241" y="355">60° · BC</text>
     <text y="399">C1</text><text x="95" y="399">0° · BC</text><text x="241" y="399">20° · CA</text>
   </g>
-  <text y="456" font-size="17" font-weight="700">C1 is near the end of compression.</text>
-  <text y="483" font-size="16">Exhaust is at TDC. Inlet is still approaching.</text>
-  <text y="520" font-size="16">AB and BC rotate clockwise.</text>
-  <text y="545" font-size="16">CA rotates counterclockwise.</text>
-  <text y="570" font-size="16">One shared crankpin per shaft is shown.</text>
+  <text y="456" font-size="17" font-weight="700">C1 er nær slutten av kompresjonen.</text>
+  <text y="483" font-size="16">Eksosstempelet er i ØD, innsug er på vei.</text>
+  <text y="520" font-size="16">AB og BC roterer med klokken.</text>
+  <text y="545" font-size="16">CA roterer mot klokken.</text>
+  <text y="570" font-size="16">Én felles veivtapp er vist per aksel.</text>
   <path d="M0 601 H350" class="rule"/>
-  <text y="642" font-size="24" font-weight="700">Schematic dimensions</text>
-  <text y="675" font-size="16" class="muted">Piston positions use slider-crank geometry</text>
-  <text y="698" font-size="16" class="muted">with proportions estimated from Fig. 1.8.</text>
-  <text y="731" font-size="16" class="muted">Throw, rod length, piston profiles and</text>
-  <text y="754" font-size="16" class="muted">crown clearances are illustrative.</text>
+  <text y="642" font-size="24" font-weight="700">Skjematiske mål</text>
+  <text y="675" font-size="16" class="muted">Stempelstillingene følger veivgeometrien,</text>
+  <text y="698" font-size="16" class="muted">med proporsjoner anslått fra fig. 1.8.</text>
+  <text y="731" font-size="16" class="muted">Veivslag, stanglengde, stempelprofiler og</text>
+  <text y="754" font-size="16" class="muted">klaring mellom toppene er illustrative.</text>
 </g>
-<text x="52" y="870" font-size="15" class="muted">Deltic handbook · Article 1.5, Figs. 1.8–1.9 · Crankshaft assignments and phasing datum cross-checked in Chapter 15, pp. 17–18.</text>
+<text x="52" y="870" font-size="15" class="muted">Deltic-håndboken · Artikkel 1.5, fig. 1.8–1.9 · Veivakseltilordning og fasingsreferanse kryssjekket i kapittel 15, s. 17–18.</text>
 </svg>
