@@ -2,10 +2,10 @@
 title: "Forslag: verkstedtelt for Deltic-motorer i Hangar B"
 linkTitle: "Forslag: verkstedtelt"
 weight: 10
-description: "Forslag til plassbehov og innredning av verkstedteltet i Hangar B, med truck til å flytte motorene inn og ut. Svar på oppgave 1.1 og 1.2 i uke 51."
+description: "Forslag til plassbehov og innredning av verkstedteltet i Hangar B, med truck til å flytte motorene inn og ut. Svar på oppgave 1.1 og 1.2 i uke 51 og 52."
 ---
 
-**Gjelder:** oppgave 1.1 og 1.2 i [ukeplanen for uke 51](../).
+**Gjelder:** oppgave 1.1 og 1.2 i [ukeplanen for uke 51 og 52](../).
 
 {{% alert title="Utkast" color="warning" %}}
 Dette er et forslag til diskusjon. Mål og vekter må kontrolleres mot Napier-dokumentasjonen før noe bestilles. Se [Åpne punkter](#åpne-punkter).

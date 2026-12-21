@@ -18,7 +18,7 @@ Set `baseURL` in `hugo.yaml` to the confirmed public website URL before publishi
 
 ## Add documentation
 
-English content lives in `content/en/`. The `docs/project/` section contains the proposed work scope and planning framework. Add dated Markdown pages under `docs/project/` as work proceeds, with a title, date, description and source photographs or references. Record observations separately from proposed work and completed work.
+English content lives in `content/en/`. The `docs/prosjekt-no/` section contains the proposed work scope and planning framework. Add dated Markdown pages under `docs/prosjekt-no/` as work proceeds, with a title, date, description and source photographs or references. Record observations separately from proposed work and completed work.
 
 ## Photographs
 

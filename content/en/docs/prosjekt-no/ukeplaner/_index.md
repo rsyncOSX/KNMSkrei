@@ -7,7 +7,7 @@ description: "Ukeplaner med oppdrag og oppgaver for 5. detaljen: hvem som har be
 
 Her står oppdragene og oppgavene for 5. detaljen, uke for uke, nyeste uke først.
 
-- [Uke 51, 14.–20. desember 2026](2026-uke-51/)
+- [Uke 51 og 52, 14.–27. desember 2026](2026-uke-51/)
 
 ## Slik er ukeplanene satt opp
 

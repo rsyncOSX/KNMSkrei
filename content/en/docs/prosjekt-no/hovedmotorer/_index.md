@@ -9,4 +9,4 @@ Denne seksjonen samler planer og dokumentasjon for hovedmotorene, to Napier Delt
 
 - [Hovedplan for restaurering og bytte av hovedmotorer](hovedplan/)
 
-Tekniske data for motorene står i [Del 1](../presentasjon/del-1/) og i [Den komplette planen](../komplett-plan/). Løft og løfteutstyr er beskrevet i [§6.1 i Den komplette planen](../komplett-plan/#61-løft-og-løfteutstyr).
+Tekniske data for motorene står i [§2.2 i Hovedplanen for maskinrommet](../komplett-plan/#22-hovedmotorer). Løft og løfteutstyr er beskrevet i [§6.1 i Hovedplanen for maskinrommet](../komplett-plan/#61-løft-og-løfteutstyr).
