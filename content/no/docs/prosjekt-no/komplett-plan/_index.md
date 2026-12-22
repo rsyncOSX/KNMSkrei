@@ -30,7 +30,7 @@ Planen beskriver hvordan maskinrommet på KNM Skrei skal kartlegges, restaureres
 ### 1.3 Grunnlag
 Planen bygger på:
 * kursnotater og håndbok for Napier Deltic T18-37K (desember 1967), slik de er gjengitt i presentasjonen *KNM Skrei – maskinrommet*;
-* [tekniske data fra *Håndbok for «Tjeld» klasse MTB*](../tekniske-data-handbok/) (juli 1964), omtalt som Tjeld-håndboken;
+* [tekniske data fra *Håndbok for «Tjeld» klasse MTB*]({{< relref "/docs/haandbok-Tjeld-tekniskedata/_index.md" >}}) (juli 1964), omtalt som Tjeld-håndboken;
 * presentasjonene *Skipsteknisk kontrollsystem (STK)* og *Elektrisk anlegg*;
 * fotografier tatt om bord og i hangaren;
 * generell praksis for restaurering og drift av eldre maskinanlegg.
@@ -596,7 +596,7 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på 
 | Kilde | Innhold | Brukt til |
 | :--- | :--- | :--- |
 | *KNM Skrei – maskinrommet* (maskinrom.md) | Kursnotater og håndbok T18-37K (des. 1967), effekt, utveksling, innsprøytning, startluft, intervaller | Punkt 2, 7 og 10–12 |
-| [Tekniske data fra *Håndbok for «Tjeld» klasse MTB*](../tekniske-data-handbok/) (juli 1964) | Ytelsesgrenser, V-drev, propeller, startluft, eksos, CO₂-anlegg | Punkt 2, 4.3, 7 og 8.6 |
+| [Tekniske data fra *Håndbok for «Tjeld» klasse MTB*]({{< relref "/docs/haandbok-Tjeld-tekniskedata/_index.md" >}}) (juli 1964) | Ytelsesgrenser, V-drev, propeller, startluft, eksos, CO₂-anlegg | Punkt 2, 4.3, 7 og 8.6 |
 | [Deltic-manualen T18-37K](../../T18_37K/) | Motorvekt, ytelsesgrenser, trykk og temperaturer | Punkt 2.2, 6.1 og 8.6 |
 | Deltic-håndbok, art. 1.5, fig. 1.8–1.9, kap. 15 | Veivakselfasing og porttider | Punkt 2.2 |
 | *Skipsteknisk kontrollsystem (STK)* (skipsteknisk.md) | STK-konsept, metoder, arkitektur, signalliste, faser | Punkt 8 |

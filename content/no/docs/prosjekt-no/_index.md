@@ -30,7 +30,7 @@ Agenda og referater fra prosjektmøtene står under [Møter og agenda](moter/).
 
 Oppdrag og oppgaver uke for uke, med bestiller, utfører og status, står under [Ukeplaner](ukeplaner/).
 
-Tekniske data og spesifikasjoner fra håndboken for Tjeld-klassen (07.1964), med henvisning til kapittel og side, står under [Tekniske data Håndbok Tjeld](tekniske-data-handbok/).
+Tekniske data og spesifikasjoner fra håndboken for Tjeld-klassen (07.1964) står under [Tekniske data Håndbok Tjeld]({{< relref "/docs/haandbok-Tjeld-tekniskedata/_index.md" >}}).
 
 ## Deltakere
 
