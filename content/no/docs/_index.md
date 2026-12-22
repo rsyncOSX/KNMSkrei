@@ -7,20 +7,22 @@ menu:
 description: "Prosjektdokumentasjon, bilder og bakgrunnsreferanser."
 ---
 
-{{% alert title="Privat dokumentasjonsprosjekt" color="info" %}}
+{{% alert title="Restaureringen av maskinrommet på **KNM Skrei**" color="info" %}}
 Dette nettstedet er et privat dokumentasjonsprosjekt. Offisiell dokumentasjon av KNM Skrei finnes hos [Marinens Veteranskip](https://www.marinensveteranskip.no).
 {{% /alert %}}
 
-Dette er dokumentasjonen av restaureringen av maskinrommet på **KNM Skrei**.
 
 ## Prosjektsider
 
 - [Restaureringsprosjektet](prosjekt-no/): planer, møter og oppgaver i prosjektet.
 
-## Utforsk dokumentasjonen
+## Engelsk Napier Deltic T18-37K-manual
 
 - [Napier Deltic T18-37K-manual]({{< relref "/docs/T18_37K/_index.md" >}}) (på engelsk): illustrerte kursnotater og de originale PDF-skanningene.
-- [Hovedmotorer](main-engines/): identifikasjon av Napier Deltic T18-37K og opplysninger om maskineriet.
+
+## Referanser og bilder 
+
+- [Hovedmotorer](main-engines/): Napier Deltic T18-37K.
 - [Elektrisk anlegg]({{< relref "/docs/electrical-installation/index.md" >}}): kapittel 5 i Tjeld-håndboken, med originaltegningene.
 - [Noen bilder fra november 2026](images/): bilder av Skrei før restaureringen.
 - [Referanser og videre lesning](references/): bakgrunn om fartøyet og motorene, lenker til Napier-historien, andre Deltic-restaureringer og alle øvrige nettreferanser.

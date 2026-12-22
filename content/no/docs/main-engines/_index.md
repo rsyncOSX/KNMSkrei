@@ -2,52 +2,24 @@
 title: "Hovedmotorer"
 weight: 20
 aliases: ["/docs/project/scope/main-engines/"]
-description: "Hovedmotorene Napier Deltic T18-37K: identifikasjon, bilder og opplysninger som mangler."
+description: "Hovedmotorene Napier Deltic T18-37K"
 ---
 
-Hovedmotorene på KNM Skrei er **Napier Deltic modell T18-37K**. Denne siden samler opplysninger om det installerte maskineriet og dokumentasjonen som finnes så langt. Bakgrunn om motorfamilien står under [Nasty/Tjeld-klassen og Napier Deltic-motorene]({{< relref "/docs/references/vessels-and-engines/_index.md" >}}).
+Hovedmotorene på KNM Skrei er **Napier Deltic modell T18-37K**.  Den [tekniske manualen for T18-37K]({{< relref "/docs/T18_37K/_index.md" >}}) (på engelsk) inneholder illustrerte kursnotater fra Napier og de originale PDF-filene.
 
-Den [tekniske manualen for T18-37K]({{< relref "/docs/T18_37K/_index.md" >}}) (på engelsk) inneholder illustrerte kursnotater fra Napier og de originale PDF-filene.
-
-## Identifikasjon så langt
-
-Identifikasjonen som er registrert så langt, er oppsummert nedenfor, med tilhørende bilde.
-
-| Punkt | Registrert så langt |
-| --- | --- |
-| Produsent og motorfamilie | Napier Deltic |
-| Hovedmotormodell | T18-37K |
-| Oppgitt motornummer, én motor | 534 |
-| Synlig serienummer på det fotograferte skiltet på hovedgirkassen | 534 |
-| Kodenummer på skiltet | T18-37K |
-| Modifikasjonsmerking oppgitt av bidragsyteren | PLUS C308-312-313-319 |
-| Annen merking synlig over påskriften | IV – betydningen må avklares |
-| Om skiltet sitter på babord eller styrbord side | Ikke registrert |
-| Den andre hovedmotorens nummer og modifikasjonsstandard | Må registreres for seg |
-
-Det fotograferte skiltet har overskriften **MAIN GEAR CASING** (hovedgirkasse). Serienummeret må kryssjekkes mot motorens egen merking og historisk dokumentasjon før nummeret på girkassen brukes som en uavhengig bekreftelse på hele motorens identitet. Motornummeret fra bidragsyteren er gjengitt ovenfor med dette forbeholdet.
-
-![Skilt på hovedgirkassen med serienummer 534, kode T18-37K og modifikasjonsmerking](/images/skrei/IMG_2400.jpg)
-
-*Identifikasjonsbilde IMG_2400. Modifikasjonsmerkingen er gjengitt slik bidragsyteren oppga den; de tilhørende modifikasjonsbulletinene og om de gjelder her, er ennå ikke kontrollert.*
-
-## Oppgitt ytelse og kraftoverføring for klassen
-
-[Spesifikasjonene for klassen på norsk Wikipedia](https://no.wikipedia.org/wiki/Tjeld-klassen#Spesifikasjoner), kontrollert 3. november 2026, oppgir to T 18-37K-motorer, hver på **3 100 HK (metriske hestekrefter) ved 2 100 o/min**, med **utveksling 1,8574:1**. Kontroller tallene mot manualer og skilt for motorene og girkassene som er installert på Skrei, før de brukes som driftsgrenser.
-
-Samme kilde nevner et **V-drev på 18°**, men plasserer opplysningen under hjelpemaskineri. Om den gjelder det installerte fremdriftsanlegget, må bekreftes med tegninger og inspeksjon; den må ikke knyttes til hjelpeaggregatene bare på grunn av plasseringen i kilden.
-
-## Bilder av installasjonen
+## Bilder fra maskinrommet KNM Skrei
 
 ![Hovedmotorinstallasjon med tilkoblede rør og kabler](/images/skrei/IMG_2392.jpg)
 
-*IMG_2392: hovedmotorinstallasjon. Om dette er motor nummer 534, og om den står på babord eller styrbord side, er ikke registrert.*
+*BB hovedmotor*
 
 ![Passasjen mellom hovedmotorene](/images/skrei/IMG_2406.jpg)
 
-*IMG_2406: adkomst mellom hovedmotorene.*
+*Sett aktorover, leider til luke på akterdekk*
 
-## Referansebilder av Deltic
+## Reservermotor som i dag står på Marinemuseet (MMU) på Karljohansvern
+
+Marinens Veteranskip har sendt søknad om permanent utlån av denne motoren. Den er etter våre opplysninger hatt hovedoverhaling og har ikke vært ombord etter det. Status på motoren er ukjent men vil i løpet av våren og sommeren 2027 bli undersøkt.
 
 ### Motoren fra begge sider
 
