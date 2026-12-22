@@ -23,6 +23,7 @@ Dette nettstedet er et privat dokumentasjonsprosjekt. Offisiell dokumentasjon av
 ## Håndbok Tjeld-klassen
 
 - [Den norske håndboken for Tjeld-klassen]({{< relref "/docs/haandbok-Tjeld/_index.md" >}}) scannet og digitalisert
+- [Tekniske data fra håndboken for Tjeld-klassen]({{< relref "/docs/haandbok-Tjeld-tekniskedata/_index.md" >}}) scannet og digitalisert
 
 ## Referanser og bilder 
 
