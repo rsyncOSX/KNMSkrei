@@ -15,48 +15,51 @@ aliases:
 | **Til stede** | Bent Smørsteen, Reidar Gullbrå, Bent Moskvil, Thomas E |
 | **Kopi** | Leif Rune Olsen, Paul Storholt (Mandal) |
 
-Det er svært betryggende for maskinprosjektet på KNM Skrei at flere med samme interesse og bakgrunn er med og tenker sammen. Befaringen om bord ga også mer kunnskap om Skrei.
+Det er svært betryggende for maskinprosjektet at flere med samme interesse og bakgrunn tenker sammen. Befaringen ga også mer kunnskap om Skrei.
 
 ## Videre arbeid
 
-1. Bent Smørsteen setter i gang asbestsaneringen (Isegran Fartøyvernsenter). Isegran tar mål av alle isolasjonsmatter, slik at nye kan lages på mål, enten av Isegran eller av andre. Det gjelder:
+1. Bent Smørsteen setter i gang asbestsaneringen (Isegran Fartøyvernsenter). Isegran tar mål av alle isolasjonsmatter, slik at Isegran eller andre kan lage nye. Det gjelder:
    * eksos på hovedmotorene
    * eksos på hjelpemotorene
    * isolasjon på kompressor/turbiner
-2. Bent Smørsteen leverer manualene til kopiering: tre papirkopier av hver manual og PDF av alle.
-3. PDF-ene sendes til Thomas E, som digitaliserer alle manualene på samme måte som [T18-37K-manualen](/docs/t18_37k/), og sender ut lenke når det er gjort.
-
-## Neste møte torsdag 28 januar 2027
-
-Neste møte er torsdag 28 januar 2027, kl 12:00 - 15:00, aktre messe KNM Narvik.
+2. Bent Smørsteen leverer manualene til kopiering: tre papirkopier og PDF av hver.
+3. Thomas E får PDF-ene, digitaliserer manualene på samme måte som [T18-37K-manualen](/docs/t18_37k/) og sender ut lenke.
 
 ## Hovedmotorer
 
-Etter samtalen om bord er dette nå arbeidshypotesen for hovedmotorene: Prosjektet skaffer to overhalte hovedmotorer. De to motorene som står om bord, løftes ut for hovedoverhaling, og de to overhalte motorene settes inn i stedet. Planen forutsetter at prosjektet klarer å skaffe to motorer, og at byttet er gjort før første prøvestart etter at Skrei er sjøsatt.
+{{% alert title="Oppdatert etter møtet" color="info" %}}
+[Hovedplanen for hovedmotorene](../../hovedmotorer/hovedplan/) gjelder nå: én reservemotor, bytte av én side om gangen og ingen statussjekk om bord. Avsnittet under viser arbeidshypotesen 10. desember.
+{{% /alert %}}
 
-1. Bent Smørsteen starter arbeidet med å få frigitt Deltic-motoren som står i motorhallen på Marinemuseet.
-2. Bent Smørsteen tar ny kontakt med Sverre (svela.no) for å høre hvordan det står med deler, drivaksler og motorer.
-   * Vi håper han har en komplett motor, enten hel eller i deler.
+Arbeidshypotesen etter samtalen om bord: Prosjektet skaffer to overhalte hovedmotorer. Motorene om bord løftes ut for hovedoverhaling, og de overhalte settes inn i stedet. Planen forutsetter at vi klarer å skaffe to motorer, og at byttet er gjort før første prøvestart etter sjøsetting.
 
-Samtidig er det svært viktig å kontrollere og kartlegge tilstanden på motorene om bord. Prosjektet vil be Deltic-miljøet i England om hjelp med dette under besøket torsdag 4. mars til søndag 7. mars 2027.
+1. Bent Smørsteen starter arbeidet med å få frigitt Deltic-motoren i motorhallen på Marinemuseet.
+2. Bent Smørsteen kontakter Sverre (svela.no) igjen om deler, drivaksler og motorer. Vi håper han har en komplett motor, hel eller i deler.
+
+Det er også svært viktig å kartlegge tilstanden på motorene om bord. Prosjektet vil be Deltic-miljøet i England om hjelp under besøket 4.–7. mars 2027.
 
 ## Hjelpemotorer
 
-Begge hjelpemotorene har drivremmer og en kompressor som lager trykkluft til luftstart av hovedmotorene. Hjelpemotorene starter med 24 V elektrisk starter. Mandal ønsker å ta ansvaret for å overhale hjelpemotorene. I utgangspunktet kan det være en fordel å sende begge hjelpemotorene med generator til Mandal.
+Hver hjelpemotor har drivremmer og en kompressor som lager trykkluft til start av hovedmotorene. Hjelpemotorene startes med 24 V elektrisk starter. Mandal ønsker å overhale dem, og det kan være en fordel å sende begge dit med generator.
 
-Trykkluftkompressorene, én på hver hjelpemotor, bør demonteres og overhales av prosjektet.
+Prosjektet bør demontere og overhale kompressorene.
 
-1. Leif Rune er ansvarlig for elektro og blir bedt om å si hvem som bør overhale generatorene, og om de skal følge hjelpemotorene til Mandal. Svar gjerne i løpet av desember eller første halvdel av januar 2027.
-2. Trykkluftkompressorene demonteres, og remdrift og clutchkobling på kompressorene kontrolleres.
-3. Prosjektet har ansvaret for å løfte ut hjelpemotorene. Hvem som gjør det, og hvordan, avgjøres senere. Løftet er planlagt etter besøket i England, i april/mai 2027.
-   * Før det kan skje, må det (antatte) oljereservoaret til V-giret fjernes.
-   * Maskinluken bak luftvernkanonen på akterdekket må løftes av for å få ut motorene.
-   * Vi trenger kranbil til dette.
+1. Leif Rune, ansvarlig for elektro, bes si hvem som bør overhale generatorene, og om de skal følge hjelpemotorene til Mandal. Svar gjerne innen midten av januar 2027.
+2. Kompressorene demonteres, og remdrift og clutchkobling kontrolleres.
+3. Prosjektet har ansvaret for å løfte ut hjelpemotorene. Hvem som gjør det, og hvordan, avgjøres senere. Løftet er planlagt i april/mai 2027, etter besøket i England.
+   * Det antatte oljereservoaret til V-giret må fjernes først.
+   * Maskinluken bak luftvernkanonen på akterdekket må løftes av.
+   * Vi trenger kranbil.
 
 ## Kompetanse på Deltic og Tjeld-klassen
 
-Prosjektet er helt avhengig av å bygge opp mer kompetanse på Deltic-hovedmotorene og på hele maskinsystemet om bord. Thomas E og Bent Smørsteen holder kontakten med Deltic-miljøet i England. Vi vil diskutere kompetanseoverføring med dem, både hva som bør overføres og hvordan. Det er mange typer kompetanse som må bygges opp, og dette blir et viktig tema i prosjektet framover.
+Prosjektet er helt avhengig av mer kompetanse på Deltic-motorene og hele maskinsystemet. Thomas E og Bent Smørsteen holder kontakten med Deltic-miljøet i England. Vi vil diskutere med dem hva slags kompetanse som bør overføres, og hvordan. Dette blir et viktig tema framover.
+
+## Neste møte
+
+Torsdag 28. januar 2027, kl. 12:00–15:00, aktre messe, KNM Narvik.
 
 ## Innspill etter møtet
 
-Se [innspill fra deltakerne etter møtet](innspill/).
+Se [innspill fra deltakerne](innspill/).

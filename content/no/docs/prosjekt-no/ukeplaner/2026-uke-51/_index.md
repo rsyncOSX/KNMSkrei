@@ -6,14 +6,14 @@ description: "Oppdrag og oppgaver for uke 51 og 52, 2026"
 ---
 
 {{% alert title="Utkast" color="warning" %}}
-Utførere merket *ikke avklart* vil bli avklart senere.
+Utførere merket *ikke avklart* bestemmes senere.
 {{% /alert %}}
 
 ## 1. Arbeidsplass for motoren fra Marinemuseet
 
 Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren.
 
-Et forslag til plassbehov og innredning, med truck i stedet for traverskran, ligger her: [Forslag: verkstedtelt for Deltic-motorer i Hangar B](verkstedtelt/).
+Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B](verkstedtelt/).
 
 | Nr. | Oppgave | Utføres av | Frist | Status |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ Et forslag til plassbehov og innredning, med truck i stedet for traverskran, lig
 
 ## 2. Behov for utstyr og tjenester
 
-Bent Smørsteen har kontakten med alle leverandørene og arbeider for bidragsavtaler som dekker mest mulig av utstyr og tjenester, til lavest mulig kostnad. Behovene må meldes inn tidlig, slik at det er tid til å finne gode løsninger før noe må bestilles.
+Bent Smørsteen har kontakten med leverandørene og arbeider for bidragsavtaler som dekker mest mulig til lavest mulig kostnad. Meld behov tidlig, slik at det er tid til å finne gode løsninger før bestilling.
 
 | Nr. | Oppgave | Utføres av | Frist | Status |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ Bent Smørsteen har kontakten med alle leverandørene og arbeider for bidragsavt
 
 ## 3. Befaringer 6. og 7. januar 2027
 
-Befaringer 6. og 7. januar 2027 med Isegran Fartøyvernsenter AS og Engelsviken Slipp AS.
+Med Isegran Fartøyvernsenter AS og Engelsviken Slipp AS.
 
 | Nr. | Oppgave | Utføres av | Frist | Status |
 |---|---|---|---|---|

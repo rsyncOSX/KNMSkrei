@@ -8,7 +8,7 @@ description: "Hovedplan for kartlegging, restaurering og ny igangkjøring av mas
 **Første utkast · 30. november 2026**
 
 {{% alert title="Status" color="warning" %}}
-Arbeidsutkast til gjennomgang. Hovedkomponentene er samlet i **Liste hovedkomponenter** bakerst. Ingen grenseverdier, prosedyrer eller måleverdier i denne planen skal brukes i drift før de er verifisert mot Skreis håndbøker og anlegget om bord.
+Arbeidsutkast til gjennomgang. Ingen grenseverdier, prosedyrer eller måleverdier i planen skal brukes i drift før de er verifisert mot Skreis håndbøker og anlegget om bord.
 {{% /alert %}}
 
 **Tilhørende dokument:** *Kartleggingsskjema for befaring*, med de åpne punktene fra punkt 13.2.
@@ -16,26 +16,24 @@ Arbeidsutkast til gjennomgang. Hovedkomponentene er samlet i **Liste hovedkompon
 ## 1. Om planen
 
 ### 1.1 Formål
-Planen beskriver hvordan maskinrommet på KNM Skrei skal kartlegges, restaureres og settes i drift. Den omfatter instrumenteringen og skipsteknisk kontrollsystem (STK).
+Planen beskriver hvordan maskinrommet på KNM Skrei, med instrumentering og STK, skal kartlegges, restaureres og settes i drift.
 
 ### 1.2 Omfang
 * **Maskinrommet:** to Napier Deltic T18-37K hovedmotorer, gir og V-drev, aksellinjer og propeller.
 * **Hjelpemaskineri:** hjelpeaggregater (diesel + HANSA-generator), startluft, pumper og rørsystemer.
-* **Elektrisk anlegg:** generatorer, hovedtavle, transformatorer, likeretter, 24 V-anlegg og landstrøm. Det elektriske anlegget får egen detaljplan; her tas med det som angår maskinrommet og STK.
+* **Elektrisk anlegg:** generatorer, hovedtavle, transformatorer, likeretter, 24 V-anlegg og landstrøm. Anlegget får egen detaljplan; her tas bare med det som angår maskinrommet og STK.
 * **Instrumentering:** de originale analoge instrumentene og varsellampene.
-* **STK:** et moderne overvåkingssystem som går **parallelt** med det originale, uten å erstatte det.
+* **STK:** et moderne overvåkingssystem **parallelt** med det originale.
 
-**Utenfor omfanget:** skrog, dekk, våpen, bro og navigasjon. Arbeidet samordnes med disse i den overordnede prosjektplanen.
+**Utenfor omfanget:** skrog, dekk, våpen, bro og navigasjon. Disse samordnes i den overordnede prosjektplanen.
 
 ### 1.3 Grunnlag
-Planen bygger på:
+Planen bygger på (kildeliste i Vedlegg B):
 * kursnotater og håndbok for Napier Deltic T18-37K (desember 1967), slik de er gjengitt i presentasjonen *KNM Skrei – maskinrommet*;
 * [tekniske data fra *Håndbok for «Tjeld» klasse MTB*]({{< relref "/docs/haandbok-Tjeld-tekniskedata/_index.md" >}}) (juli 1964), omtalt som Tjeld-håndboken;
 * presentasjonene *Skipsteknisk kontrollsystem (STK)* og *Elektrisk anlegg*;
 * fotografier tatt om bord og i hangaren;
 * generell praksis for restaurering og drift av eldre maskinanlegg.
-
-Se Vedlegg B for kildeliste.
 
 ## 2. Fartøyet og maskinanlegget
 
@@ -54,8 +52,7 @@ Se Vedlegg B for kildeliste.
 | Opplysning | Verdi |
 | :--- | :--- |
 | Type | 2 × **Napier Deltic T18-37K** |
-| Identifisert enhet | Phasing gear casing **serienr. 534**, *Modification standard IV plus C308-312-313-319*. Plassering (BB/SB) avklares |
-| Den andre motoren | Ikke registrert |
+| Modifikasjonsstandard | *IV plus C308-312-313-319* på én motor (BB/SB avklares). Den andre er ikke registrert |
 | Oppbygging | 18 sylindre i tre banker (A, B, C), 36 motstående stempler, tre veivaksler |
 | Veivaksler | AB og BC roterer med klokka, CA mot klokka (sett fra fri ende) |
 | Arbeidsprinsipp | Totakt, væskekjølt, mekanisk drevet turboblåser, trykkluftstart, kaldstartsystem |
@@ -99,26 +96,26 @@ Tallene er fra Tjeld-håndboken og kontrolleres om bord.
 
 ## 3. Prinsipper for restaureringen
 
-1. **Kartlegging først.** Arbeidsomfang, ressurser og budsjett fastsettes etter kartlegging av tilstand og historikk, ikke før.
-2. **Originalen er primærsystemet.** De originale instrumentene, varsellampene og betjeningsorganene beholdes synlige og i bruk.
+1. **Kartlegging først.** Arbeidsomfang, ressurser og budsjett fastsettes først etter at tilstand og historikk er kartlagt.
+2. **Originalen er primærsystemet.** Originale instrumenter, varsellamper og betjeningsorganer beholdes synlige og i bruk.
 3. **Reparer før erstatning.** Originalt utstyr repareres der det er forsvarlig. Erstatninger velges med hensyn til bevaring og utseende.
 4. **Reversible tiltak.** Nytt utstyr (STK, sikkerhetsutstyr) monteres slik at det kan fjernes uten varige spor. Ingen boring eller sveising i originale komponenter uten særskilt avklaring.
 5. **Skjult montasje.** Moderne utstyr plasseres i eksisterende tavler, bak paneler eller i egne kapslinger utenfor synsfeltet.
-6. **Sikkerhet og regelverk går foran utseende.** Der regelverket krever moderne løsninger, velges den minst synlige løsningen som oppfyller kravet.
+6. **Sikkerhet og regelverk går foran utseende.** Kreves moderne løsninger, velges den minst synlige som oppfyller kravet.
 7. **Dokumentasjon av alt.** Alle funn, inngrep og avvik føres i et utstyrsregister med bilder.
 8. **Avklaring med vernemyndighet.** Løsninger som berører originalt utstyr avklares med Riksantikvaren eller den som følger opp vernet, og eventuelt Sjøfartsdirektoratet.
 
 ## 4. Sikkerhet før arbeidet starter
 
 ### 4.1 Maskineri
-* **Ikke dreie hovedmotorene om bord.** På verksted dreies de først når tilstanden er undersøkt med boroskop, oljen er kontrollert og en dreieprosedyre er fastsatt. En fastsatt Deltic kan få skader på fasingsgiret eller sylinderblokkene hvis den tvinges rundt.
+* **Ikke drei hovedmotorene om bord.** På verksted dreies de først når tilstanden er undersøkt med boroskop, oljen er kontrollert og en dreieprosedyre er fastsatt. Tvinges en fastsatt Deltic rundt, kan fasingsgiret eller sylinderblokkene skades.
 * **Ikke trykksett startluftanlegget** før beholdere, rør og sikkerhetsventiler er kontrollert og godkjent.
 * **Ikke løft maskineri** før vekten er kjent og løfteutstyret er godkjent for den (punkt 6.1).
 
 ### 4.2 Elektrisk
 * **Hold anlegget spenningsløst.** Bruk midlertidig 230 V arbeidsstrøm fra land. Ikke sett spenning på 440 V-, 220 V-, 115 V- eller 24 V-anlegget før isolasjonsmåling og inspeksjon er gjort (punkt 9).
 * **Lås og merk (LOTO).** Landstrøm, generatorsikringer og batteribrytere åpnes, låses og merkes. Bekreft spenningsløs tilstand med et CAT III/IV-instrument.
-* **Isolerte nett.** Anlegget ser ut til å være bygget som isolerte nett (IT-system) med jordvoltmetre. Ingen midlertidige eller nye installasjoner (heller ikke STK) må koble anlegget til skrog eller jord.
+* **Isolerte nett.** Anlegget ser ut til å være bygget som isolerte nett (IT-system) med jordvoltmetre. Ingen midlertidige eller nye installasjoner, heller ikke STK, må koble det til skrog eller jord.
 
 ### 4.3 Asbest og andre farlige materialer
 Behandle følgende som mulig asbest til prøver viser noe annet:
@@ -135,7 +132,7 @@ Behandle følgende som mulig asbest til prøver viser noe annet:
 
 ## 5. Faser og krav
 
-Arbeidet deles i faser. Hver fase har **krav** som må være oppfylt før neste fase starter. STK-arbeidet går som et eget spor parallelt, slik at overvåkingen er klar til første oppstart.
+Hver fase har **krav** som må være oppfylt før neste starter. STK går som et eget, parallelt spor og skal være klart til første oppstart.
 
 | Fase | Maskinrom og elektro | STK-spor | Krav før neste fase |
 | :--- | :--- | :--- | :--- |
@@ -178,9 +175,9 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 ### 7.1 Hovedmotorer (2 × Napier Deltic T18-37K)
 
-**Viktigste risiko i prosjektet.** Motorene kan ikke erstattes, det finnes få deler, og vedlikehold krever folk med praktisk Deltic-erfaring.
+**Viktigste risiko i prosjektet.** Motorene kan ikke erstattes, det finnes få deler, og vedlikehold krever praktisk Deltic-erfaring.
 
-**Hovedmotorene løftes ut.** Det gjøres ingen statussjekk av hovedmotorene om bord, og alt arbeid på dem gjøres på land. Rekkefølge, reservemotor og prøvestart står i [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
+**Hovedmotorene løftes ut.** De statussjekkes ikke om bord; alt arbeid gjøres på land. Rekkefølge, reservemotor og prøvestart står i [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
 
 **Om bord før løft:** Registrer skilt, serienumre og modifikasjonsstandard for begge motorer og girhus.
 
@@ -225,8 +222,8 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 ### 7.4 Rørsystemer
 * **Smøreolje:** forsmøring, trykk- og returpumper, filtre, kjølere, trykkreduksjon og oljefordeling til motor, turboblåser, fasingsgir og reverseringsgir.
 * **Kjøling:** ferskvannskrets med pumper, termostater og varmevekslere; sjøvannskrets med sjøkister, sjøventiler, siler og pumper. Rengjøring, trykkprøving og nye anoder der det er aktuelt.
-* **Drivstoff:** tanker, sirkulasjon, filtre og priming. Rengjør tanker. Vurder diskret vannutskiller foran originale filtre.
-* **Eksos:** Tjeld-håndboken oppgir 17″ hovedrør, 8″ utløp gjennom akterspeilet og undervannsutløp med spjeld, med 1″ spylerør for sjøvann i grenrøret. **Isolasjonen er oppgitt som asbestmatter.** Kontroller at eksosen er ført slik på Skrei. Rør kontrolleres for lekkasjer, og isolasjonen behandles som asbest (punkt 4.3). Lekkasje i eksossystemet kan gi sjøvann inn i sylindrene.
+* **Drivstoff:** tanker, sirkulasjon, filtre og priming. Rengjør tankene. Vurder diskret vannutskiller foran originale filtre.
+* **Eksos:** Tjeld-håndboken oppgir 17″ hovedrør, 8″ utløp gjennom akterspeilet og undervannsutløp med spjeld, med 1″ spylerør for sjøvann i grenrøret. **Isolasjonen er oppgitt som asbestmatter** og behandles som asbest (punkt 4.3). Kontroller føringen på Skrei og sjekk rørene for lekkasjer; lekkasje kan gi sjøvann i sylindrene.
 * **Sjøventiler og skroggjennomføringer:** overhal alle ventiler og kontroller gjennomføringene mens båten står på land.
 * **Lensing og brannvern:** overhal lensepumper, brannpumpe og tilbakeslagsventiler. Tjeld-håndboken oppgir et fast CO₂-anlegg med 4 flasker à 20 kg; kontroller om det finnes om bord. Kartlegg røykanlegget.
 * **Bevaring:** Originale ventiler, seglass og målere i messing og bronse repareres og beholdes.
@@ -269,18 +266,18 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 ## 8. Skipsteknisk kontrollsystem (STK)
 
 ### 8.1 Formål
-STK er et moderne overvåkingssystem som går **parallelt** med den originale instrumenteringen. Det skal:
+STK skal:
 * samle inn og logge måledata fra begge hovedmotorer, gir, hjelpeaggregater og fellessystemer;
 * vise trender og gi tidlige varsler, slik at motorene beskyttes;
 * gi objektiv dokumentasjon av gangtimer, starter, belastning og tilstand;
 * gi teknisk gruppe på land tilgang til data.
 
-**Motorene kan ikke erstattes.** Tidlig varsling og full logging er den viktigste beskyttelsen.
+Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktigste beskyttelsen.
 
 ### 8.2 Grunnprinsipper
-1. **Originalen er primærsystemet.** Alle analoge instrumenter, varsellamper og originale alarmer virker fullt ut uavhengig av STK. Maskinvakten bruker originalinstrumentene.
-2. **STK skal aldri kunne svekke originalen.** Alle tilkoblinger er galvanisk isolerte og har egen sikring. En feil i STK skal ikke påvirke visning eller funksjon.
-3. **STK er et informasjonssystem**, ikke et sikkerhetssystem. Det har ingen styrefunksjoner og stopper ikke motorene. Om myndighetene krever alarmer (for eksempel lensealarm), avklares det om de skal ligge i STK eller i et eget godkjent system.
+1. **Originalen er primærsystemet.** Analoge instrumenter, varsellamper og alarmer virker uavhengig av STK, og maskinvakten bruker dem.
+2. **STK skal aldri kunne svekke originalen.** Alle tilkoblinger er galvanisk isolerte og har egen sikring. Feil i STK skal ikke påvirke visning eller funksjon.
+3. **STK er et informasjonssystem**, ikke et sikkerhetssystem. Det har ingen styrefunksjoner og stopper ikke motorene. Krever myndighetene alarmer (for eksempel lensealarm), avklares det om de skal ligge i STK eller i et eget godkjent system.
 4. **Reversibilitet.** Alle inngrep kan fjernes uten varige spor: T-stykker, nye termolommer, klemmer og eksisterende gjennomføringer.
 5. **Skjult montasje.** I/O-moduler på DIN-skinne i eksisterende tavler eller i egne kapslinger. Visning på nettbrett eller avtakbar skjerm. Ingen faste moderne skjermer på bro eller i maskinrom.
 6. **Isolerte nett respekteres.** STK skal ikke jorde 440/220/115 V- eller 24 V-anlegget. Kontroller med de originale jordvoltmetrene før og etter hver tilkobling.
@@ -465,7 +462,7 @@ Testspenningen fastsettes av elektriker med marin erfaring. Som utgangspunkt bru
 | 115 V og 220 V AC | 500 V | 1,0 MΩ |
 | 440 V AC | 500 V | 1,0 MΩ |
 
-Referanseverdiene er minimumskrav for nye anlegg og må vurderes for et gammelt skipsanlegg. Gjeldende krav for Skrei avklares.
+Referanseverdiene gjelder nye anlegg og må vurderes for et gammelt skipsanlegg. Gjeldende krav for Skrei avklares.
 
 **Koble fra følsomme komponenter** før måling: spenningsregulatorer, likeretter, instrumenter og STK-moduler.
 
@@ -492,10 +489,12 @@ Referanseverdiene er minimumskrav for nye anlegg og må vurderes for et gammelt 
 
 ## 10. Trinnvis igangkjøring og prøvedrift
 
+Motorene prøvekjøres på land, ikke om bord. Punktene under gjelder igangkjøring etter montering og sjøsetting.
+
 1. **Forberedelse:** inspeksjon, rengjøring og trykktest av kjølesystem og startluft. Prøveprogram og akseptkriterier avtales med fagfolk. **STK i drift.**
 2. **Forsmøring og dreiing:** motoren dreies for hånd med full oljesirkulasjon.
 3. **Motoring:** motoren dreies med startluft uten drivstoff; trykk og lekkasjer kontrolleres.
-4. **Første start:** kort tomgang ved kai med overvåking av trykk, temperaturer og eksostemperatur per sylinder.
+4. **Første start om bord:** kort tomgang ved kai med overvåking av trykk, temperaturer og eksostemperatur per sylinder.
 5. **Belastning:** gradvis økt last, først ved kai og deretter på prøvetur.
 6. **Logging:** trykk, temperatur, turtall, last og avvik loggføres manuelt og i STK.
 7. **Resultat:** prøveprotokoll, driftskort med grenseverdier, og godkjente start-, drifts-, stopp- og nødprosedyrer.
@@ -533,7 +532,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | Kostnader | Prosjektet stopper | Budsjett etter kartlegging; søknader |
 
 ### 13.2 Åpne spørsmål
-* Hvilken motor har serienr. 534, og hva er data for den andre motoren?
+* Hvilken motor har den registrerte modifikasjonsstandarden, og hva er data for den andre?
 * Hvilken løfteløsning og løftevei skal brukes når hovedmotorene løftes ut?
 * Er instrumentene på motorpanelet mekaniske eller elektriske?
 * Hva betyr skalaen 85–155 på «Pumpeåpning»?
@@ -552,15 +551,15 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | **3** | Inspiser sjøkister, sjøventiler og eksosføring; kartlegg startluftanlegget. | Isolasjonsmåling av hovedkurser; åpne generatorer for inspeksjon; kontroller batterier og likeretter. |
 | **4** | Gjennomgang av funn; forslag til arbeidsomfang for rørsystemer og hjelpesystemer. | Signallisten «Kartlagt»; første utkast til STK-prosjektering og avklaring med vernemyndighet. |
 
-Befaringene i uke 1–3 gjennomføres med *kartleggingsskjemaet*. Parallelt avklares organisering og regelverk (punkt 15).
+Befaringene i uke 1–3 bruker *kartleggingsskjemaet*. Organisering og regelverk (punkt 15) avklares parallelt.
 
 ## 15. Regelverk og vernestatus
 
 {{% alert title="Status" color="warning" %}}
-Ingen av punktene under er avklart. Kapitlet beskriver **hva som må avklares** og hvorfor. Konkrete regler og krav hentes fra Sjøfartsdirektoratet og vernemyndigheten, ikke fra denne planen.
+Ingenting i dette kapitlet er avklart. Det beskriver **hva som må avklares** og hvorfor. Regler og krav hentes fra Sjøfartsdirektoratet og vernemyndigheten.
 {{% /alert %}}
 ### 15.1 Hvorfor dette må avklares tidlig
-Regelverket Skrei skal seile under, bestemmer blant annet:
+Regelverket Skrei skal seile under bestemmer blant annet:
 * krav til **brannvern** (deteksjon, fast slokkeanlegg i maskinrommet, brannpumpe);
 * krav til **lensing og lensealarmer**;
 * krav til **elektrisk anlegg** (vern, isolasjonsovervåking, kabler, nødstrøm);
@@ -568,7 +567,7 @@ Regelverket Skrei skal seile under, bestemmer blant annet:
 * krav til **trykkbeholdere** (startluft) og **maskinmannskapets kvalifikasjoner**;
 * hvor mange personer som kan være om bord, og i hvilket fartsområde.
 
-Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på plass før fase 2 avsluttes (punkt 5).
+Svarene kan endre arbeidsomfang og budsjett vesentlig og bør foreligge før fase 2 avsluttes (punkt 5).
 
 ## Liste hovedkomponenter
 
@@ -576,7 +575,7 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig, og bør derfor være på 
 | :--- | :--- |
 | **Fartøy** | MTB i Tjeld-klassen, bygget av A/S Westermoen Båtbyggeri og Mek Verksted, Mandal, levert 14. januar 1966. Skrognummer P380. Treskrog, 24,5 m og ca. 80 tonn fullastet |
 | **Hovedmotorer** | 2 × Napier Deltic T18-37K. 18 sylindre (3 banker × 6), 36 stempler, 3 veivaksler. Maks. 3 100 bhp ved 2 100 o/min; kontinuerlig effekt, se punkt 2.2. Én innsprøytningspumpe og dyse per sylinder. Trykkluftstart. Tørrvekt med girkasse ca. 6 183 kg |
-| **Girhus** | Serienr. 534, modifikasjonsstandard IV + C308-312-313-319. Utveksling 1,8574 : 1 |
+| **Girhus** | Modifikasjonsstandard IV + C308-312-313-319. Utveksling 1,8574 : 1 |
 | **Reverseringsgir** | Hydrauliske koblinger |
 | **V-drev** | Ett per motor, vinkel 18°, utveksling 1:1, med trykk- og temperaturmåling på panelet |
 | **Propellaksler** | Braketter og hylse |

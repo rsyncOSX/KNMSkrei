@@ -13,7 +13,7 @@ Dette er et forslag til diskusjon. Mål og vekter må kontrolleres mot Napier-do
 
 ## Forutsetninger
 
-- Teltet står inne i Hangar B. Hangaren gir tak, gulv, strøm og plass til å manøvrere. Teltet skal gi et rent og oppvarmet arbeidsrom.
+- Teltet står inne i Hangar B. Hangaren gir tak, gulv, strøm og manøvreringsplass, teltet et rent og oppvarmet arbeidsrom.
 - Vi bruker **ingen traverskran**. En **truck** flytter motorene inn og ut av teltet. En **mobil portalkran** tar løftene inne i teltet.
 - Teltet dimensjoneres for **to Napier Deltic T18-37K side om side**. Bare én motor skal være helt demontert om gangen.
 - En hovedmotor veier **over 5 tonn** tørr (se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}})). Motoren har 18 sylindre, 36 stempler og 3 veivaksler. Den er ca. 3,4 m lang, 1,9 m bred og 2,2 m høy.
@@ -59,8 +59,8 @@ Teltet blir ca. **150 m²**.
           Fritt hangargulv utenfor: ca. 10 m til å snu
 ```
 
-- **Trucken kjører rett inn** mot den motorplassen som skal betjenes, setter fra seg eller henter motoren og rygger ut. Den snur på hangargulvet utenfor. Da trenger vi ikke en bred kjøregang inne i teltet.
-- **Adkomstsonen er også utleggsplass.** Deler legges på reoler og bord med hjul, som trilles til side på flyttedagen. Det skjer sjelden at én motor står demontert samtidig som den andre skal flyttes.
+- **Trucken kjører rett inn** mot den motorplassen som skal betjenes, setter fra seg eller henter motoren og rygger ut. Den snur på hangargulvet utenfor. Dermed trengs ingen bred kjøregang i teltet.
+- **Adkomstsonen er også utleggsplass.** Deler legges på reoler og bord med hjul, som trilles til side på flyttedagen. Det er sjelden at en motor skal flyttes mens den andre står demontert.
 - **Åpningen** må være minst 7 m bred, eller det må gå an å åpne seksjonen foran hver motorplass. Fri høyde må være minst 4,5 m, slik at trucken kommer gjennom med masten nede.
 - **Takhøyden** over motorplassene må være minst 6 m ved gesimsen, slik at portalkranen får plass.
 
@@ -85,7 +85,7 @@ Teltet blir ca. **150 m²**.
 - **Oljeoppsamling uten sluk:** dryppetrau i rammene, absorbenter og et kjemikaliebestandig gulvbelegg eller matter oppå hangargulvet.
 - **Vask og avfetting med avsug.**
 - **Trefasestrøm og trykkluft** fra hangaren.
-- **Isolert duk og varmeanlegg** for arbeid gjennom vinteren (se oppgave 1.4 i ukeplanen).
+- **Isolert duk og varmeanlegg** for arbeid gjennom vinteren.
 - **God belysning** over benkene og motorplassene.
 
 ## Åpne punkter
@@ -94,5 +94,5 @@ Teltet blir ca. **150 m²**.
 2. Vekten av de tyngste delene ved demontering, som avgjør hvor stor portalkranen må være.
 3. Hvor mye gulvet i Hangar B tåler, og hvor mye fritt gulv det er foran teltet.
 4. Hangareierens krav til brannsikring og til bruk av truck innendørs.
-5. **Prøvekjøring etter overhaling.** Det kan ikke gjøres i et telt inne i en hangar. Det må gjøres om bord eller på en prøvebenk et annet sted.
+5. **Prøvekjøring etter overhaling.** Det kan ikke gjøres i et telt inne i en hangar, og motorene skal ikke prøvekjøres om bord. Det må gjøres på en prøvebenk på land.
 6. Truck, portalkran og rammer må legges inn i behovslisten til leverandøravtalene (oppgave 2.1).

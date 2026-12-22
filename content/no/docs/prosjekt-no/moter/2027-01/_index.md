@@ -24,7 +24,7 @@ aliases:
 3. Oppfølging fra forrige møte
    - 3.1 Asbestsanering og oppmåling av isolasjonsmatter (Isegran)
    - 3.2 Kopiering og digitalisering av manualene
-   - 3.3 Generatorene: hvem overhaler, og følger de hjelpemotorene til Mandal? (Leif Rune)
+   - 3.3 Generatorene: hvem overhaler, og skal de følge hjelpemotorene til Mandal? (Leif Rune)
    - 3.4 Kontakt med Sverre (svela.no) om deler, drivaksler og motorer
    {.agenda-sub}
 4. [Besøket i England 4.–7. mars 2027](besok-england/): hva ønsker vi å få ut av besøket?
@@ -36,13 +36,13 @@ aliases:
    {.agenda-sub}
 5. Hjelpemotorer til Mandal
    - 5.1 Med eller uten generatorer
-   - 5.2 Planlegge demontering av den felles smøreoljetanken for motor og gir (først). Se [innspill fra Reidar Gullbrå](../2026-12-10/innspill/)
+   - 5.2 Planlegge demontering av den felles smøreoljetanken for motor og gir, som må gjøres først. Se [innspill fra Reidar Gullbrå](../2026-12-10/innspill/)
    - 5.3 Planlegge løft av hjelpemotorene (Nordic Crane, ca. én ukes varsel, april/mai), samordnet med løft av maskinluken
    - 5.4 Maskinluken: settes den på igjen etter løftet?
    - 5.5 Demontering og overhaling av trykkluftkompressorene
    {.agenda-sub}
 6. Engelsviken Slipp AS
-   - 6.1 Status etter befaringen 7. januar 2027, og hva de tenker om innsatsen
+   - 6.1 Status etter befaringen 7. januar 2027, og hva de tenker om sin innsats
    {.agenda-sub}
 7. Etablering av motorverksted på MMU
    - 7.1 Er det mulig?
@@ -54,8 +54,8 @@ aliases:
    - 8.3 Andre planlagte aktiviteter
    {.agenda-sub}
 9. Fotografering og merking
-   - 9.1 Når arbeid med demontering ombord begynner må utstyr fotograferes og merkes
-   - 9.2 Plan og system for overnevnte, tanker om systematisk og gjennomførbart foto- og merkesystem
+   - 9.1 Utstyr må fotograferes og merkes når demonteringen om bord begynner
+   - 9.2 Plan for et systematisk og gjennomførbart foto- og merkesystem
    {.agenda-sub}
 10. Ansvar og frister fram mot neste møte
 11. Neste møte

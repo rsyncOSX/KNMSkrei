@@ -6,7 +6,7 @@ description: "Utkast til spørsmål til Deltic-miljøet i England før besøket 
 ---
 
 {{% alert title="Utkast" color="info" %}}
-Dette er et utkast til spørsmål som sendes til Deltic-miljøet i England et par uker før besøket. Listen oppdateres underveis når innspill kommer inn, og revideres på [møtet 28. januar 2027](../) (agendapunkt 4).
+Spørsmålene sendes til Deltic-miljøet i England et par uker før besøket. Listen oppdateres når innspill kommer inn, og revideres på [møtet 28. januar 2027](../) (agendapunkt 4).
 {{% /alert %}}
 
 ## Kontakt i England
@@ -15,7 +15,7 @@ Vår kontakt er Antony S Kornas, B Eng C Eng FIRSE FIET, Company Secretary i [De
 
 ## Kompetanseoverføring
 
-* Hvordan kan kompetanseoverføringen settes i system: hva bør overføres, og hvordan (opplæring, besøk, dokumentasjon, video)?
+* Hva bør overføres av kompetanse, og hvordan (opplæring, besøk, dokumentasjon, video)?
 * Kan noen fra miljøet i England komme til Norge, for eksempel ved demontering, kartlegging eller første prøvestart?
 * Hvilke Deltic-ressurser finnes: personer, organisasjoner, verksteder, leverandører og dokumentasjon?
 * Har de manualer, tegninger eller overhalingsinstrukser vi ikke har, og kan vi få kopier?
@@ -34,10 +34,10 @@ Vår kontakt er Antony S Kornas, B Eng C Eng FIRSE FIET, Company Secretary i [De
 
 ## Vedlikehold og drift
 
-* Vedlikeholdsrutiner: hva gjøres, når og hvor ofte (driftstimer, kalendertid)?
+* Vedlikehold: hva gjøres, når og hvor ofte (driftstimer, kalendertid)?
 * Driftssikkerhet: hvilke erfaringer har de?
 * Hvilke spesifikasjoner gjelder for smøreolje, kjølevann og drivstoff i dag?
-* Hva tenker de om kjørebegrensninger på Skrei (turtall, driftstid, oppvarming) for å beholde motorene om bord lengst mulig?
+* Hvilke kjørebegrensninger (turtall, driftstid, oppvarming) bør Skrei ha for at motorene skal vare lengst mulig?
 
 ## Havarier
 

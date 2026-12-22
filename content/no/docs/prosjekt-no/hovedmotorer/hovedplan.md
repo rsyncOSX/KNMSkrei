@@ -2,30 +2,30 @@
 title: "Hovedplan for restaurering og bytte av hovedmotorer"
 linkTitle: "Hovedplan"
 weight: 10
-description: "Overordnet plan for å løfte ut, overhale Napier Deltic-hovedmotorene på KNM Skrei."
+description: "Overordnet plan for å løfte ut og overhale Napier Deltic-hovedmotorene på KNM Skrei."
 ---
 
 {{% alert title="Arbeidsdokument" color="info" %}}
-Overordnet plan, første utkast desember 2026. Planen er et hovedtema på [møtet i januar 2027](../../moter/2027-01/) og blir revidert etter hvert som vi lærer motorene å kjenne.
+Første utkast, desember 2026. Planen er et hovedtema på [møtet i januar 2027](../../moter/2027-01/) og revideres etter hvert som vi lærer motorene å kjenne.
 {{% /alert %}}
 
 ## Utgangspunkt
 
-- **Én reservemotor.** Prosjektet har bare én reservemotor, og den står på Marinemuseet (MMU).
-- **Traverskranen i hangaren kan ikke brukes.** Kranen står i hangaren, men kan ikke brukes til løft i prosjektet. Alle løft må gjøres med annet løfteutstyr, for eksempel mobilkran.
-- **Begge motorene om bord løftes ut.** Det er mye arbeid på rørsystemene i maskinrommet, og det krever at motorene løftes ut. Vi gjør ingen statussjekk av motorene mens de står i Skrei.
-- **Overhaling av hovedmotorene gjøres på land.** Kartlegging, overhaling og prøvestart skjer på verksted, og hver motor sjekkes og gjøres klar der før den settes om bord.
-- **Ingen første prøvekjøring om bord.** Se [Prøvestart på land](#prøvestart-på-land).
-- **Alltid én motor om bord.** Så lenge prosjektet pågår, skal det stå en motor om bord. Vi løfter bare én om gangen.
+- **Én reservemotor.** Den står på Marinemuseet (MMU).
+- **Traverskranen i hangaren kan ikke brukes.** Alle løft må gjøres med annet utstyr, for eksempel mobilkran.
+- **Begge motorene løftes ut.** Det krever det omfattende arbeidet på rørsystemene. Vi gjør ingen statussjekk mens motorene står i Skrei.
+- **Alt motorarbeid gjøres på land.** Hver motor kartlegges, overhales og prøvestartes på verksted før den settes om bord.
+- **Ingen prøvekjøring av motorer om bord.** Se [Prøvestart på land](#prøvestart-på-land).
+- **Alltid én motor om bord** så lenge prosjektet pågår. Vi løfter bare én om gangen.
 
 ### Funn om bord
 
 - **SB motor:** Minst én bolt i det bakre motorfestet er løs, og koblingen mellom motorens uttak og V-giret mangler. Trolig har noen begynt å ta ut motoren, men gitt opp.
-- **BB motor:** Flere sjøvannsrør under kompressoren er løse, og boltene på flensene er rustet bort.
+- **BB motor:** Flere sjøvannsrør under kompressoren er løse, og flensboltene er rustet bort.
 
 ## Gangen i arbeidet
 
-Rekkefølgen er: reservemotoren gjøres klar først, deretter byttes én side om gangen. SB side tas først, siden den motoren allerede er delvis frakoblet.
+Reservemotoren gjøres klar først. Deretter byttes én side om gangen, SB først fordi den motoren allerede er delvis frakoblet.
 
 | Trinn | Hva | Side | Ferdig når |
 |---|---|---|---|
@@ -35,77 +35,59 @@ Rekkefølgen er: reservemotoren gjøres klar først, deretter byttes én side om
 | 4 | Overhaling av SB motor på verksted, med prøvestart på land | – | Pågår parallelt med trinn 5–7 |
 | 5 | Reservemotoren settes inn på SB side | SB | Montert, linjert og tilkoblet |
 | 6 | BB motor løftes ut, overhaling starter | BB | Motoren i land, tilkoblinger merket |
-| 7 | Rørsystemer osv. på BB side | BB | Sjøvannsrør trykktestet |
+| 7 | Rørsystemer, koblinger, motorfester og fundament på BB side | BB | Sjøvannsrør trykktestet |
 | 8 | Den overhalte SB motoren settes inn på BB side | BB | Montert, linjert og tilkoblet |
 | 9 | Overhalt BB motor prøvestartes og blir reservemotor på land | – | Reservemotor konservert og lagret |
 
-### 1. Reservemotoren fra Marinemuseet
+## Detaljer per trinn
+
+### Reservemotoren (trinn 1)
 
 - Få status på motoren, lær den å kjenne og overhal den om nødvendig.
-- Sjekk og godkjenn motoren på verksted før den skal om bord. Bruk erfaringen til å lage sjekklister for de neste motorene.
+- Sjekk og godkjenn den på verksted. Lag sjekklister for de neste motorene ut fra erfaringene.
 - Kontroller at utførelse og modifikasjonsstandard stemmer med Skreis motorer.
-- Gå gjennom tegninger og manualer for **løftevei, vekt og løftepunkter**, og skaff **løfteåk**. En hovedmotor veier over 5 tonn (se [punkt 6.1](../../komplett-plan/#61-løft-og-løfteutstyr)).
+- Finn **løftevei, vekt og løftepunkter** i tegninger og manualer, og skaff **løfteåk**. En hovedmotor veier over 5 tonn (se [punkt 6.1](../../komplett-plan/#61-løft-og-løfteutstyr)).
 
-### 2. SB motor løftes ut
+### Løft ut (trinn 2 og 6)
 
-- Verifisere at alle væsker i motor er tømt, som f.eks motor olje.
+- Kontroller at motoren er tømt for olje og andre væsker.
 - Fotografer og merk alle tilkoblinger før de kobles fra.
 - Løft etter godkjent løfteplan.
 
-### 3. Rørsystemer og fundament på SB side
+### Rørsystemer og fundament (trinn 3 og 7)
 
-- Arbeid på rørsystemer, koblinger, motorfester og fundament mens siden er tom.
-- **Trykktest sjøvannsrørene** før motoren settes inn igjen.
+- Arbeidet gjøres mens siden er tom.
+- **Trykktest sjøvannsrørene** før motoren settes inn.
+- På BB side må de løse sjøvannsrørene og de rustne flensboltene utbedres.
 
-### 4. Overhaling av SB motor
+### Montering (trinn 5 og 8)
 
-- Overhalingen starter på verksted. Da har vi forhåpentligvis lært mer om Deltic gjennom arbeidet med reservemotoren.
-
-### 5. Reservemotoren settes inn på SB side
-
-- Skaff den **manglende koblingen** mellom motor og V-gir.
+- Skaff den **manglende koblingen** mellom motor og V-gir på SB side.
 - Bruk **nye bolter** i motorfestene.
 - **Linjer opp** motoren mot V-giret.
-- SB side skal være ferdig før vi går videre til BB side.
-
-### 6. BB motor løftes ut
-
-- Samme forberedelser som i trinn 2: tømming, foto og merking, løfteplan.
-- Overhalingen av BB motor starter.
-
-### 7. Rørsystemer og fundament på BB side
-
-- Samme arbeid som i trinn 3, med trykktest av sjøvannsrørene. Løse sjøvannsrør og rustne flensbolter under kompressoren skal utbedres.
-
-### 8. Overhalt SB motor settes inn på BB side
-
-- Motoren som ble løftet ut først, nå overhalt, settes inn og linjeres opp.
-
-### 9. Reservemotor på land
-
-- BB motor blir stående igjen som overhalt reservemotor på land.
+- SB side skal være ferdig før arbeidet på BB side starter.
 
 ## Prøvestart på land
 
-Skrei ligger på slipp, og motorene kan ikke prøvekjøres om bord. Vi må derfor undersøke om det er mulig å prøvestarte motorene på land **før** de settes om bord. Da kan feil finnes og rettes på verksted, i stedet for etter et nytt løft. Punkter som må avklares:
+Motorene skal ikke prøvekjøres om bord. Vi må undersøke om de kan prøvestartes på land **før** montering. Da kan feil rettes på verksted uten et nytt løft. Dette må avklares:
 
-- **Prøvebenk:** Finnes det en benk, eller et verksted med benk, som kan ta en Napier Deltic? Kan vi bygge et enkelt stativ for prøvestart?
-- **Hjelpesystemer:** Kjølevann, drivstoff, smøreolje, startluft, eksos og instrumentering må kobles midlertidig.
+- **Prøvebenk:** Finnes det en benk, eller et verksted med benk, som kan ta en Napier Deltic? Kan vi bygge et enkelt stativ?
+- **Hjelpesystemer:** Kjølevann, drivstoff, smøreolje, startluft, eksos og instrumentering må kobles til midlertidig.
 - **Belastning:** Uten vannbrems eller annen last kan motoren bare kjøres på tomgang og lav belastning. Hva er nok for å godkjenne en motor?
-- **Sted og tillatelser:** Støy, eksos og brannsikring der prøvestarten skal skje.
+- **Sted og tillatelser:** Støy, eksos og brannsikring.
 
 ## Reservemotor på sikt
 
-Når Skrei er sjøsatt, begynner arbeidet med å skaffe en ny reservemotor. Vi regner med å ha noen år på oss til å finne en ny (gammel) Deltic og sette den i stand, slik at vi på sikt har **to nyoverhalte motorer på land**.
+Etter sjøsettingen skal vi skaffe en reservemotor til. Vi regner med å ha noen år på å finne en brukt Deltic og sette den i stand, slik at vi får **to nyoverhalte motorer på land**.
 
 ## Dokumentasjon
 
-Hele veien dokumenterer vi arbeidet med bilder og notater, slik at vi har det til neste gang og til dokumentasjonssiden.
+Hele arbeidet dokumenteres med bilder og notater, til senere bruk og til dokumentasjonssiden.
 
 ## Åpne punkter
 
 - Status for reservemotoren på MMU.
-- Eksakt motorvekt, løftepunkter, løfteåk og løfteløsning (mobilkran).
+- Eksakt motorvekt, løftepunkter, løfteåk og løfteløsning.
 - Verksted for sjekk og overhaling.
-- Prøvestart på land (se over).
+- Prøvestart på land.
 - Manglende kobling mellom motor og V-gir på SB side.
