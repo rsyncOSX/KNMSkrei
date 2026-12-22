@@ -18,12 +18,15 @@ Dette nettstedet er et privat dokumentasjonsprosjekt. Offisiell dokumentasjon av
 
 ## Engelsk Napier Deltic T18-37K-manual
 
-- [Napier Deltic T18-37K-manual]({{< relref "/docs/T18_37K/_index.md" >}}) (på engelsk): illustrerte kursnotater og de originale PDF-skanningene.
+- [Napier Deltic T18-37K-manual]({{< relref "/docs/T18_37K/_index.md" >}}) (på engelsk), scannet og digitalisert
+
+## Håndbok Tjeld-klassen
+
+- [Den norske håndboken for Tjeld-klassen]({{< relref "/docs/haandbok-Tjeld/_index.md" >}}) scannet og digitalisert
 
 ## Referanser og bilder 
 
 - [Hovedmotorer](main-engines/): Napier Deltic T18-37K.
-- [Elektrisk anlegg]({{< relref "/docs/electrical-installation/index.md" >}}): kapittel 5 i Tjeld-håndboken, med originaltegningene.
 - [Noen bilder fra november 2026](images/): bilder av Skrei før restaureringen.
 - [Referanser og videre lesning](references/): bakgrunn om fartøyet og motorene, lenker til Napier-historien, andre Deltic-restaureringer og alle øvrige nettreferanser.
 

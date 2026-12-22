@@ -71,14 +71,12 @@ Marinens Veteranskip har sendt søknad om permanent utlån av denne motoren. Den
 
 *Håndbok for Napier VE-gir (publikasjon 244)*
 
-## Opplysninger som må fylles ut for hver motor
+## Perkins dieselgenerator og håndbok
 
-Hovedmotorene startes med trykkluft, bekreftet av prosjektets bidragsyter 3. november 2026. Kontroller luftforsyning, startutstyr og betjening for hver motor ved hjelp av avsnittet om [startluft og hjelpemaskineri]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#73-startluft-og-hjelpemaskineri); det installerte startarrangementet og driftsgrensene er ennå ikke dokumentert.
+[![Perkins dieselgenerator, sett fra siden](/images/perkins/diesel_generator_side.jpg)](/images/perkins/diesel_generator_side.jpg)
 
-- Fotografer motorens identifikasjon, skiltet på hovedgirkassen og alle skilt for modifikasjon eller overhaling; noter om de sitter på babord eller styrbord side.
-- Bekreft fullt motornummer, byggedato, konfigurasjon og identiteten til større utskiftbare enheter.
-- Skaff gjeldende manualer, delelister og modifikasjonsbulletiner, også dem som svarer til den registrerte merkingen.
-- Finn ut når motoren sist gikk, totale gangtimer, timer siden hovedoverhaling, konserveringshistorikk og tidligere skader eller reparasjoner.
-- Før tilstandsfunn og gjenstående arbeid separat for hver motor.
+*Perkins dieselgenerator, sett fra siden*
 
-Inspeksjon og ny igangkjøring følger [hovedplanen for restaureringen]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}). Identifikasjonsopplysningene her sier ikke noe om motorene er driftsklare i dag.
+[![Forsiden av Perkins-håndboken for dieselmotorene P3.144, P4 og P6](/images/perkins/perkins_handbok_p3_144_p4_p6_dieselmotorer.jpg)](/images/perkins/perkins_handbok_p3_144_p4_p6_dieselmotorer.jpg)
+
+*Forsiden av Perkins-håndboken for dieselmotorene P3.144, P4 og P6*
