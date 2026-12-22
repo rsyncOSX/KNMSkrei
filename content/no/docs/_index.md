@@ -7,7 +7,7 @@ menu:
 description: "Prosjektdokumentasjon, bilder og bakgrunnsreferanser."
 ---
 
-{{% alert title="Restaureringen av maskinrommet på **KNM Skrei**" color="info" %}}
+{{% alert title="Restaureringen av maskinrommet på KNM Skrei" color="info" %}}
 Dette nettstedet er et privat dokumentasjonsprosjekt. Offisiell dokumentasjon av KNM Skrei finnes hos [Marinens Veteranskip](https://www.marinensveteranskip.no).
 {{% /alert %}}
 
