@@ -21,3 +21,15 @@ Isegran Fartøyvernsenter AS har ansvaret for å:
 - demontere og sjekke skroggjennomføringene på alt utstyr som går gjennom skroget
 
 Arbeidet gjøres etter **egen avtale med Isegran**.
+
+## 3. Tilleggsoppdrag til Isegran: asbestsanering
+
+Asbestsanering i **maskinrommet og styremaskinrommet**. Arbeidet gjelder:
+
+- eksos på hovedmotorene
+- eksos på hjelpemotorene
+- isolasjon på kompressorer og turbiner
+
+Mattene må tas av og måles opp, eller det må lages maler, fordi vi trenger ny isolasjon. Vi spør om Isegran også kan skaffe den.
+
+Vi ber Isegran om et **pristilbud** på tilleggsoppdraget.
