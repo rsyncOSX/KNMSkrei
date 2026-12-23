@@ -9,10 +9,10 @@ description: "CO₂-anlegg, håndapparater og brannpumpe, fra kapittel 6 i hånd
 |---|---|
 | CO₂-flasker | 4, i forkant av akterpeaken (seksjon VIII), 2 på hver side |
 | CO₂-mengde | 20 kg per flaske, totalt 80 kg |
-| Rørsystem | Kobberrør ¾″ (OCR-usikker), under dekk overalt unntatt forpeaken |
+| Rørsystem | Kobberrør ¾″, under dekk overalt unntatt forpeaken |
 | Dekning med egne flasker | Seksjon V, VI og VII (tankrom, kontrollrom, maskinrom) |
 | Dekning med landsentral | Alle seksjoner unntatt seksjon I |
-| Fjernutløsning | Wire i 1″ kobberrør; håndtak i akterkant av brooverbygget |
+| Fjernutløsning | Wire i ¼″ kobberrør; håndtak i akterkant av brooverbygget |
 | Håndtak «Maskinrom» | Utløser alle 4 flasker |
 | Håndtak «Tankrom» | Utløser 2 flasker |
 | Termokontakter (ved landsentral) | Løser ut ved 66 °C |

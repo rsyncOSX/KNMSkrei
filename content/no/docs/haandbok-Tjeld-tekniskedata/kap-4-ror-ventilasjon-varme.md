@@ -18,7 +18,7 @@ description: "Tanker, trykkprøving, kjølesystemer, startluft, ekshaust, lense-
 | Ferskvann, lagringstank | 2 (seksjon III og IV) | 500 l | 0,75 kg/cm² | Helsveist aluminium |
 | Ferskvann, falltank | 1 | 80 l | 0,75 kg/cm² | Helsveist aluminium |
 | Varmtvannsbeholder | 1 (byssa) | 20 l | – | Kobber, innvendig fortinnet |
-| Startluftbeholder | 2 | 126,5 l | – | Stål (se kap. 3) |
+| Startluftbeholder | 2 | 126,5 l | 41 kg/cm² | Stål (se kap. 3) |
 
 ## Brenseloljesystem (art. 4.1)
 

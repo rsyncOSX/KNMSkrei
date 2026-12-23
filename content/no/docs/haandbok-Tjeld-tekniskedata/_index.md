@@ -8,7 +8,7 @@ description: "Tekniske data og spesifikasjoner hentet fra «Håndbok for «Tjeld
 {{% alert title="Om kildene" color="info" %}}
 Tallene er hentet fra den digitale tekstutgaven av *Håndbok for «Tjeld» klasse MTB* (07.1964).
 
-Teksten i tekstutgaven er OCR-gjenkjent. Der OCR-teksten er uklar, er verdien kontrollert mot originalsiden, eller merket **(OCR-usikker)**. Verdier avlest fra diagrammer er merket **ca.** Dette er historiske konstruksjonsdata fra 1964, ikke verifiserte data for Skrei slik hun står i dag.
+Teksten i tekstutgaven er OCR-gjenkjent. Uklare verdier er kontrollert mot håndboken. Verdier avlest fra diagrammer er merket **ca.** Dette er historiske konstruksjonsdata fra 1964, ikke verifiserte data for Skrei slik hun står i dag.
 {{% /alert %}}
 
 Seksjonen følger håndbokens kapitler:

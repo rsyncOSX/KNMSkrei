@@ -33,9 +33,9 @@ description: "Materialer, beslag og forsterkninger i skroget, fra kapittel 2 i h
 | Forsterkninger av aluminium | Spant 58 og 60 |
 | Stevnbeslag | 3 mm rustfritt stål, fra topp forstevn til spant 16 |
 | Speilhjørner og aktre chine | 3 mm rustfri stålvinkel |
-| Bunnspant for propellbraketter (akterpeak) | Spant 67½ og 68½ (OCR-usikker) |
+| Bunnspant for propellbraketter (akterpeak) | Spant 67½ og 68½ |
 | Kanonfundamenter | Eik med forsterkninger av sjøvannsbestandig aluminium |
-| Bunnspant ved kanonfundamenter | Spant 19½, 20½, 23½, 24½, 52½ og 53½ (OCR-usikker) |
+| Bunnspant ved kanonfundamenter | Spant 19½, 20½, 23½, 24½, 52½ og 53½ |
 | Hovedmotorfundamenter | Støpt lettmetall på dragerne «A» og «B»; dragerne i maskinrommet forsterket med aluminiumsplater på hver side |
 | Maskinromsluke | Sjøvannsbestandig aluminium |
 | Brooverbygg | Vannfast kryssfiner; front forsterket med lamell-limte furustivere |

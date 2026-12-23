@@ -36,7 +36,7 @@ Diagrammet viser rekkevidde, hastighet og hestekrefter som funksjon av motorenes
 
 ## 1.6 Deplasement som funksjon av langskips trim {#a-1-6}
 
-Deplasementet er basert på saltvann med egenvekt 1,025.
+Deplasementet er basert på saltvann med egenvekt 1,026.
 
 <figure class="hb-drawing" id="fig-1-6">
 <a href="../bilder/utdrag/side-017-01.png"><img src="../bilder/utdrag/side-017-01.png" alt="Fig. 1.6. Displacement as function of longitudinal trim (deplasement som funksjon av langskips trim)" width="2357" height="3350" loading="lazy"></a>

@@ -73,7 +73,7 @@ description: "Innredning, maskinarrangement, styring, propeller, dekksutstyr og 
 | Startluftbeholder arbeidstrykk / prøvetrykk | 31,5 kg/cm² / 41 kg/cm² |
 | Lense- og brannpumper | Frank Mohn Mek. Industri, Norge, type U8; én per hjelpemotor |
 | Pumpetype og kapasitet | 2″ selvsugende rotorpumpe, 165 l/min mot 10 m løftehøyde |
-| Pumpedrift | Clutch og kileremmer fra hjelpemotorens frie ende; «Anderton»-clutch, kileremmer «Atlas» B 77 (OCR: «B 77 + 2») |
+| Pumpedrift | Clutch og kileremmer fra hjelpemotorens frie ende; «Anderton»-clutch, to kileremmer «Atlas» B 77 + 2 |
 | Luke i skott 49 til bakside hovedtavle | 420 × 800 mm, merket «Høyspenning Livsfare» |
 | Blyakkumulator | Under dørken i vanntett kasse av glassfiberarmert plast, luftet til dekk |
 
@@ -123,7 +123,7 @@ description: "Innredning, maskinarrangement, styring, propeller, dekksutstyr og 
 | Pullere | 5 (3 på fordekket, 2 på akterdekket) |
 | Kryssholt | 4 (2 per side) |
 | Anker | «Danforth», 45 kg |
-| Ankerkjetting | 7,5 m galvanisert, ½″ (OCR-usikker) |
+| Ankerkjetting | 7,5 m galvanisert, ½″ |
 | Ankertrosse | 90 m nylon, 1″ |
 | Fortøyningstrosser | 4 × nylon 1″ à 30 m |
 | Øvrig | 2 kasteliner, 4 oppblåsbare fendere, 2 båtshaker |
@@ -145,4 +145,46 @@ description: "Innredning, maskinarrangement, styring, propeller, dekksutstyr og 
 | Aluminium, alle strøk | «Tania» vinylmaling, Titan Co. A/S (vinyl sinkkromat og vinyl hvit) |
 | Dekk og brooverbygg | A/S Fjord Plast glassfiberarmert polyester; katalysator Butanox, akselerator kobolt, «Top coat» med voks |
 
-Malingsspesifikasjonen med antall strøk (tabell 3.5.3, PDF-s. 064) er ikke lesbar i tekstutgaven.
+## Malingsspesifikasjon (tabell 3.5.3)
+
+Tallene angir areal i m² / antall strøk.
+
+### Trematerialer
+
+| Sted | Norden Sinkkromat grunning | Bjercke Hvit Alkyd 1505 H | Bjercke Oksan Emalje nr. 1 | Bjercke Grå Alkyd 3854 H | Grå Alkyd 3855 H | Blå Alkyd 3856 H | Blå Alkyd 3857 H | Norden Bunnstoff brun |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Hud over v.l. 1200 utvendig | 112 / 2 |  |  | 112 / 1 | 112 / 1 |  |  |  |
+| Hud under v.l. 1200 utvendig | 155 / 3 |  |  |  |  |  |  | 155 / 1 |
+| Innvendig mellom hud eller dekk og isolasjon | 115 / 1 |  |  |  |  |  |  |  |
+| Innvendig hud og dekk hvor ingen isolasjon | 130 / 1 | 130 / 1 | 130 / 1 |  |  |  |  |  |
+| Spant og bjelker over alt | 215 / 1 | 215 / 1 | 215 / 1 |  |  |  |  |  |
+| Isolasjon under dekk og på sider (ikke utfylt i originalen) |  |  |  |  |  |  |  |  |
+| Vanntette skott med stivere og dører |  | 110 / 2 | 110 / 1 |  |  |  |  |  |
+| Langskipsdragere (girdere) | 260 / 1 | 260 / 1 | 260 / 1 |  |  |  |  |  |
+| Bunnstokker av tre | 135 / 1 | 135 / 1 | 135 / 1 |  |  |  |  |  |
+| Bjelkebærere og sidebærere | 35 / 1 | 35 / 1 | 35 / 1 |  |  |  |  |  |
+| Deleskott med stivere og dører | 70 / 1 | 70 / 1 | 70 / 1 |  |  |  |  |  |
+| Skaper etc. | 60 / 1 | 60 / 1 | 60 / 1 |  |  |  |  |  |
+| Dekksutstyr unntatt brooverbygg | 150 / 1 | 150 / 1 | 150 / 1 |  |  |  |  |  |
+| Dørklemmer underside med kanter og dørkbærere | 125 / 1 | 125 / 1 | 125 / 1 |  |  | 100 / 2 | 100 / 1 |  |
+{.hb-table}
+
+### Aluminium, duk, dekk og møbler
+
+| Sted | Titan Wash Primer | Titan Vinyl Sinkkromat | Titan Vinyl hvit | Titan Vinyl hvit spesial | Stars D.D.-lakk lys | Stars D.D.-lakk matt | Fjord Plast armert polyester |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Aluminiumbunnstokker | 30 / 1 | 30 / 1 | 30 / 1 |  |  |  |  |
+| Aluminiumtanker | 95 / 1 | 95 / 1 | 95 / 1 |  |  |  |  |
+| Maskinromsluke og vaterbordsplate | 100 / 1 | 100 / 1 | 100 / 1 |  |  |  |  |
+| Aluminiumfundamenter | 160 / 1 | 160 / 1 | 160 / 1 |  |  |  |  |
+| Torpedofundamenter og kanonfundament | 35 / 1 | 35 / 1 | 35 / 1 |  |  |  |  |
+| Køyer, leidere og dørkarmer | 30 / 1 | 30 / 1 | 30 / 1 |  |  |  |  |
+| Al. plater på langskipsdragerne i maskinrom | 45 / 1 | 45 / 1 | 45 / 1 |  |  |  |  |
+| Hoved- og hjelpemotorfundamenter | 15 / 1 | 15 / 1 | 15 / 1 |  |  |  |  |
+| Rør og rørdeler | 15 / 1 | 15 / 1 | 15 / 1 |  |  |  |  |
+| Luker, pullere, dekksventilatorer | 30 / 1 | 30 / 1 | 30 / 1 |  |  |  |  |
+| Duk mellom inner- og ytterhud |  |  |  | 250 / 5 |  |  |  |
+| Dørklemmer overside |  |  |  |  |  |  | 90 / 1 |
+| Dekk og brooverbygg |  |  |  |  |  |  | 187 / 1 |
+| Møbler etc. |  |  |  |  | — / 2 | — / 1 |  |
+{.hb-table}

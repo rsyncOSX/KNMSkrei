@@ -46,7 +46,7 @@ Initial metasenterhøyde GM i meter, avlest fra diagrammet (alle verdier ca.). D
 
 | Lastkondisjon | Deplasement | GM intakt | GM kond. 1 | GM kond. 2 | GM kond. 3 |
 |---|---|---|---|---|---|
-| Full displacement | ca. 81 t | ca. 2,8 | ca. 0,5 | ca. 2,5 | ca. 1,35 |
+| Full displacement | ca. 81 t | ca. 2,8 | ca. 0,4 | ca. 2,5 | ca. 1,3 |
 | Fighting displacement | 75 t | ca. 3,0 | ca. 0,5 | ca. 2,7 | ca. 1,5 |
 | Standard displacement | 70 t | ca. 3,25 | ca. 0,55 | ca. 2,95 | ca. 1,6 |
 | Light displacement | ca. 65 t | ca. 4,0 | ca. 0,85 | ca. 3,85 | ca. 2,15 |

@@ -84,7 +84,7 @@ Delenumrene er OCR-gjenkjent og bør kontrolleres mot originalsidene.
 |---|---|---|
 | 31431261 | Innsugningsventil | 1 |
 | 0910002 | Ekshaustventil | 1 |
-| 0990447 / 0990448 / 0990449 / 0991216 | Rør for brennstoffinnsprøytning, sylinder 1 / 2 / 3 / 4 | 1 hver |
+| 0990447 / 0990448 / 0990449 / 0991216 | Rør for brennstoffinnsprøytning, sylinder 1 / 2 / 3 / 4 | 1 / – / 1 / 1 (antall for sylinder 2 er ikke utfylt i originalen) |
 | 51923 | Brennstoffdyse med deler | – |
 | 0780012 / 0780013 | Ventilfjær, ytre / indre | 1 / 1 |
 | 0230001 | Styrepinne for ventilfjærer | 2 |
@@ -97,11 +97,24 @@ Delenumrene er OCR-gjenkjent og bør kontrolleres mot originalsidene.
 
 ### Reservedeler for luftkompressorene (Poppe WP 2340)
 
-| Delenr. | Del | Antall |
-|---|---|---|
-| 4310-WP 2340-45 | Kompresjonsring, høytrykkstempel | 4 |
-| 4310-WP 2340-46 | Kompresjonsring, lavtrykkstempel | 3 |
-| – | Tetningsring 17 × 23 mm, kobber/asbest | – |
-| – | Tetningsringer av kobber: 36 × 40 × 1, 44 × 50 × 1, 26 × 29 × 1, 33 × 38 × 1 og 30 × 34 × 1 mm | – |
-
-Øvrige delenumre for skraperinger og ventiler (PDF-s. 175) er ikke entydig knyttet til delene i tekstutgaven.
+| Del nr. | Gjenstand | Antall |
+|---|---|---:|
+|  | **Høytrykkstempel** |  |
+| 4310—WP 2340—45 | Kompresjonsring | 4 |
+|  | **Lavtrykkstempel** |  |
+| 4310—WP 2340—46 | Kompresjonsring | 3 |
+| 4310—WP 2340—47 | Skrapering | 1 |
+|  | **Høytrykksventiler** |  |
+| 4310—WP 2340—84 | Innsugningsventil | 1 |
+| 4310—WP 2340—91 | Trykkventil | 1 |
+|  | **Lavtrykksventiler** |  |
+| 4310—WP 2340—64 | Innsugningsventil | 1 |
+| 4310—WP 2340—77 | Trykkventil | 1 |
+|  | **Tetningsringer** |  |
+| 4310—WP 2340-56/100 | Tetningsring 17 x 23 mm kobber/asbest | 1 |
+| 4310—WP 2340-65/78 | Tetningsring 36 x 40 x 1 mm kobber | 1 |
+| 4310—WP 2340-81 | Tetningsring 44 x 50 x 1 mm kobber | 1 |
+| 4310—WP 2340-85/92 | Tetningsring 26 x 29 x 1 mm kobber | 1 |
+| 4310—WP 2340-88/95 | Tetningsring 33 x 38 x 1 mm kobber | 1 |
+| 4310—WP 2340-115 | Tetningsring 30 x 34 x 1 mm kobber | 1 |
+{.hb-table}
