@@ -13,8 +13,11 @@ description: "Befaringer 6. og 7. januar 2027 med Isegran Fartøyvernsenter AS o
 
 Befaringer om bord med [Isegran Fartøyvernsenter AS](https://www.isegran-fartoyvern.no/) og [Engelsviken Slipp AS](https://www.engelsvikenslipp.no/). Funnene legges til grunn for [planen for våren 2027](var-2027/).
 
-| Nr. | Tema |
-|---|---|
-| 1.1 | Aksler, pakkbokser og propeller |
-| 1.2 | Ror og styremaskin |
-| 1.3 | Skroggjennomføringer |
+## 2. Skrog og skroggjennomføringer
+
+Isegran Fartøyvernsenter AS har ansvaret for å:
+
+- restaurere skroget
+- demontere og sjekke skroggjennomføringene på alt utstyr som går gjennom skroget
+
+Arbeidet gjøres etter **egen avtale med Isegran**.
