@@ -1,7 +1,7 @@
 ---
 title: "Håndbok for Tjeld-klassen - tekniske data"
 linkTitle: "Håndbok for Tjeld-klassen - tekniske data"
-weight: 60
+weight: 3
 description: "Tekniske data og spesifikasjoner hentet fra «Håndbok for «Tjeld» klasse MTB» (Båtservice Verft / Boat Services Ltd., 07.1964), ordnet etter håndbokens ni kapitler."
 ---
 

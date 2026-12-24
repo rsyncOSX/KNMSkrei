@@ -1,6 +1,7 @@
 ---
 title: "Håndbok for Tjeld-klassen"
 linkTitle: "Håndbok Tjeld-klassen"
+weight: 2
 description: "Digital utgave av håndboken for motortorpedobåtene i Tjeld-klassen («Nasty»-typen), 1964."
 type: docs
 ---

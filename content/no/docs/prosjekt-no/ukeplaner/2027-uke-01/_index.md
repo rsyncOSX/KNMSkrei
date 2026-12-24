@@ -24,17 +24,9 @@ Arbeidet gjøres etter **egen avtale med Isegran**.
 
 ### Referanse til tilbudet
 
-Isegran Fartøyvernsenter AS, *KNM Skrei – Budsjettbeskrivelse*, datert 2. desember 2026.
+Isegran Fartøyvernsenter AS, *KNM Skrei – Budsjettbeskrivelse*, datert 2. desember 2026. Budsjettet bygger på befaringen 18. og 20. november 2026.
 
-- **Til:** Stiftelsen Marinens Veteranskip
-- **Deres ref.:** Bent Smørsteen
-- **Vår ref. (Isegran):** Andreas Pagander
-- **Signert:** Erlend Arntzen Dale, daglig leder
-- **Gyldig til:** 1. juni 2027
-
-Budsjettet bygger på befaringen 18. og 20. november 2026. Det finnes i to utgaver: arbeid i hangar B i Horten, eller flytting av fartøyet til slippen på Isegran. Arbeidet gjøres på timesbasis.
-
-### Arbeidet Isegran foreslår
+#### Arbeidet Isegran foreslår
 
 Isegran vurderer KNM Skrei til å være i forholdsvis god stand, men mener noen punkter bør utbedres.
 
