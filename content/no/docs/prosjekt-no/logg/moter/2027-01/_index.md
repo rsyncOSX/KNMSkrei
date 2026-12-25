@@ -21,7 +21,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
 
 1. Velkommen og godkjenning av [referatet fra 10. desember 2026]({{< relref "/docs/prosjekt-no/logg/moter/2026-12-10/_index.md" >}})
 2. Hovedmotorer
-   - 2.1 Status for motoren på Marinemuseet (MMU)
+   - 2.1 Status for motoren på Marinemuseet (MMU), søknad om permanent utlån sendt til og mottatt av www.forsvarshistoriskmuseum.no (FhM), saksnummer 26/01508.
    - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}})
    {.agenda-sub}
 3. Oppfølging fra forrige møte
@@ -44,8 +44,9 @@ tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
    - 5.4 Maskinluken: settes den på igjen etter løftet?
    - 5.5 Demontering og overhaling av trykkluftkompressorene
    {.agenda-sub}
-6. Engelsviken Slipp AS
-   - 6.1 Status etter befaringen 7. januar 2027, og hva de tenker om sin innsats
+6. Befaringer KNM Skrei i januar 2027
+   - 6.1 Status etter befaring med Isegran Fartøyvernsenter AS 6.januar 2027  
+   - 6.2 Status etter befaringen med Engelsviken Slipp AS 7. januar 2027
    {.agenda-sub}
 7. Etablering av motorverksted på MMU
    - 7.1 Er det mulig?
