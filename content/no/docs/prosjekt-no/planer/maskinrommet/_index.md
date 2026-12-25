@@ -1,6 +1,6 @@
 ---
 title: "Plan for maskinrom, instrumentering og skipsteknisk kontrollsystem (STK)"
-linkTitle: "Maskinrommet"
+linkTitle: "Maskinrom, instrumentering, STK"
 weight: 10
 description: "Hovedplan for kartlegging, restaurering og ny igangkjøring av maskinrommet på KNM Skrei, med instrumentering og nytt skipsteknisk kontrollsystem (STK). Første utkast, 30. november 2026."
 aliases:
@@ -153,7 +153,7 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 ### 6.1 Løft og løfteutstyr
 * **Tiltak:**
-  1. Hovedmotorene (ca. 6,2 tonn tørrvekt, punkt 2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}}).
+  1. Hovedmotorene (ca. 6,2 tonn tørrvekt, punkt 2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}}).
   2. Velg løfteløsning (for eksempel mobilkran), løftevei og løfteåk.
   3. Bekreft vekten av motor med girkasse (ca. 6 183 kg tørr ifølge Deltic-manualen), og fastsett vekten av V-drevet. Ta med væsker og løfteutstyr i beregningen.
   4. Lag løfteplan med sertifisert løfteansvarlig.
@@ -178,33 +178,8 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 ### 7.1 Hovedmotorer (2 × Napier Deltic T18-37K)
 
-**Viktigste risiko i prosjektet.** Motorene kan ikke erstattes, det finnes få deler, og vedlikehold krever praktisk Deltic-erfaring.
+[Se egen plan for hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/overhalinghovedmotor.md" >}}).
 
-**Hovedmotorene løftes ut.** De statussjekkes ikke om bord; alt arbeid gjøres på land. Rekkefølge, reservemotor og prøvestart står i [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}}).
-
-**Om bord før løft:** Registrer skilt, serienumre og modifikasjonsstandard for begge motorer og girhus.
-
-**Kartlegging på verksted:**
-1. Demonter innsprøytningsdyser (én per sylinder) og eventuelle startluftventiler etter håndboken. Antall og plassering av startluftventiler kontrolleres i håndboken.
-2. Boroskopinspeksjon av alle 18 sylindre per motor: sylinderforinger, stempeltopper og porter. Se etter rust, vann og fremmedlegemer.
-3. Tapp prøver av smøreolje, girolje og kjølevæske. Send til analyse (vann, glykol, metaller, slam).
-4. Hvis det er tegn på fastsetting: konserverings-/inntrengningsolje i sylindrene etter fagråd, og ventetid før forsøk på dreiing for hånd. Blanding og ventetid fastsettes med Deltic-fagfolk.
-5. Prøv forsiktig dreiing for hånd først når fagfolk har godkjent det, og med forsmøring.
-
-**Beslutning etter kartlegging (fase 2):** Hvor omfattende overhaling trenger hver motor? Historisk ble Deltic vedlikeholdt ved å bytte hele enheter. Avklar om det finnes verksted med kompetanse og verktøy.
-
-**Overhaling (fase 4), avhengig av funn:**
-* sylinderforinger, tetninger og stempler;
-* lagre og veivaksler;
-* fasingsgir og hjelpedrifter;
-* turboblåser;
-* innsprøytningspumper (18 per motor) og dyser, benketest og kalibrering;
-* startluftfordeler og startventiler;
-* kaldstartsystem og forvarming.
-
-**Bevaring:** Behold originale skilt, rør og deler. Ny maling først når opprinnelig farge er avklart.
-
-**Etter inngrep:** kontroll av fasing, innsprøytningstidspunkt og betjening etter håndboken.
 
 ### 7.2 Kraftoverføring: reverseringsgir, V-drev og aksellinjer
 * **Reverseringsgir:** tapp og analyser olje; inspiser tannhjul, hydrauliske koblinger, pumpe og kontrollenhet (sperrer og forsinkelse ved girskift).
@@ -518,7 +493,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Felles oversikt over delenumre, beholdning, lagersted og ansvar. Prioriter etter kritikalitet og leveringstid.
 * Mange pakninger og tetninger må trolig lages etter prøver.
 * Skill mellom verktøy om bord og verkstedutstyr på land. Avklar hva som skal finnes i **Horten og Mandal**.
-* Reservemotorer: se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}}).
+* Reservemotorer: se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}}).
 
 ## 13. Risikoer og åpne spørsmål
 

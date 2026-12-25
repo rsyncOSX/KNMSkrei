@@ -22,7 +22,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
 1. Velkommen og godkjenning av [referatet fra 10. desember 2026]({{< relref "/docs/prosjekt-no/logg/moter/2026-12-10/_index.md" >}})
 2. Hovedmotorer
    - 2.1 Status for motoren på Marinemuseet (MMU), søknad om permanent utlån sendt til og mottatt av www.forsvarshistoriskmuseum.no (FhM), saksnummer 26/01508.
-   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}})
+   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}})
    {.agenda-sub}
 3. Oppfølging fra forrige møte
    - 3.1 Asbestsanering og oppmåling av isolasjonsmatter (Isegran)

@@ -19,7 +19,7 @@ Dette er et forslag til diskusjon. Mål og vekter må kontrolleres mot Napier-do
 - Teltet står inne i Hangar B. Hangaren gir tak, gulv, strøm og manøvreringsplass, teltet et rent og oppvarmet arbeidsrom.
 - Vi bruker **ingen traverskran**. En **truck** flytter motorene inn og ut av teltet. En **mobil portalkran** tar løftene inne i teltet.
 - Teltet dimensjoneres for **to Napier Deltic T18-37K side om side**. Bare én motor skal være helt demontert om gangen.
-- En hovedmotor veier **over 5 tonn** tørr (se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}})). Motoren har 18 sylindre, 36 stempler og 3 veivaksler. Den er ca. 3,4 m lang, 1,9 m bred og 2,2 m høy.
+- En hovedmotor veier **over 5 tonn** tørr (se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}})). Motoren har 18 sylindre, 36 stempler og 3 veivaksler. Den er ca. 3,4 m lang, 1,9 m bred og 2,2 m høy.
 
 ## 1. Motoren står på en fast transportramme
 

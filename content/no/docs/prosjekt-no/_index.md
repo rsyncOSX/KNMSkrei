@@ -1,5 +1,5 @@
 ---
-title: "KNM Skrei – maskinrommet"
+title: "KNM Skrei – maskin og elektro"
 linkTitle: "Prosjektet"
 weight: 1
 description: "Prosjektplan for maskin- og elektro detaljen."
@@ -25,8 +25,9 @@ Prosjektplanen for restaureringen av for maskin- og elektro detaljen på KNM Skr
 
 ## Planer
 
-- [Maskinrommet]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}): maskinrom, instrumentering og skipsteknisk kontrollsystem (STK), med en [liste over hovedkomponentene]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#liste-hovedkomponenter).
-- [Hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/_index.md" >}}): [plan for restaurering og bytte]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}}).
+- [Maskinrommet]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}): maskinrom, instrumentering og skipsteknisk kontrollsystem (STK)
+    - [liste over hovedkomponentene]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#liste-hovedkomponenter).
+- [Hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/_index.md" >}})
 - [Våren 2027]({{< relref "/docs/prosjekt-no/planer/var-2027.md" >}}): propellaksler, ror og styremaskin, og klargjøring for løft.
 - [Verkstedtelt]({{< relref "/docs/prosjekt-no/planer/verkstedtelt.md" >}}): forslag til arbeidsplass for motorene i Hangar B.
 

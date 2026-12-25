@@ -1,5 +1,5 @@
 ---
-title: "Hovedplan for bytte av hovedmotorer"
+title: "Plan for motorbytte"
 linkTitle: "Plan for motorbytte"
 weight: 20
 description: "Overordnet plan for å løfte ut og overhale Napier Deltic-hovedmotorene på KNM Skrei."
