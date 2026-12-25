@@ -1,0 +1,43 @@
+{{- /* Ukeplaner og møter fra loggen, nyeste først.
+Bruk: {{< logg >}}, {{< logg seksjon="ukeplaner" >}} eller {{< logg tema="Hovedmotorer" >}}
+Tar med sider under docs/prosjekt-no/logg/ som har loggdato i front matter. */ -}}
+{{- $seksjon := .Get "seksjon" -}}
+{{- $tema := .Get "tema" -}}
+{{- $delt := not (or $seksjon $tema) -}}
+{{- if $delt -}}
+  {{- range slice "ukeplaner" "moter" -}}
+    {{- with site.GetPage (printf "/docs/prosjekt-no/logg/%s" .) -}}
+      {{- range .Pages -}}
+        {{- if not .Params.loggdato -}}
+          {{- warnf "%s mangler loggdato og vises ikke i loggen" .Path -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $sider := where site.Pages ".Params.loggdato" "!=" nil -}}
+{{- $ar := "" -}}
+{{- range sort $sider ".Params.loggdato" "desc" -}}
+  {{- $mappe := path.Base .Parent.Path -}}
+  {{- $vis := or (not $seksjon) (eq $mappe $seksjon) -}}
+  {{- if and $tema (not (in (.Params.tema | default slice) $tema)) -}}
+    {{- $vis = false -}}
+  {{- end -}}
+  {{- if $vis -}}
+    {{- $detteAr := time.Format "2006" .Params.loggdato -}}
+    {{- if and $delt (ne $detteAr $ar) }}
+<h2 id="ar-{{ $detteAr }}">{{ $detteAr }}</h2>
+    {{- end -}}
+    {{- $ar = $detteAr }}
+<div class="logg-rad">
+  <div class="logg-type">{{ if .Params.loggslutt }}Ukeplan{{ else }}Møte{{ end }}</div>
+  <div>
+    <a class="logg-tittel" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <p>{{ .Description }}</p>
+    {{- range .GetTerms "tema" }}
+    <a class="badge text-bg-secondary logg-tema" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+    {{- end }}
+  </div>
+</div>
+  {{- end -}}
+{{- end -}}

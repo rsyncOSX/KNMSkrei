@@ -17,7 +17,7 @@ Deltic er en totakts dieselmotor med motgående stempler. Tre sylinderrekker dan
 
 [Napier Power Heritage Trusts Deltic-historie](https://npht.org/about-napier/products/marine-engines/deltic/) forklarer det marine behovet og utviklingen av motoren. Skreis venneforening beskriver også hvordan Deltic påvirket Linges fartøykonsept i sin [historiske omtale](https://knmskrei.no/?page_id=73).
 
-Prosjektets bidragsyter har identifisert hovedmotorene på Skrei som Napier Deltic T18-37K. Se [Hovedmotorer]({{< relref "/docs/main-engines/_index.md" >}}) for det registrerte nummeret 534, det fotograferte skiltet på girkassen og modifikasjonsmerkingen, og [hjelpemaskineri og strøm]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#24-hjelpemaskineri-og-strøm) for avlesninger av generatorskiltene og foreløpig identifikasjon av motorene. Generelle beskrivelser av motorfamilien må ikke brukes som spesifikasjoner for det installerte maskineriet.
+Prosjektets bidragsyter har identifisert hovedmotorene på Skrei som Napier Deltic T18-37K. Se [Hovedmotorer]({{< relref "/docs/main-engines/_index.md" >}}) for det registrerte nummeret 534, det fotograferte skiltet på girkassen og modifikasjonsmerkingen, og [hjelpemaskineri og strøm]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#24-hjelpemaskineri-og-strøm) for avlesninger av generatorskiltene og foreløpig identifikasjon av motorene. Generelle beskrivelser av motorfamilien må ikke brukes som spesifikasjoner for det installerte maskineriet.
 
 ## Oppgitte maskinspesifikasjoner for klassen
 
@@ -32,7 +32,7 @@ Prosjektets bidragsyter har identifisert hovedmotorene på Skrei som Napier Delt
 | Alternative generatorer | To Onan selvregulerende enfase vekselstrømsgeneratorer, hver på 15 kVA, 220 V, 60 Hz; oppgitt som alternativt utstyr i klassen. |
 | Kompressorer | To Wilhelm Poppe GmbH WP 2340 S, hver oppgitt til 127,4 l/min ved 30,3 bar. |
 
-Det fotograferte HANSA-skiltet om bord på Skrei viser **26 kVA**, mens klassereferansen oppgir **27,4 kVA**. Behold begge verdiene med kilde til dette er avklart; Onan-alternativet viser ikke at det er installert Onan-utstyr på Skrei. Se [opplysningene om hovedmotorene]({{< relref "/docs/main-engines/_index.md" >}}), [hjelpemaskineri og strøm]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#24-hjelpemaskineri-og-strøm) og [startluft og hjelpemaskineri]({{< relref "/docs/prosjekt-no/komplett-plan/_index.md" >}}#73-startluft-og-hjelpemaskineri) for kontroll av det enkelte utstyret.
+Det fotograferte HANSA-skiltet om bord på Skrei viser **26 kVA**, mens klassereferansen oppgir **27,4 kVA**. Behold begge verdiene med kilde til dette er avklart; Onan-alternativet viser ikke at det er installert Onan-utstyr på Skrei. Se [opplysningene om hovedmotorene]({{< relref "/docs/main-engines/_index.md" >}}), [hjelpemaskineri og strøm]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#24-hjelpemaskineri-og-strøm) og [startluft og hjelpemaskineri]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#73-startluft-og-hjelpemaskineri) for kontroll av det enkelte utstyret.
 
 ## Flere referanser
 

@@ -3,10 +3,13 @@ title: "Besøk England 4.–7. mars 2027: spørsmål til Deltic-miljøet"
 linkTitle: "Besøk England"
 weight: 10
 description: "Utkast til spørsmål til Deltic-miljøet i England før besøket 4.–7. mars 2027."
+aliases:
+  - /docs/prosjekt-no/moter/2027-01/besok-england/
+tema: [Hovedmotorer]
 ---
 
 {{% alert title="Utkast" color="info" %}}
-Spørsmålene sendes til Deltic-miljøet i England et par uker før besøket. Listen oppdateres når innspill kommer inn, og revideres på [møtet 28. januar 2027](../) (agendapunkt 4).
+Spørsmålene sendes til Deltic-miljøet i England et par uker før besøket. Listen oppdateres når innspill kommer inn, og revideres på [møtet 28. januar 2027]({{< relref "/docs/prosjekt-no/logg/moter/2027-01/_index.md" >}}) (agendapunkt 4).
 {{% /alert %}}
 
 ## Kontakt i England

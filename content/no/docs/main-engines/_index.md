@@ -3,6 +3,7 @@ title: "Hovedmotorer"
 weight: 20
 aliases: ["/docs/project/scope/main-engines/"]
 description: "Hovedmotorene Napier Deltic T18-37K"
+linkTitle: "Om Deltic-motorene"
 ---
 
 Hovedmotorene på KNM Skrei er **Napier Deltic modell T18-37K**.  Den [tekniske manualen for T18-37K]({{< relref "/docs/T18_37K/_index.md" >}}) (på engelsk) inneholder illustrerte kursnotater fra Napier og de originale PDF-filene.

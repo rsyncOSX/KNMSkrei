@@ -1,11 +1,14 @@
 ---
 title: "Forslag: verkstedtelt for Deltic-motorer i Hangar B"
-linkTitle: "Forslag: verkstedtelt"
-weight: 10
+linkTitle: "Verkstedtelt"
+weight: 40
 description: "Forslag til plassbehov og innredning av verkstedteltet i Hangar B, med truck til å flytte motorene inn og ut. Svar på oppgave 1.1 og 1.2 i uke 51 og 52."
+aliases:
+  - /docs/prosjekt-no/ukeplaner/2026-uke-51/verkstedtelt/
+tema: [Verksted, Hovedmotorer]
 ---
 
-**Gjelder:** oppgave 1.1 og 1.2 i [ukeplanen for uke 51 og 52](../).
+**Gjelder:** oppgave 1.1 og 1.2 i [ukeplanen for uke 51 og 52]({{< relref "/docs/prosjekt-no/logg/ukeplaner/2026-uke-51/_index.md" >}}).
 
 {{% alert title="Utkast" color="warning" %}}
 Dette er et forslag til diskusjon. Mål og vekter må kontrolleres mot Napier-dokumentasjonen før noe bestilles. Se [Åpne punkter](#åpne-punkter).
@@ -16,7 +19,7 @@ Dette er et forslag til diskusjon. Mål og vekter må kontrolleres mot Napier-do
 - Teltet står inne i Hangar B. Hangaren gir tak, gulv, strøm og manøvreringsplass, teltet et rent og oppvarmet arbeidsrom.
 - Vi bruker **ingen traverskran**. En **truck** flytter motorene inn og ut av teltet. En **mobil portalkran** tar løftene inne i teltet.
 - Teltet dimensjoneres for **to Napier Deltic T18-37K side om side**. Bare én motor skal være helt demontert om gangen.
-- En hovedmotor veier **over 5 tonn** tørr (se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedmotorer/hovedplan.md" >}})). Motoren har 18 sylindre, 36 stempler og 3 veivaksler. Den er ca. 3,4 m lang, 1,9 m bred og 2,2 m høy.
+- En hovedmotor veier **over 5 tonn** tørr (se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}})). Motoren har 18 sylindre, 36 stempler og 3 veivaksler. Den er ca. 3,4 m lang, 1,9 m bred og 2,2 m høy.
 
 ## 1. Motoren står på en fast transportramme
 

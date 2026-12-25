@@ -4,7 +4,10 @@ linkTitle: "28. januar 2027 (agenda)"
 weight: 5
 description: "Foreløpig agenda og deltakere for neste møte i aktre messe på KNM Narvik, torsdag 28. januar 2027."
 aliases:
+  - /docs/prosjekt-no/moter/2027-01/
   - /docs/meetings/2027-01/
+loggdato: "2027-01-28"
+tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
 ---
 
 | | |
@@ -16,10 +19,10 @@ aliases:
 
 ## Foreløpig agenda
 
-1. Velkommen og godkjenning av [referatet fra 10. desember 2026](../2026-12-10/)
+1. Velkommen og godkjenning av [referatet fra 10. desember 2026]({{< relref "/docs/prosjekt-no/logg/moter/2026-12-10/_index.md" >}})
 2. Hovedmotorer
    - 2.1 Status for motoren på Marinemuseet (MMU)
-   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer](../../hovedmotorer/hovedplan/)
+   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}})
    {.agenda-sub}
 3. Oppfølging fra forrige møte
    - 3.1 Asbestsanering og oppmåling av isolasjonsmatter (Isegran)
@@ -27,8 +30,8 @@ aliases:
    - 3.3 Generatorene: hvem overhaler, og skal de følge hjelpemotorene til Mandal? (Leif Rune)
    - 3.4 Kontakt med Sverre (svela.no) om deler, drivaksler og motorer
    {.agenda-sub}
-4. [Besøket i England 4.–7. mars 2027](besok-england/): hva ønsker vi å få ut av besøket?
-   - 4.1 [Kontakt i Deltic Preservation Society (DPS)](besok-england/#kontakt-i-england)
+4. [Besøket i England 4.–7. mars 2027]({{< relref "/docs/prosjekt-no/logg/moter/2027-01/besok-england/index.md" >}}): hva ønsker vi å få ut av besøket?
+   - 4.1 [Kontakt i Deltic Preservation Society (DPS)]({{< relref "/docs/prosjekt-no/logg/moter/2027-01/besok-england/index.md" >}}#kontakt-i-england)
    - 4.2 Deltic-ressurser
    - 4.3 Kompetanseoverføring satt i system
    - 4.4 Erfaringer de har gjort
@@ -36,7 +39,7 @@ aliases:
    {.agenda-sub}
 5. Hjelpemotorer til Mandal
    - 5.1 Med eller uten generatorer
-   - 5.2 Planlegge demontering av den felles smøreoljetanken for motor og gir, som må gjøres først. Se [innspill fra Reidar Gullbrå](../2026-12-10/innspill/)
+   - 5.2 Planlegge demontering av den felles smøreoljetanken for motor og gir, som må gjøres først. Se [innspill fra Reidar Gullbrå]({{< relref "/docs/prosjekt-no/logg/moter/2026-12-10/innspill/index.md" >}})
    - 5.3 Planlegge løft av hjelpemotorene (Nordic Crane, ca. én ukes varsel, april/mai), samordnet med løft av maskinluken
    - 5.4 Maskinluken: settes den på igjen etter løftet?
    - 5.5 Demontering og overhaling av trykkluftkompressorene

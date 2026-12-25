@@ -3,6 +3,11 @@ title: "Uke 1, 4.–10. januar 2027"
 linkTitle: "Uke 1 (2027)"
 weight: 899
 description: "Befaringer 6. og 7. januar 2027 med Isegran Fartøyvernsenter AS og Engelsviken Slipp AS."
+aliases:
+  - /docs/prosjekt-no/ukeplaner/2027-uke-01/
+loggdato: "2027-01-04"
+loggslutt: "2027-01-10"
+tema: [Skrog, Asbest]
 ---
 
 {{% alert title="Foto og merking" color="warning" %}}
@@ -11,7 +16,7 @@ description: "Befaringer 6. og 7. januar 2027 med Isegran Fartøyvernsenter AS o
 
 ## 1. Befaringer 6. og 7. januar
 
-Befaringer om bord med [Isegran Fartøyvernsenter AS](https://www.isegran-fartoyvern.no/) og [Engelsviken Slipp AS](https://www.engelsvikenslipp.no/). Funnene legges til grunn for [planen for våren 2027](var-2027/).
+Befaringer om bord med [Isegran Fartøyvernsenter AS](https://www.isegran-fartoyvern.no/) og [Engelsviken Slipp AS](https://www.engelsvikenslipp.no/). Funnene legges til grunn for [planen for våren 2027]({{< relref "/docs/prosjekt-no/planer/var-2027.md" >}}).
 
 ## 2. Skrog og skroggjennomføringer
 

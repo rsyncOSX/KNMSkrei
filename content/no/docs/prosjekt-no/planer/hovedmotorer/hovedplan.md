@@ -1,12 +1,15 @@
 ---
 title: "Hovedplan for restaurering og bytte av hovedmotorer"
-linkTitle: "Hovedplan"
+linkTitle: "Plan for motorbytte"
 weight: 10
 description: "Overordnet plan for å løfte ut og overhale Napier Deltic-hovedmotorene på KNM Skrei."
+aliases:
+  - /docs/prosjekt-no/hovedmotorer/hovedplan/
+tema: [Hovedmotorer]
 ---
 
 {{% alert title="Arbeidsdokument" color="info" %}}
-Første utkast, desember 2026. Planen er et hovedtema på [møtet i januar 2027](../../moter/2027-01/) og revideres etter hvert som vi lærer motorene å kjenne.
+Første utkast, desember 2026. Planen er et hovedtema på [møtet i januar 2027]({{< relref "/docs/prosjekt-no/logg/moter/2027-01/_index.md" >}}) og revideres etter hvert som vi lærer motorene å kjenne.
 {{% /alert %}}
 
 ## Utgangspunkt
@@ -46,7 +49,7 @@ Reservemotoren gjøres klar først. Deretter byttes én side om gangen, SB førs
 - Få status på motoren, lær den å kjenne og overhal den om nødvendig.
 - Sjekk og godkjenn den på verksted. Lag sjekklister for de neste motorene ut fra erfaringene.
 - Kontroller at utførelse og modifikasjonsstandard stemmer med Skreis motorer.
-- Finn **løftevei, vekt og løftepunkter** i tegninger og manualer, og skaff **løfteåk**. En hovedmotor veier over 5 tonn (se [punkt 6.1](../../komplett-plan/#61-løft-og-løfteutstyr)).
+- Finn **løftevei, vekt og løftepunkter** i tegninger og manualer, og skaff **løfteåk**. En hovedmotor veier over 5 tonn (se [punkt 6.1]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#61-løft-og-løfteutstyr)).
 
 ### Løft ut (trinn 2 og 6)
 

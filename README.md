@@ -18,7 +18,22 @@ Sett `baseURL` i `hugo.yaml` til den bekreftede offentlige adressen før publise
 
 ## Legge til dokumentasjon
 
-Innholdet ligger i `content/no/`. Delen `docs/prosjekt-no/` inneholder foreslått arbeidsomfang og planer. Legg til daterte Markdown-sider under `docs/prosjekt-no/` etter hvert som arbeidet skrider frem, med tittel, dato, beskrivelse og kildebilder eller referanser. Hold observasjoner atskilt fra foreslått og utført arbeid.
+Innholdet ligger i `content/no/`. Prosjektsidene ligger i `docs/prosjekt-no/`:
+
+- `planer/`: planer, ordnet etter tema.
+- `logg/ukeplaner/` og `logg/moter/`: ukeplaner og møter, ordnet etter dato.
+
+En ny ukeplan eller et nytt møte trenger dette i front matter:
+
+```yaml
+loggdato: "2027-01-11"
+loggslutt: "2027-01-17" # bare ukeplaner
+tema: [Skrog, Asbest]
+```
+
+Da kommer siden automatisk med i loggen, på temasidene og under «Akkurat nå» på prosjektets forside. «Akkurat nå» beregnes når nettstedet bygges.
+
+Hold observasjoner atskilt fra foreslått og utført arbeid.
 
 ## Bilder
 

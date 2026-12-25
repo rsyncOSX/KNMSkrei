@@ -1,8 +1,11 @@
 ---
 title: "Plan for maskinrom, instrumentering og skipsteknisk kontrollsystem (STK)"
-linkTitle: "Hovedplan"
+linkTitle: "Maskinrommet"
 weight: 10
 description: "Hovedplan for kartlegging, restaurering og ny igangkjøring av maskinrommet på KNM Skrei, med instrumentering og nytt skipsteknisk kontrollsystem (STK). Første utkast, 30. november 2026."
+aliases:
+  - /docs/prosjekt-no/komplett-plan/
+tema: [Hovedmotorer, Hjelpemotorer]
 ---
 
 **Første utkast · 30. november 2026**
@@ -150,7 +153,7 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 ### 6.1 Løft og løfteutstyr
 * **Tiltak:**
-  1. Hovedmotorene (ca. 6,2 tonn tørrvekt, punkt 2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
+  1. Hovedmotorene (ca. 6,2 tonn tørrvekt, punkt 2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}}).
   2. Velg løfteløsning (for eksempel mobilkran), løftevei og løfteåk.
   3. Bekreft vekten av motor med girkasse (ca. 6 183 kg tørr ifølge Deltic-manualen), og fastsett vekten av V-drevet. Ta med væsker og løfteutstyr i beregningen.
   4. Lag løfteplan med sertifisert løfteansvarlig.
@@ -177,7 +180,7 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 **Viktigste risiko i prosjektet.** Motorene kan ikke erstattes, det finnes få deler, og vedlikehold krever praktisk Deltic-erfaring.
 
-**Hovedmotorene løftes ut.** De statussjekkes ikke om bord; alt arbeid gjøres på land. Rekkefølge, reservemotor og prøvestart står i [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
+**Hovedmotorene løftes ut.** De statussjekkes ikke om bord; alt arbeid gjøres på land. Rekkefølge, reservemotor og prøvestart står i [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}}).
 
 **Om bord før løft:** Registrer skilt, serienumre og modifikasjonsstandard for begge motorer og girhus.
 
@@ -515,7 +518,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Felles oversikt over delenumre, beholdning, lagersted og ansvar. Prioriter etter kritikalitet og leveringstid.
 * Mange pakninger og tetninger må trolig lages etter prøver.
 * Skill mellom verktøy om bord og verkstedutstyr på land. Avklar hva som skal finnes i **Horten og Mandal**.
-* Reservemotorer: se [hovedplanen for hovedmotorene](../hovedmotorer/hovedplan/).
+* Reservemotorer: se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}}).
 
 ## 13. Risikoer og åpne spørsmål
 
@@ -596,7 +599,7 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig og bør foreligge før fas
 | :--- | :--- | :--- |
 | *KNM Skrei – maskinrommet* (maskinrom.md) | Kursnotater og håndbok T18-37K (des. 1967), effekt, utveksling, innsprøytning, startluft, intervaller | Punkt 2, 7 og 10–12 |
 | [Tekniske data fra *Håndbok for «Tjeld» klasse MTB*]({{< relref "/docs/haandbok-Tjeld-tekniskedata/_index.md" >}}) (juli 1964) | Ytelsesgrenser, V-drev, propeller, startluft, eksos, CO₂-anlegg | Punkt 2, 4.3, 7 og 8.6 |
-| [Deltic-manualen T18-37K](../../T18_37K/) | Motorvekt, ytelsesgrenser, trykk og temperaturer | Punkt 2.2, 6.1 og 8.6 |
+| [Deltic-manualen T18-37K]({{< relref "/docs/T18_37K/_index.md" >}}) | Motorvekt, ytelsesgrenser, trykk og temperaturer | Punkt 2.2, 6.1 og 8.6 |
 | Deltic-håndbok, art. 1.5, fig. 1.8–1.9, kap. 15 | Veivakselfasing og porttider | Punkt 2.2 |
 | *Skipsteknisk kontrollsystem (STK)* (skipsteknisk.md) | STK-konsept, metoder, arkitektur, signalliste, faser | Punkt 8 |
 | *Elektrisk anlegg* (elektro.md) | Strømsystem, batterier, startmotorer | Punkt 2.4 og 7.6 |

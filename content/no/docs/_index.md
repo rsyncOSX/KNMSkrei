@@ -1,10 +1,12 @@
 ---
 title: "Dokumentasjon av restaureringen"
 weight: 10
+description: "Prosjektdokumentasjon, bilder og bakgrunnsreferanser."
+linkTitle: "Dokumentasjon"
 menu:
   main:
-    weight: 10
-description: "Prosjektdokumentasjon, bilder og bakgrunnsreferanser."
+    name: "Håndbøker og manualer"
+    weight: 20
 ---
 
 {{% alert title="Restaureringen av maskin- og elektro detaljen på KNM Skrei" color="info" %}}

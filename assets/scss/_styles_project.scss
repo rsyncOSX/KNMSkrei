@@ -84,3 +84,31 @@
   list-style: none;
   padding-left: 1.25rem;
 }
+
+// Prosjektloggen (shortcodene logg og na)
+.logg-rad {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.25rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--bs-border-color);
+
+  > :first-child { flex: 0 0 5rem; }
+  > :last-child { flex: 1 1 18rem; min-width: 0; }
+  p { margin-bottom: .35rem; }
+}
+.logg-type { color: var(--bs-secondary-color); }
+.logg-tittel { display: inline-block; margin-bottom: .25rem; font-weight: 700; }
+.logg-tema { text-decoration: none; }
+
+// /docs/ er forelder til prosjektet, men skal ikke stå som aktiv i toppmenyen der
+.skrei-prosjekt .td-navbar .nav-link.active[href$="/docs/"] {
+  font-weight: inherit;
+  color: var(--bs-nav-link-color);
+  text-decoration: none;
+
+  &:hover { text-decoration: underline; }
+}
+
+// Temaskyen gjelder bare prosjektsidene
+body:not(.skrei-prosjekt) .td-sidebar-toc .taxonomy-terms-cloud { display: none; }

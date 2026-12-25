@@ -22,11 +22,17 @@ markup:
   highlight:
     style: tango
     noClasses: false
+taxonomies:
+  tema: tema
 outputs:
   home: [HTML, RSS]
   section: [HTML, RSS]
 params:
   description: Dokumentasjon av restaureringen av maskinrommet på KNM Skrei.
+  taxonomy:
+    taxonomyCloud: [tema]
+    taxonomyCloudTitle: [Tema]
+    taxonomyPageHeader: [tema]
   offlineSearch: true
   prism_syntax_highlighting: false
   copyright:
@@ -36,6 +42,8 @@ params:
   ui:
     navbar_logo: false
     sidebar_menu_foldable: true
+    sidebar_root_enabled: true
+    sidebar_search_disable: true
     sidebar_menu_compact: false
     breadcrumb_disable: false
     showLightDarkModeMenu: true

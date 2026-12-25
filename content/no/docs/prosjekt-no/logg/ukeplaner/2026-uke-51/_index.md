@@ -3,6 +3,11 @@ title: "Uke 51 og 52, 14.–27. desember 2026"
 linkTitle: "Uke 51 og 52 (2026)"
 weight: 949
 description: "Oppdrag og oppgaver for uke 51 og 52, 2026"
+aliases:
+  - /docs/prosjekt-no/ukeplaner/2026-uke-51/
+loggdato: "2026-12-14"
+loggslutt: "2026-12-27"
+tema: [Verksted, Skrog, Propeller og ror]
 ---
 
 {{% alert title="Utkast" color="warning" %}}
@@ -13,7 +18,7 @@ Utførere merket *ikke avklart* bestemmes senere.
 
 Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren.
 
-Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B](verkstedtelt/).
+Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/verkstedtelt.md" >}}).
 
 | Nr. | Oppgave | Utføres av | Frist | Status |
 |---|---|---|---|---|
@@ -42,4 +47,4 @@ Med Isegran Fartøyvernsenter AS og Engelsviken Slipp AS.
 
 ## Beslutninger og føringer
 
-Beslutninger og føringer for motorarbeidet står under [Hovedmotorer](../../hovedmotorer/).
+Beslutninger og føringer for motorarbeidet står under [Hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/_index.md" >}}).

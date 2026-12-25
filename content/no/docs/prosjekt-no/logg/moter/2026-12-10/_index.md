@@ -5,7 +5,10 @@ weight: 10
 date: 2026-12-10
 description: "Oppsummering av møte og befaring om bord på KNM Narvik og KNM Skrei, torsdag 10. desember 2026."
 aliases:
+  - /docs/prosjekt-no/moter/2026-12-10/
   - /docs/meetings/2026-12-10/
+loggdato: "2026-12-10"
+tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer]
 ---
 
 | | |
@@ -29,7 +32,7 @@ Det er svært betryggende for maskinprosjektet at flere med samme interesse og b
 ## Hovedmotorer
 
 {{% alert title="Oppdatert etter møtet" color="info" %}}
-[Hovedplanen for hovedmotorene](../../hovedmotorer/hovedplan/) gjelder nå: én reservemotor, bytte av én side om gangen og ingen statussjekk om bord. Avsnittet under viser arbeidshypotesen 10. desember.
+[Hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}}) gjelder nå: én reservemotor, bytte av én side om gangen og ingen statussjekk om bord. Avsnittet under viser arbeidshypotesen 10. desember.
 {{% /alert %}}
 
 Arbeidshypotesen etter samtalen om bord: Prosjektet skaffer to overhalte hovedmotorer. Motorene om bord løftes ut for hovedoverhaling, og de overhalte settes inn i stedet. Planen forutsetter at vi klarer å skaffe to motorer, og at byttet er gjort før første prøvestart etter sjøsetting.
@@ -62,4 +65,4 @@ Torsdag 28. januar 2027, kl. 12:00–15:00, aktre messe, KNM Narvik.
 
 ## Innspill etter møtet
 
-Se [innspill fra deltakerne](innspill/).
+Se [innspill fra deltakerne]({{< relref "/docs/prosjekt-no/logg/moter/2026-12-10/innspill/index.md" >}}).

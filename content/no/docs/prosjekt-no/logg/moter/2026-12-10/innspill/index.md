@@ -4,10 +4,12 @@ linkTitle: "Innspill"
 weight: 10
 description: "Innspill og status fra deltakerne etter møtet og befaringen 10. desember 2026."
 aliases:
+  - /docs/prosjekt-no/moter/2026-12-10/innspill/
   - /docs/meetings/2026-12-10/innspill/
+tema: [Hjelpemotorer, Hovedmotorer, Asbest]
 ---
 
-Sendt etter [møtet og befaringen 10. desember 2026](../).
+Sendt etter [møtet og befaringen 10. desember 2026]({{< relref "/docs/prosjekt-no/logg/moter/2026-12-10/_index.md" >}}).
 
 ## Bent Smørsteen: status på oppgavene
 

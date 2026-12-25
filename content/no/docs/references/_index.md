@@ -3,6 +3,10 @@ title: "Referanser og videre lesning"
 linkTitle: "Referanser"
 weight: 50
 description: "Bakgrunnsstoff, historiske kilder, beslektede restaureringsprosjekter og andre nettreferanser."
+menu:
+  main:
+    name: "Referanser"
+    weight: 40
 ---
 
 Alle eksterne nettreferanser i dokumentasjonen av maskinrommet på KNM Skrei er samlet her.

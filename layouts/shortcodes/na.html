@@ -1,0 +1,35 @@
+{{- /* Kort for denne ukeplanen, den neste og neste møte. Bruk: {{< na >}}
+Valget gjøres når nettstedet bygges, og endres derfor først ved neste bygg. */ -}}
+{{- $idag := now.Format "2006-01-02" -}}
+{{- $na := false -}}
+{{- $neste := false -}}
+{{- $mote := false -}}
+{{- range sort (where site.Pages ".Params.loggdato" "!=" nil) ".Params.loggdato" -}}
+  {{- $fra := time.Format "2006-01-02" .Params.loggdato -}}
+  {{- if .Params.loggslutt -}}
+    {{- $til := time.Format "2006-01-02" .Params.loggslutt -}}
+    {{- if and (le $fra $idag) (ge $til $idag) -}}
+      {{- $na = . -}}
+    {{- else if and (gt $fra $idag) (not $neste) -}}
+      {{- $neste = . -}}
+    {{- end -}}
+  {{- else if and (ge $fra $idag) (not $mote) -}}
+    {{- $mote = . -}}
+  {{- end -}}
+{{- end -}}
+<div class="row row-cols-1 row-cols-lg-3 g-3 mb-4">
+{{- range slice (dict "navn" "Ukeplan nå" "side" $na) (dict "navn" "Neste ukeplan" "side" $neste) (dict "navn" "Neste møte" "side" $mote) -}}
+  {{- $navn := .navn -}}
+  {{- with .side }}
+  <div class="col">
+    <div class="card h-100">
+      <div class="card-header">{{ $navn }}</div>
+      <div class="card-body">
+        <a class="logg-tittel" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <p class="mb-0">{{ .Description }}</p>
+      </div>
+    </div>
+  </div>
+  {{- end -}}
+{{- end }}
+</div>

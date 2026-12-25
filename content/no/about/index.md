@@ -3,7 +3,8 @@ title: Om restaureringen
 linkTitle: Om
 menu:
   main:
-    weight: 20
+    name: "Om"
+    weight: 50
 ---
 
 {{% about-document %}}
