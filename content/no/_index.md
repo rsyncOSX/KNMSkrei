@@ -7,7 +7,7 @@ description: Restaurering av restaureringen av maskin- og elektro detaljen på K
 <p class="lead">Restaurering av maskin- og elektro detaljen</p>
 <img class="home-vessel-image" src="images/knmskrei.png" alt="KNM Skrei (P380) i profil" width="2710" height="865">
 <p><strong>Dette nettstedet er et privat dokumentasjonsprosjekt.</strong> Offisiell dokumentasjon av KNM Skrei finnes hos <a href="https://www.marinensveteranskip.no">Marinens Veteranskip</a>.</p>
-<p>Prosjektet er et delprosjekt for å få KNM Skrei tilbake på sjøen som et seilende museum fartøy.</p>
+<p>Prosjektet er et delprosjekt for å få KNM Skrei tilbake på sjøen som et seilende museumsfartøy.</p>
 <p>Ett av flere prosjekter i regi av <a href="https://www.marinensveteranskip.no">Marinens Veteranskip</a>.</p>
 <a class="btn btn-lg btn-primary" href="{{< relref "docs/_index.md" >}}">Utforsk dokumentasjonen</a>
 {{< /blocks/cover >}}
