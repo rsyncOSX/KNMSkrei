@@ -8,7 +8,10 @@ aliases:
   - /docs/prosjekt-no/hovedmotorer/
 ---
 
-Planer og dokumentasjon for de to hovedmotorene, Napier Deltic T18-37K. [Hovedplanen for restaurering og overhaling]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/hovedplan.md" >}}) gjelder for alt som angår motorene.
+Hovedmotorene skal overhales på verksted før de skal ombord igjen:
+
+- [plan for overhaling av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/overhalinghovedmotor.md" >}}).
+- [plan for bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}}).
 
 Se også Hovedplanen for maskinrommet:
 

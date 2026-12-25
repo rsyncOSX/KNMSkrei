@@ -1,7 +1,7 @@
 ---
-title: "Hovedplan for restaurering og bytte av hovedmotorer"
+title: "Hovedplan for bytte av hovedmotorer"
 linkTitle: "Plan for motorbytte"
-weight: 10
+weight: 20
 description: "Overordnet plan for å løfte ut og overhale Napier Deltic-hovedmotorene på KNM Skrei."
 aliases:
   - /docs/prosjekt-no/hovedmotorer/hovedplan/
