@@ -28,8 +28,8 @@ Prosjektplanen for restaureringen av for maskin- og elektro detaljen på KNM Skr
 - [Maskinrommet]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}): maskinrom, instrumentering og skipsteknisk kontrollsystem (STK)
     - [liste over hovedkomponentene]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#liste-hovedkomponenter).
 - [Hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/_index.md" >}})
-- [Våren 2027]({{< relref "/docs/prosjekt-no/planer/var-2027.md" >}}): propellaksler, ror og styremaskin, og klargjøring for løft.
-- [Verkstedtelt]({{< relref "/docs/prosjekt-no/planer/verkstedtelt.md" >}}): forslag til arbeidsplass for motorene i Hangar B.
+- [Våren 2027]({{< relref "/docs/prosjekt-no/planer/2027/var-2027.md" >}}): propellaksler, ror og styremaskin, og klargjøring for løft.
+- [Verkstedtelt]({{< relref "/docs/prosjekt-no/planer/2027/verkstedtelt.md" >}}): forslag til arbeidsplass for motorene i Hangar B.
 
 ## Logg
 

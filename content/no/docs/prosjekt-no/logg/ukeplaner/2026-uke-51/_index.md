@@ -19,7 +19,7 @@ Verksted for overhaling av hovedmotorer. Det er kostbart og tidkrevende å etabl
 *Tentativ plan*
 
 Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren. 
-Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/verkstedtelt.md" >}}).
+Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/2027/verkstedtelt.md" >}}).
 
 | Nr. | Oppgave | Utføres av  | Status |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ Bent Smørsteen har kontakten med leverandørene og arbeider for bidragsavtaler 
 
 Trekking av propeller, aksler. ror og styremaskin er tenkt gjennomført på dugnad.
 
-- se [aksler, propeller, ror og styremaskin]({{< relref "docs/prosjekt-no/planer/var-2027/_index.md" >}}).
+- se [aksler, propeller, ror og styremaskin]({{< relref "docs/prosjekt-no/planer/2027/var-2027/_index.md" >}}).
 
 ## 4. Befaringer 6. og 7. januar 2027
 

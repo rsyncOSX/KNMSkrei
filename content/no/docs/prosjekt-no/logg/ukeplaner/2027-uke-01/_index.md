@@ -16,7 +16,7 @@ tema: [Skrog, Asbest]
 
 ## 1. Befaringer 6. og 7. januar
 
-Befaringer om bord med [Isegran Fartøyvernsenter AS](https://www.isegran-fartoyvern.no/) og [Engelsviken Slipp AS](https://www.engelsvikenslipp.no/). Funnene legges til grunn for [planen for våren 2027]({{< relref "/docs/prosjekt-no/planer/var-2027.md" >}}).
+Befaringer om bord med [Isegran Fartøyvernsenter AS](https://www.isegran-fartoyvern.no/) og [Engelsviken Slipp AS](https://www.engelsvikenslipp.no/). Funnene legges til grunn for [planen for våren 2027]({{< relref "/docs/prosjekt-no/planer/2027/var-2027.md" >}}).
 
 ## 2. Skrog og skroggjennomføringer
 
