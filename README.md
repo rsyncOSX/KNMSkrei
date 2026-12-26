@@ -4,7 +4,7 @@ Norsk dokumentasjon av prosjektet for restaurering av maskinrommet på KNM Skrei
 
 ## Bygging og forhåndsvisning
 
-Installer Hugo Extended 0.169.0 (minst 0.164.0), Go og Node.js 22 eller nyere. Kjør deretter:
+Installer Hugo 0.173.1 eller nyere, Go og Node.js 22 eller nyere. Kjør deretter:
 
 ```sh
 npm ci
@@ -41,6 +41,6 @@ Originalbildene ligger i `static/start/` og er utelatt fra filene som publiseres
 
 ## Tema og avhengigheter
 
-Docsy er låst til v0.18.1 i `go.mod`. For å oppdatere temaets npm-avhengigheter etter en bevisst temaoppdatering kjører du `hugo mod npm pack` og deretter `npm install`. Sjekk inn den nye låsefilen sammen med endringene i avhengighetene.
+Docsy er låst til v0.19.0 i `go.mod`. For å oppdatere temaets npm-avhengigheter etter en bevisst temaoppdatering kjører du `hugo mod npm pack` og deretter `npm install`. Sjekk inn den nye låsefilen sammen med endringene i avhengighetene.
 
 Apache-2.0-lisensen er beholdt for startkoden. Avklar publiseringstillatelser og krediteringer for bilder og bidratte dokumenter før du legger til lisensopplysninger for dette materialet.

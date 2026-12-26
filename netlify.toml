@@ -3,7 +3,7 @@ command = "npm run build:preview"
 publish = "public"
 
 [build.environment]
-HUGO_VERSION = "0.169.0"
+HUGO_VERSION = "0.173.1"
 NODE_VERSION = "26"
 
 [context.production]

@@ -77,7 +77,6 @@ module:
     - source: static/apple-touch-icon.png
       target: static/apple-touch-icon.png
   hugoVersion:
-    extended: true
-    min: 0.164.0
+    min: 0.173.1
   imports:
     - path: github.com/docsy/docsy/theme
