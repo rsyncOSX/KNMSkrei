@@ -25,8 +25,8 @@ Det er svært betryggende for maskinprosjektet at flere med samme interesse og b
 1. Bent Smørsteen setter i gang asbestsaneringen (Isegran Fartøyvernsenter). Isegran tar mål av alle isolasjonsmatter, slik at Isegran eller andre kan lage nye. Det gjelder:
    * eksos på hovedmotorene
    * eksos på hjelpemotorene
-   * isolasjon på kompressor/turbiner
-2. Bent Smørsteen leverer manualene til kopiering: tre papirkopier og PDF av hver.
+   * isolasjon på kompressorer og turbiner
+2. Bent Smørsteen leverer manualene til kopiering: tre papirkopier og en PDF av hver.
 3. Thomas E får PDF-ene, digitaliserer manualene på samme måte som [T18-37K-manualen](/docs/t18_37k/) og sender ut lenke.
 
 ## Hovedmotorer
@@ -48,7 +48,7 @@ Hver hjelpemotor har drivremmer og en kompressor som lager trykkluft til start a
 
 Prosjektet bør demontere og overhale kompressorene.
 
-1. Leif Rune, ansvarlig for elektro, bes si hvem som bør overhale generatorene, og om de skal følge hjelpemotorene til Mandal. Svar gjerne innen midten av januar 2027.
+1. Leif Rune, ansvarlig for elektro, bes foreslå hvem som bør overhale generatorene, og om de skal følge hjelpemotorene til Mandal. Svar gjerne innen midten av januar 2027.
 2. Kompressorene demonteres, og remdrift og clutchkobling kontrolleres.
 3. Prosjektet har ansvaret for å løfte ut hjelpemotorene. Hvem som gjør det, og hvordan, avgjøres senere. Løftet er planlagt i april/mai 2027, etter besøket i England.
    * Det antatte oljereservoaret til V-giret må fjernes først.

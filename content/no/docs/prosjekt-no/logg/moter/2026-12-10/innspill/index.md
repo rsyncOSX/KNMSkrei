@@ -25,7 +25,7 @@ Sendt etter [møtet og befaringen 10. desember 2026]({{< relref "/docs/prosjekt-
 
 Reidar har lest håndboken på nytt. Den bekrefter flere antakelser fra befaringen:
 
-* **Smøreoljetanker:** Tankene vi lurte på, er smøreoljetanker. Motor og gir har felles tank. Rørene til kjølerne fører olje til kjøling.
+* **Smøreoljetanker:** Tankene vi lurte på, er smøreoljetanker. Motor og gir har felles tank. Rørene til kjølerne fører oljen dit for kjøling.
 * **Kjøleren i skutebunnen** er todelt. Den akterste halvdelen kjøler ferskvann, den forreste smøreolje for motor og gir. Begge bruker sjøvann som kjølemedium.
 * **Ferskvannstanken under dørken i kontrollrommet** er lagertank for ekstra ferskvann til hovedmotorene. En håndpumpe etterfyller ekspansjonstankene til riktig nivå.
 * **Ventilene med tre rør under dekk foran kontrollrommet** (styrbord ventil mangler) er peilesystemet for lagertankene. Et rør går fra toppen av tanken nesten ned til bunnen. Når man pumper luft inn, viser mottrykket væskehøyden og dermed nivået. Det er seks tanker på 2000 liter.

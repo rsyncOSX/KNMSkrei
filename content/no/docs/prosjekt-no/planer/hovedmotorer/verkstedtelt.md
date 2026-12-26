@@ -1,9 +1,10 @@
 ---
 title: "Forslag: verkstedtelt for Deltic-motorer i Hangar B"
 linkTitle: "Verkstedtelt"
-weight: 40
+weight: 30
 description: "Forslag til plassbehov og innredning av verkstedteltet i Hangar B, med truck til å flytte motorene inn og ut. Svar på oppgave 1.1 og 1.2 i uke 51 og 52."
 aliases:
+  - /docs/prosjekt-no/planer/2027/verkstedtelt/
   - /docs/prosjekt-no/ukeplaner/2026-uke-51/verkstedtelt/
 tema: [Verksted, Hovedmotorer]
 ---

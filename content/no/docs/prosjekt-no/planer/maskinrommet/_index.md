@@ -24,14 +24,14 @@ Planen beskriver hvordan maskinrommet på KNM Skrei, med instrumentering og STK,
 ### 1.2 Omfang
 * **Maskinrommet:** to Napier Deltic T18-37K hovedmotorer, gir og V-drev, aksellinjer og propeller.
 * **Hjelpemaskineri:** hjelpeaggregater (diesel + HANSA-generator), startluft, pumper og rørsystemer.
-* **Elektrisk anlegg:** generatorer, hovedtavle, transformatorer, likeretter, 24 V-anlegg og landstrøm. Anlegget får egen detaljplan; her tas bare med det som angår maskinrommet og STK.
+* **Elektrisk anlegg:** generatorer, hovedtavle, transformatorer, likeretter, 24 V-anlegg og landstrøm. Anlegget får egen detaljplan; her tas bare det med som angår maskinrommet og STK.
 * **Instrumentering:** de originale analoge instrumentene og varsellampene.
 * **STK:** et moderne overvåkingssystem **parallelt** med det originale.
 
 **Utenfor omfanget:** skrog, dekk, våpen, bro og navigasjon. Disse samordnes i den overordnede prosjektplanen.
 
 ### 1.3 Grunnlag
-Planen bygger på (kildeliste i Vedlegg B):
+Planen bygger på (kildeliste i Vedlegg A):
 * kursnotater og håndbok for Napier Deltic T18-37K (desember 1967), slik de er gjengitt i presentasjonen *KNM Skrei – maskinrommet*;
 * [tekniske data fra *Håndbok for «Tjeld» klasse MTB*]({{< relref "/docs/haandbok-Tjeld-tekniskedata/_index.md" >}}) (juli 1964), omtalt som Tjeld-håndboken;
 * presentasjonene *Skipsteknisk kontrollsystem (STK)* og *Elektrisk anlegg*;
@@ -49,7 +49,7 @@ Planen bygger på (kildeliste i Vedlegg B):
 | Konstruktør | Jan Herman Linge |
 | Skrog | Tre |
 | Lengde / deplasement | 24,5 m (80 ft 5 in) / ca. 80 tonn fullastet |
-| Nåværende plassering | På land i flyhangar Karljohansvern |
+| Nåværende plassering | På land i flyhangaren på Karljohansvern |
 
 ### 2.2 Hovedmotorer
 | Opplysning | Verdi |
@@ -97,11 +97,32 @@ Tallene er fra Tjeld-håndboken og kontrolleres om bord.
 | Isolasjonsovervåking | **Jordvoltmeter for 440 V, 220 V og 115 V** med velger (R-S, S-T, R-T, R-⏚, S-⏚, T-⏚); 440 V-instrumentet har kΩ-skala. Tyder på **isolerte nett (IT-system)** |
 | Røykanlegg | Egen bryter «Røkanlegg» på tavlen. Funksjon avklares |
 
+### 2.5 Hovedkomponenter {#liste-hovedkomponenter}
+
+| Komponent | Beskrivelse |
+| :--- | :--- |
+| **Fartøy** | MTB i Tjeld-klassen, bygget av A/S Westermoen Båtbyggeri og Mek Verksted, Mandal, levert 14. januar 1966. Skrognummer P380. Treskrog, 24,5 m og ca. 80 tonn fullastet |
+| **Hovedmotorer** | 2 × Napier Deltic T18-37K. 18 sylindre (3 banker × 6), 36 stempler, 3 veivaksler. Maks. 3 100 bhp ved 2 100 o/min; kontinuerlig effekt, se punkt 2.2. Én innsprøytningspumpe og dyse per sylinder. Trykkluftstart. Tørrvekt med girkasse ca. 6 183 kg |
+| **Girhus** | Modifikasjonsstandard IV + C308-312-313-319. Utveksling 1,8574 : 1 |
+| **Reverseringsgir** | Hydrauliske koblinger |
+| **V-drev** | Ett per motor, vinkel 18°, utveksling 1:1, med trykk- og temperaturmåling på panelet |
+| **Propellaksler** | Braketter og hylse |
+| **Propeller** | Diameter 47″, stigning 62,4″, 120 kg per stk. |
+| **Hjelpemotorer** | Perkins, firesylindret firetakts diesel, 38 BHK ved 1 800 o/min |
+| **Startluftanlegg** | Poppe WP 2340 S-kompressor på hver generator og én startluftbeholder (126,5 l, 30 kg/cm²) per kompressor |
+| **Generatorer** | HANSA SG 25 4, 26 kVA, 440 V, 3-fase, 60 Hz |
+| **Hovedtavle** | Produsent fra Kristiansand. Skrusikringer, pakkebrytere og jordvoltmetre for 440, 220 og 115 V |
+| **Transformatorer** | 440/220 V og 440/115 V |
+| **24 V-anlegg** | Likeretter med trinnkobler og batterier 2 × 12 V, 200 Ah |
+| **Landstrøm** | 440 V 35 A og 220 V 60 A |
+| **Instrumentpanel** | 18 pyrometre per motor (ett per sylinder), målere i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, varsellampe for smøreolje |
+| **Eksosanlegg** | Eksosrør med nyere sølvfarget bekledning. Opprinnelig isolasjon oppgitt som asbestmatter |
+
 ## 3. Prinsipper for restaureringen
 
 1. **Kartlegging først.** Arbeidsomfang, ressurser og budsjett fastsettes først etter at tilstand og historikk er kartlagt.
 2. **Originalen er primærsystemet.** Originale instrumenter, varsellamper og betjeningsorganer beholdes synlige og i bruk.
-3. **Reparer før erstatning.** Originalt utstyr repareres der det er forsvarlig. Erstatninger velges med hensyn til bevaring og utseende.
+3. **Reparer framfor å erstatte.** Originalt utstyr repareres der det er forsvarlig. Erstatninger velges med hensyn til bevaring og utseende.
 4. **Reversible tiltak.** Nytt utstyr (STK, sikkerhetsutstyr) monteres slik at det kan fjernes uten varige spor. Ingen boring eller sveising i originale komponenter uten særskilt avklaring.
 5. **Skjult montasje.** Moderne utstyr plasseres i eksisterende tavler, bak paneler eller i egne kapslinger utenfor synsfeltet.
 6. **Sikkerhet og regelverk går foran utseende.** Kreves moderne løsninger, velges den minst synlige som oppfyller kravet.
@@ -144,7 +165,7 @@ Hver fase har **krav** som må være oppfylt før neste starter. STK går som et
 | **2. Avklaring og plan** | Arbeidsomfang per system: om bord eller på land, overhaling eller reparasjon | Avklaring med vernemyndighet; metode per signal; prosjektering | Godkjent arbeidsplan og budsjett; godkjent STK-konsept |
 | **3. Demontering og løft** | Løft av komponenter som må på land; tomt rom inspiseres | Prototyp på benk | Komponenter i land; rom inspisert |
 | **4. Overhaling** | Overhaling og benketesting på land og om bord | Benktest med simulerte givere | Komponenter testet og godkjent |
-| **5. Montering** | Gjeninstallasjon, oppretting av aksellinjen etter sjøsetting, rør og kabler | Installasjon, én motor av gangen | Mekanisk ferdig; isolasjonsmåling godkjent |
+| **5. Montering** | Gjeninstallasjon, oppretting av aksellinjen etter sjøsetting, rør og kabler | Installasjon, én motor om gangen | Mekanisk ferdig; isolasjonsmåling godkjent |
 | **6. Igangkjøring** | Trinnvis igangkjøring (punkt 10) og prøvetur | Kalibrering mot originalinstrumentene; logging fra første start | Prøveprotokoll godkjent; driftskort fastsatt |
 
 Hovedmotorene følger en egen plan (punkt 7.1).
@@ -185,14 +206,14 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 * **Reverseringsgir:** tapp og analyser olje; inspiser tannhjul, hydrauliske koblinger, pumpe og kontrollenhet (sperrer og forsinkelse ved girskift).
 * **V-drev:** tapp og analyser olje; inspiser tannhjul og trykklagre. Registrer type, og kontroller vinkel (18°) og utvekslingsforhold (1:1) mot Tjeld-håndboken.
 * **Koblinger og eventuelle kardangaksler:** registrer type; inspiser ledd, lagre og spor.
-* **Aksellinjer:** trekk akslinger ved behov; sprekkontroll (penetrant) av konuser og kilespor; kontroller lagre i braketter og hylse, og akseltetninger.
+* **Aksellinjer:** trekk akslene ved behov; sprekkontroll (penetrant) av konuser og kilespor; kontroller lagre i braketter og hylse, og akseltetninger.
 * **Propeller:** kontroller data mot Tjeld-håndboken (punkt 2.3), og registrer bladantall; kontroller skader og balanse.
 * **Oppretting:** endelig oppretting av aksellinjen gjøres **etter sjøsetting**, når treskroget har fått sin naturlige form.
 
 ### 7.3 Startluft og hjelpemaskineri
 * **Startluft er en forutsetning for å starte hovedmotorene.** Kartlegg hele luftveien: kompressorer, beholdere, reduksjonsventiler, tilbakeslagsventiler, sikkerhetsventiler, luftfordeler og forbrukere.
 * **Arbeidstrykk:** 30 kg/cm² (ca. 29,4 bar) ifølge Tjeld-håndboken. Sikkerhetsventilen på beholderen åpner ved 31,5 kg/cm². Kontrolleres mot anlegget om bord.
-* **Trykkbeholdere:** Tjeld-håndboken oppgir 126,5 l per beholder og prøvetrykk 41 kg/cm². Kontroller volum, trykk og merking mot beholderne. Avklar sertifiseringskrav; tykkelsesmåling og trykkprøving av godkjent kontrollorgan.
+* **Trykkbeholdere:** Tjeld-håndboken oppgir 126,5 l per beholder og prøvetrykk 41 kg/cm². Kontroller volum, trykk og merking mot beholderne. Avklar sertifiseringskrav. Tykkelsesmåling og trykkprøving utføres av godkjent kontrollorgan.
 * **Oppbygging fra tomme beholdere:** hjelpemotorene starter med 24 V og driver kompressorene, som fyller beholderne. Batteriet må derfor være ladet; landstrøm og likeretter kan lade det.
 * **Hjelpemotorer:** start med 24 V elektrisk starter. Full mekanisk overhaling etter tilstand, etter «Workshop Manual for Perkins Diesel». Behold originale skilt.
 * **Kompressorer (Poppe WP 2340 S):** demonter og overhal; kontroller kileremmer og Conax-clutch. Reservedeler etter Poppe-brosjyren.
@@ -229,7 +250,7 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 | Rød lampe nederst på panelet | – | Funksjon avklares |
 
 **Arbeid:**
-* Avklar for hvert instrument om det er **mekanisk** (Bourdon-rør, kapillær) eller **elektrisk** (resistiv giver, termoelement, tachogenerator). Dette styrer STK-tilkoblingen (punkt 8).
+* Avklar for hvert instrument om det er **mekanisk** (Bourdon-rør, kapillær) eller **elektrisk** (resistiv giver, termoelement, tachogenerator). Dette styrer STK-tilkoblingen ([punkt 8]({{< relref "/docs/prosjekt-no/planer/maskinrommet/stk.md" >}})).
 * Reparer og kalibrer instrumentene hos spesialist før prøvedrift, deretter årlig.
 * Prøv varsellamper og alarmer.
 
@@ -238,182 +259,12 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 * **Hovedtavle:** rengjør (etter asbestprøver), kontroller sikringsholdere, pakkebrytere, samleskinner og klemmer. Reparer og kalibrer volt-, ampere-, kW- og frekvensmålere og synkroniseringsinstrumentet.
 * **Isolasjonsovervåking:** de originale jordvoltmetrene restaureres og brukes. Vurder i tillegg en skjult moderne isolasjonsovervåker (IMD) med signal til STK.
 * **Vern:** kartlegg om dagens sikringer gir forsvarlig vern. Der moderne vern kreves, monteres det skjult bak tavlen.
-* **24 V og lading:** kontroller likeretter og trinnkobler; batteribank og batterikasse med ventilasjon. Ladeampermetrene for st.b./b.b. mangler i dag (blindplater).
+* **24 V og lading:** kontroller likeretter, trinnkobler, batteribank og batterikasse med ventilasjon. Ladeampermetrene for st.b./b.b. mangler i dag (blindplater).
 * **Kabler:** isolasjonsmål alle kurser. Kabler som feiler, skiftes med marin kabel. Synlig utseende avklares med vernemyndighet, innenfor brannkravene.
 
 ## 8. Skipsteknisk kontrollsystem (STK)
 
-### 8.1 Formål
-STK skal:
-* samle inn og logge måledata fra begge hovedmotorer, gir, hjelpeaggregater og fellessystemer;
-* vise trender og gi tidlige varsler, slik at motorene beskyttes;
-* gi objektiv dokumentasjon av gangtimer, starter, belastning og tilstand;
-* gi teknisk gruppe på land tilgang til data.
-
-Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktigste beskyttelsen.
-
-### 8.2 Grunnprinsipper
-1. **Originalen er primærsystemet.** Analoge instrumenter, varsellamper og alarmer virker uavhengig av STK, og maskinvakten bruker dem.
-2. **STK skal aldri kunne svekke originalen.** Alle tilkoblinger er galvanisk isolerte og har egen sikring. Feil i STK skal ikke påvirke visning eller funksjon.
-3. **STK er et informasjonssystem**, ikke et sikkerhetssystem. Det har ingen styrefunksjoner og stopper ikke motorene. Krever myndighetene alarmer (for eksempel lensealarm), avklares det om de skal ligge i STK eller i et eget godkjent system.
-4. **Reversibilitet.** Alle inngrep kan fjernes uten varige spor: T-stykker, nye termolommer, klemmer og eksisterende gjennomføringer.
-5. **Skjult montasje.** I/O-moduler på DIN-skinne i eksisterende tavler eller i egne kapslinger. Visning på nettbrett eller avtakbar skjerm. Ingen faste moderne skjermer på bro eller i maskinrom.
-6. **Isolerte nett respekteres.** STK skal ikke jorde 440/220/115 V- eller 24 V-anlegget. Kontroller med de originale jordvoltmetrene før og etter hver tilkobling.
-
-### 8.3 Tre tilkoblingsmetoder
-
-| Metode | Beskrivelse | Brukes når |
-| :--- | :--- | :--- |
-| **A – Parallell avlesning** | STK leser signalet fra den eksisterende elektriske giveren, med høy inngangsimpedans og galvanisk isolasjon. Originalinstrumentet påvirkes ikke. | Det finnes en god elektrisk giver (resistiv, termoelement, tachogenerator, bryter). |
-| **B – Dublert giver** | En **ny giver** monteres ved siden av den originale, for eksempel med **T-stykke** i trykkledningen eller en ny termolomme. Originalinstrumentet beholder sin egen giver. | Mekaniske instrumenter, eller der parallell avlesning kan påvirke visningen. **Hovedmetoden for trykk.** |
-| **C – Ny giver driver originalen** | STK måler og driver det analoge instrumentet via en utgang eller giveremulator. | **Unngås.** Bare der originalgiveren er utslitt og ikke kan repareres, og da med omkobling til originalen (bypass) og feilsikker funksjon. |
-
-### 8.4 Dublering av givere med T-stykker (metode B)
-
-**Trykk (smøreolje, clutch, V-drev, diesel, kjølevæske, ladeluft, startluft):**
-* Monter et **T-stykke** i den eksisterende trykkledningen til originalinstrumentet. Det ene løpet går til originalinstrumentet som før, det andre til en ny **trykktransmitter** (4–20 mA).
-* Sett en **instrumentventil (stengeventil/nålventil)** foran transmitteren, slik at den kan skiftes eller kobles ut uten å påvirke originalinstrumentet.
-* Bruk **pulsdemper (snubber)** der trykket pulserer.
-* Kartlegg **gjengetypen** på eksisterende forbindelser før innkjøp. Utstyret er britisk; regn med BSP/BSPT eller andre britiske gjenger.
-* **Smøreolje og drivstoff krever ekstra omhu.** Et brudd i et T-stykke eller en slange kan tømme motoren for olje på sekunder. Bruk godkjente høytrykksfittings, sikre mot vibrasjon, og trykkprøv etter montering. Vurder plassering (ved motoruttaket eller ved panelet) ut fra vibrasjon og tilkomst.
-* Velg transmittere med område som dekker originalskalaen (for eksempel 0–15 bar for 0–200 lb/in²) og vis verdiene i STK i **lb/in²**, slik at de kan sammenlignes direkte med originalinstrumentene. Vis bar i tillegg.
-
-**Temperatur (smøreolje inn/ut, kjølevæske, V-drev):**
-* Hvis originalen er **kapillærtermometer**: monter ny **termolomme** i et T-stykke eller en ledig studs i samme rør, med ny Pt100-føler og transmitter.
-* Hvis originalen har **elektrisk giver**: bruk metode A.
-
-**Eksostemperatur (18 pyrometre per motor):**
-* Pyrometrene er trolig termoelementer med Weston-instrumenter (millivoltmetre). Bruk metode A med **isolerte termoelement-transmittere med høy inngangsimpedans**, koblet parallelt over hvert originalinstrument. Kontroller at visningen er uendret etter tilkobling.
-* Alternativ (metode B): **doble termoelementer** (to elementer i samme føler), der det ene går til originalinstrumentet og det andre til STK. Dette krever at originale følere skiftes, og avklares med vernemyndighet.
-* Bruk riktig kompensasjonskabel og unngå jordsløyfer.
-
-**Turtall:**
-* Metode A over tachogeneratoren (spenning, høy impedans), eller metode B med ny induktiv pulsgiver mot et tannhjul eller svinghjul, montert med klemme.
-
-**Pumpeåpning (drivstoffpådrag):**
-* Hvis det finnes en elektrisk giver: metode A. Ellers en ny lineær posisjonsgiver festet med klemme på reguleringsstangen, uten å bore.
-
-**Brytere og lamper (smøreolje varsellampe m.fl.):**
-* Les lampesignalet via optoisolert digital inngang eller hjelperelé. Originalens funksjon skal være uendret.
-
-### 8.5 Signaltyper og tilkobling (metode A)
-
-| Signaltype | Tilkobling | Merknad |
-| :--- | :--- | :--- |
-| Resistiv giver (f.eks. 10–180 Ω) | Spenningsmåling med høy impedans over giveren | Originalinstrumentet skal vise det samme før og etter |
-| Termoelement (mV, eksos) | Isolert termoelement-transmitter med høy impedans | Unngå jordsløyfer; kompensasjonskabel |
-| 4–20 mA | Galvanisk isolert signalsplitter (1 inn, 2 ut) | Kontroller belastningen i sløyfa |
-| Tachogenerator (turtall) | Spenningsmåling med høy impedans | Alternativt egen pulsgiver (metode B) |
-| Trykk- og temperaturbrytere, lamper | Optoisolert digital inngang eller hjelperelé | Bevar originalens alarmfunksjon |
-| Mekanisk instrument | Ingen elektrisk signal | Bruk metode B |
-
-### 8.6 Signalliste for Skrei
-
-**Tag-format:** `<Motor>-<System>-<Parameter>`, der motor er `BB` (babord), `SB` (styrbord) eller `FE` (felles). Eksempel: `BB-LO-P` er smøreoljetrykk på babord hovedmotor.
-
-**Felter i signallisten:** Tag · Parameter · Målested · Originalinstrument · Signaltype · Område · Metode · Ny giver/modul · Alarm lav · Alarm høy · Forsinkelse · Status · Merknad.
-
-**Status:** Ikke kartlagt → Kartlagt → Montert → Testet → Godkjent. Alle signaler er i dag **Ikke kartlagt**.
-
-#### Per hovedmotor (BB og SB): signaler med originalinstrument
-
-| Tag | Parameter | Original | Foreslått metode |
-| :--- | :--- | :--- | :--- |
-| `LO-P` | Smøreoljetrykk **(kritisk)** | Sm.olje trykk 0–200 lb/in² | B (T-stykke) |
-| `LO-TI` / `LO-TU` | Smøreoljetemperatur inn / ut | Sm.olje inn/ut 0–100 °C | A eller B |
-| `LO-ALM` | Smøreolje varsellampe | Rød lampe | A (digital) |
-| `FW-P` | Kjølevæsketrykk | Kj.veske trykk 0–50 lb/in² | B |
-| `FW-T` | Kjølevæsketemperatur | Kj.veske temp 0–100 °C | A eller B |
-| `FO-P` | Drivstofftrykk | Diesel trykk 0–50 lb/in² | B |
-| `CA-P` | Ladelufttrykk | Boost trykk 0–25 lb/in² | B |
-| `CL-P` | Clutchtrykk | Clutch trykk 0–200 lb/in² | B |
-| `VD-P` / `VD-T` | V-drev trykk / temperatur | V-drive trykk / temp | B / A eller B |
-| `RPM` | Turtall | Omdr./min 0–2 400 | A eller B |
-| `RACK` | Pumpeåpning (drivstoffpådrag) | Pumpeåpning 85–155 | A eller B |
-| `EX-A1`…`EX-C6` | Eksostemperatur per sylinder (18) | Pyrometre 0–800 °C | A |
-
-#### Per hovedmotor: nye målinger uten originalinstrument (forslag)
-
-| Tag | Parameter | Hvorfor |
-| :--- | :--- | :--- |
-| `SW-P` | Sjøvannstrykk etter pumpe | Tett inntak eller pumpefeil |
-| `FW-TI` | Kjølevæske inn (i tillegg til ut) | Varmevekslerens tilstand |
-
-#### Avledede verdier (beregnes i STK)
-
-| Tag | Beregning |
-| :--- | :--- |
-| `EX-AVG-A/B/C` | Snitt eksostemperatur per bank |
-| `EX-DEV` | Største avvik fra snitt; peker på innsprøytning eller forbrenning i én sylinder |
-| `RUN` | Motor går (fra turtall); gir gangtimer og antall starter |
-| `LOAD-T` | Tid over 1 800 o/min (maks. 15 min) og tid over 1 700 o/min (maks. 2 timer ifølge Tjeld-håndboken, punkt 2.2) |
-
-#### Fellessystemer (FE)
-
-| Tag | Parameter | Original |
-| :--- | :--- | :--- |
-| `GEN1-` / `GEN2-` `U`, `I`, `P`, `F` | Spenning, strøm, effekt, frekvens per generator | Volt-, ampere-, kW- og Hz-målere på hovedtavlen |
-| `ISO-440` / `ISO-220` / `ISO-115` | Isolasjonstilstand | Jordvoltmetre (vurder IMD med utgang) |
-| `DC-U` / `DC-I` | 24 V spenning og strøm | Voltmeter og ampermeter 24 V |
-| `RECT-U` / `RECT-I` | Likeretter | Voltmeter og ampermeter likeretter |
-| `AIR-P1` / `AIR-P2` | Startlufttrykk i beholderne | Manometre ved beholderne (kartlegges) |
-| `AUX1-` / `AUX2-` | Hjelpemotorer: oljetrykk, temperatur, gangtimer | Kartlegges |
-| `BILGE-MR` | Lensealarm maskinrom | Ny eller original (kartlegges) |
-| `ER-T` | Temperatur i maskinrommet | Ny |
-| `FO-L1` / `FO-L2` | Nivå i drivstofftankene | Kartlegges |
-| `SHORE` | Landstrøm tilkoblet | Velger på tavlen |
-
-**Grenseverdier** (alarm lav/høy og forsinkelse) fylles ut fra motorhåndboken og godkjennes av teknisk ansvarlig. De fylles **ikke** ut med antakelser. Kildene er uenige om clutchtrykket ved 2 100 o/min: Tjeld-håndboken oppgir 125–130 lb/in², Deltic-manualen 165–175 lb/in². Dette må avklares før grensen settes.
-
-### 8.7 Systemarkitektur (forslag)
-
-```text
-Givere (originale + nye)
-   │  galvanisk isolert, egen sikring
-   ▼
-Isolerte I/O-moduler (Modbus TCP) i tavle
-   │  Ethernet
-   ▼
-Industri-PC (vifteløs, 24 V DC via isolert DC/DC)
-   ├─ Signal K    datamodell og server
-   ├─ InfluxDB    tidsserielagring
-   ├─ Grafana     visning, trender, varsler
-   └─ Varsellogikk lys/lyd + varsel til telefon
-   │
-   ├─ Wi-Fi → nettbrett (bro og maskinrom)
-   └─ Mobilnett/VPN → teknisk gruppe på land
-```
-
-* **Omfang:** ca. 18 termoelementer + ca. 13 analoge og digitale signaler per hovedmotor, pluss fellessignaler. Regn med i størrelsesorden **70–80 signaler** totalt. Antallet fastsettes etter kartleggingen.
-* **Alternativ:** marine moduler som gjør om analoge motorgivere til NMEA 2000 (for eksempel Actisense EMU-1 eller Maretron), koblet til samme Signal K-server. Vurder også marint typegodkjent PLS hvis myndighetene krever det.
-
-### 8.8 Krav til komponenter
-* **Vibrasjon:** kraftig vibrasjon i maskinrommet. Moduler med dokumentert vibrasjonstoleranse, helst marint typegodkjent. Vibrasjonsdempet feste og låste rekkeklemmer.
-* **Miljø:** salt, fukt og varme. Konformbelagt elektronikk og minst IP54 for kapslinger i maskinrommet.
-* **Strøm:** egen sikret forsyning fra 24 V via **isolert DC/DC-omformer**, slik at STK ikke endrer jordingsprinsippet. UPS eller buffer for logging ved strømbrudd.
-* **Kabling:** skjermet kabel, merket med tag-nummer i begge ender. Følg eksisterende kabelføring og gjennomføringer.
-
-### 8.9 Gjennomføring av STK
-
-| Fase | Innhold | Resultat |
-| :--- | :--- | :--- |
-| 1. Kartlegging | Alle instrumenter og givere: mekanisk/elektrisk, plassering, gjenger, ledninger. Foto. | Utfylt signalliste |
-| 2. Avklaring | Vernemyndighet og eventuelt Sjøfartsdirektoratet. Grenseverdier fra motorhåndboken. | Godkjent konsept og grenser |
-| 3. Prosjektering | Metode per signal, I/O, PC, tavleplassering, koblingsskjema, kabelliste. | Skjema, materialliste, budsjett |
-| 4. Prototyp på land | I/O, PC og programvare på benk; test med simulerte givere. | Fungerende system på benk |
-| 5. Installasjon | Én motor av gangen. Originalinstrumentene viser det samme før og etter. | Montert system |
-| 6. Idriftsetting | Kalibrering mot originalinstrumentene; varseltest. **Klar før første oppstart, slik at hele igangkjøringen logges.** | Testprotokoll |
-| 7. Drift | Logging, sikkerhetskopi, årlig kontroll. | Driftsinstruks |
-
-### 8.10 Sjekkliste for hver tilkobling
-- [ ] Originalinstrumentet er avlest og dokumentert før tilkobling.
-- [ ] Galvanisk isolasjon er verifisert.
-- [ ] Egen sikring er montert.
-- [ ] Jordvoltmetrene/isolasjonsovervåkingen er kontrollert før og etter.
-- [ ] T-stykker og fittings er trykkprøvd og sikret mot vibrasjon.
-- [ ] Originalinstrumentet viser det samme etter tilkobling.
-- [ ] Kabelen er merket med tag-nummer i begge ender.
-- [ ] Inngrepet er reversibelt og dokumentert med foto og beskrivelse.
+STK er beskrevet på en egen side: [Skipsteknisk kontrollsystem (STK)]({{< relref "/docs/prosjekt-no/planer/maskinrommet/stk.md" >}}) (punkt 8.1–8.10).
 
 ## 9. Isolasjonsmåling og inspeksjon av tavler
 
@@ -505,7 +356,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | Mangel på deler og dokumentasjon | Forsinkelser, spesialtilvirking | Dokumentjakt i fase 0; reservedelsoversikt |
 | Hovedmotorene veier ca. 6,2 tonn | Krever egen løfteløsning | Løfteplan, løfteåk og mobilkran (punkt 6.1) |
 | Asbest | Helsefare, stans, saneringskostnad | Prøver tidlig; godkjent firma |
-| STK påvirker originalen | Feilvisning, oljelekkasje, jordfeil | Prinsippene i punkt 8.2; sjekkliste punkt 8.10 |
+| STK påvirker originalen | Feilvisning, oljelekkasje, jordfeil | Prinsippene i [punkt 8.2]({{< relref "/docs/prosjekt-no/planer/maskinrommet/stk.md" >}}#82-grunnprinsipper); sjekkliste [punkt 8.10]({{< relref "/docs/prosjekt-no/planer/maskinrommet/stk.md" >}}#810-sjekkliste-for-hver-tilkobling) |
 | Regelverk og vernestatus uavklart | Krav til brannvern, alarmer, el-anlegg | Avklar tidlig med Sjøfartsdirektoratet og vernemyndighet (punkt 15) |
 | Kostnader | Prosjektet stopper | Budsjett etter kartlegging; søknader |
 
@@ -547,28 +398,7 @@ Regelverket Skrei skal seile under bestemmer blant annet:
 
 Svarene kan endre arbeidsomfang og budsjett vesentlig og bør foreligge før fase 2 avsluttes (punkt 5).
 
-## Liste hovedkomponenter
-
-| Komponent | Beskrivelse |
-| :--- | :--- |
-| **Fartøy** | MTB i Tjeld-klassen, bygget av A/S Westermoen Båtbyggeri og Mek Verksted, Mandal, levert 14. januar 1966. Skrognummer P380. Treskrog, 24,5 m og ca. 80 tonn fullastet |
-| **Hovedmotorer** | 2 × Napier Deltic T18-37K. 18 sylindre (3 banker × 6), 36 stempler, 3 veivaksler. Maks. 3 100 bhp ved 2 100 o/min; kontinuerlig effekt, se punkt 2.2. Én innsprøytningspumpe og dyse per sylinder. Trykkluftstart. Tørrvekt med girkasse ca. 6 183 kg |
-| **Girhus** | Modifikasjonsstandard IV + C308-312-313-319. Utveksling 1,8574 : 1 |
-| **Reverseringsgir** | Hydrauliske koblinger |
-| **V-drev** | Ett per motor, vinkel 18°, utveksling 1:1, med trykk- og temperaturmåling på panelet |
-| **Propellaksler** | Braketter og hylse |
-| **Propeller** | Diameter 47″, stigning 62,4″, 120 kg per stk. |
-| **Hjelpemotorer** | Perkins, firesylindret firetakts diesel, 38 BHK ved 1 800 o/min |
-| **Startluftanlegg** | Poppe WP 2340 S-kompressor på hver generator og én startluftbeholder (126,5 l, 30 kg/cm²) per kompressor |
-| **Generatorer** | HANSA SG 25 4, 26 kVA, 440 V, 3-fase, 60 Hz |
-| **Hovedtavle** | Produsent fra Kristiansand. Skrusikringer, pakkebrytere og jordvoltmetre for 440, 220 og 115 V |
-| **Transformatorer** | 440/220 V og 440/115 V |
-| **24 V-anlegg** | Likeretter med trinnkobler og batterier 2 × 12 V, 200 Ah |
-| **Landstrøm** | 440 V 35 A og 220 V 60 A |
-| **Instrumentpanel** | 18 pyrometre per motor (ett per sylinder), måler i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, varsellampe for smøreolje |
-| **Eksosanlegg** | Eksosrør med nyere sølvfarget bekledning. Opprinnelig isolasjon oppgitt som asbestmatter |
-
-## Vedlegg B: Kilder
+## Vedlegg A: Kilder
 
 | Kilde | Innhold | Brukt til |
 | :--- | :--- | :--- |
@@ -578,6 +408,6 @@ Svarene kan endre arbeidsomfang og budsjett vesentlig og bør foreligge før fas
 | Deltic-håndbok, art. 1.5, fig. 1.8–1.9, kap. 15 | Veivakselfasing og porttider | Punkt 2.2 |
 | *Skipsteknisk kontrollsystem (STK)* (skipsteknisk.md) | STK-konsept, metoder, arkitektur, signalliste, faser | Punkt 8 |
 | *Elektrisk anlegg* (elektro.md) | Strømsystem, batterier, startmotorer | Punkt 2.4 og 7.6 |
-| Bilder om bord og i hangaren (IMG_2370–2410) | Merkeskilt, tavler, instrumentpanel, skrog | Punkt 2 og 7.5, Liste hovedkomponenter |
+| Bilder om bord og i hangaren (IMG_2370–2410) | Merkeskilt, tavler, instrumentpanel, skrog | Punkt 2 og 7.5 |
 | PTF 17–22 Boat Manual, kap. II (ptfnasty.com) | Eksos og kjøling på amerikanske PTF-båter | Bare som sammenligning (punkt 7.4) |
 | IEC 60364-6 | Testspenning og minimumsverdier for isolasjonsmåling | Punkt 9.3 |

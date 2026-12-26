@@ -1,7 +1,7 @@
 ---
-title: "Plan for motorbytte"
-linkTitle: "Plan for motorbytte"
-weight: 20
+title: "Hovedplan for motorbytte"
+linkTitle: "Hovedplan for motorbytte"
+weight: 10
 description: "Overordnet plan for å løfte ut og overhale Napier Deltic-hovedmotorene på KNM Skrei."
 aliases:
   - /docs/prosjekt-no/hovedmotorer/hovedplan/
@@ -16,7 +16,7 @@ Første utkast, desember 2026. Planen er et hovedtema på [møtet i januar 2027]
 
 - **Én reservemotor.** Den står på Marinemuseet (MMU).
 - **Traverskranen i hangaren kan ikke brukes.** Alle løft må gjøres med annet utstyr, for eksempel mobilkran.
-- **Begge motorene løftes ut.** Det krever det omfattende arbeidet på rørsystemene. Vi gjør ingen statussjekk mens motorene står i Skrei.
+- **Begge motorene løftes ut.** Det omfattende arbeidet på rørsystemene krever det. Vi gjør ingen statussjekk mens motorene står i Skrei.
 - **Alt motorarbeid gjøres på land.** Hver motor kartlegges, overhales og prøvestartes på verksted før den settes om bord.
 - **Ingen prøvekjøring av motorer om bord.** Se [Prøvestart på land](#prøvestart-på-land).
 - **Alltid én motor om bord** så lenge prosjektet pågår. Vi løfter bare én om gangen.

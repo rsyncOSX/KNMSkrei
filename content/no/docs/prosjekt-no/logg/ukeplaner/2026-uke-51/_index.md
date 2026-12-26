@@ -2,7 +2,7 @@
 title: "Uke 51 og 52, 14.–27. desember 2026"
 linkTitle: "Uke 51 og 52 (2026)"
 weight: 949
-description: "Oppdrag og oppgaver for uke 51 og 52, 2026"
+description: "Oppdrag og oppgaver for uke 51 og 52, 2026."
 aliases:
   - /docs/prosjekt-no/ukeplaner/2026-uke-51/
 loggdato: "2026-12-14"
@@ -14,12 +14,12 @@ tema: [Verksted, Skrog, Propeller og ror]
 Verksted for overhaling av hovedmotorer. Det er kostbart og tidkrevende å etablere et fullverdig verksted for overhaling av hovedmotorer. Det anbefales å se på alternative og kanskje mer permanente løsninger.
 {{% /alert %}}
 
-## 1. Etablering av verksted for overhaling av hovedomotor
+## 1. Etablering av verksted for overhaling av hovedmotorer
 
 *Tentativ plan*
 
-Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren. 
-Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/2027/verkstedtelt.md" >}}).
+Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen (teltet) inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren.
+Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/verkstedtelt.md" >}}).
 
 | Nr. | Oppgave | Utføres av  | Status |
 |---|---|---|---|---|
@@ -35,14 +35,14 @@ Bent Smørsteen har kontakten med leverandørene og arbeider for bidragsavtaler 
 | 2.1 | Sette opp en liste over utstyr og tjenester vi trenger, og når vi trenger dem | Thomas Evensen  | {{< status "pågår" >}} |
 | 2.2 | Sende listen til Bent Smørsteen, og melde inn nye behov etter hvert | Thomas Evensen  | {{< status "pågår" >}} |
 
-## 3. Planlegge dugnad 
+## 3. Planlegge dugnad
 
-Trekking av propeller, aksler. ror og styremaskin er tenkt gjennomført på dugnad.
+Trekking av propeller og aksler og demontering av ror og styremaskin er tenkt gjort på dugnad.
 
-- se [aksler, propeller, ror og styremaskin]({{< relref "docs/prosjekt-no/planer/2027/var-2027/_index.md" >}}).
+- Se [aksler, propeller, ror og styremaskin]({{< relref "/docs/prosjekt-no/planer/2027/var-2027.md" >}}).
 
 ## 4. Befaringer 6. og 7. januar 2027
 
-Første uken i januar 2027 er det  befaringer på KNM Skrei med Isegran Fartøyvernsenter AS og Engelsviken Slipp AS.
+I første uke av januar 2027 er det befaringer på KNM Skrei med Isegran Fartøyvernsenter AS og Engelsviken Slipp AS.
 
-- se [befaringer 6 og 7 januar 2027]({{< relref "/docs/prosjekt-no/logg/ukeplaner/2027-uke-01/_index.md" >}}).
+- Se [befaringer 6. og 7. januar 2027]({{< relref "/docs/prosjekt-no/logg/ukeplaner/2027-uke-01/_index.md" >}}).

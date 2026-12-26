@@ -1,15 +1,13 @@
 ---
-title: "Hovedplan for overhaling av hovedmotorer"
-linkTitle: "Plan for overhaling hovedmotorer"
-weight: 10
+title: "Plan for overhaling av hovedmotorer"
+linkTitle: "Plan for overhaling av hovedmotorer"
+weight: 20
 description: "Overordnet plan for overhaling av Napier Deltic-hovedmotorene på KNM Skrei."
-aliases:
-  - /docs/prosjekt-no/hovedmotorer/hovedplan/
 tema: [Hovedmotorer]
 ---
 
 {{% alert title="Arbeidsdokument" color="info" %}}
-Første utkast for hovedplan full overhaling hovedmotorer. Vedlikeholds manual for Napier Deltic hovedmotor skal følges.
+Første utkast til plan for full overhaling av hovedmotorene. Vedlikeholdsmanualen for Napier Deltic-hovedmotoren skal følges.
 {{% /alert %}}
 
 **Viktigste risiko i prosjektet.** Motorene kan ikke erstattes, det finnes få deler, og vedlikehold krever praktisk Deltic-erfaring.

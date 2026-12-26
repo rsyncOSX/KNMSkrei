@@ -8,12 +8,13 @@ aliases:
   - /docs/prosjekt-no/hovedmotorer/
 ---
 
-Hovedmotorene skal overhales på verksted før de skal ombord igjen:
+Hovedmotorene skal overhales på verksted før de skal om bord igjen:
 
-- [plan for overhaling av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/overhalinghovedmotor.md" >}}).
-- [plan for bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}}).
+- [Hovedplan for motorbytte]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}}).
+- [Plan for overhaling av hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/overhalinghovedmotor.md" >}}).
+- [Forslag til verkstedtelt]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/verkstedtelt.md" >}}).
 
-Se også Hovedplanen for maskinrommet:
+Se også hovedplanen for maskinrommet:
 
 - [Tekniske data (punkt 2.2)]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#22-hovedmotorer)
 - [Løft og løfteutstyr (punkt 6.1)]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#61-løft-og-løfteutstyr)
