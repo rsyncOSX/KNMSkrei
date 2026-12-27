@@ -10,7 +10,7 @@ tema: [Hovedmotorer]
 ---
 
 {{% alert title="Utkast" color="info" %}}
-Spørsmålene sendes til Deltic-miljøet i England et par uker før besøket. Listen oppdateres når innspill kommer inn, og revideres på [møtet 28. januar 2027]({{< relref "/docs/prosjekt-no/logg/moter/2027-01/_index.md" >}}) (agendapunkt 4).
+Spørsmålene sendes til Deltic-miljøet i England et par uker før besøket. Listen oppdateres når innspill kommer inn, og revideres på [møtet 28. januar 2027]({{< relref "/docs/prosjekt-no/logg/moter/2027-01-28/_index.md" >}}) (agendapunkt 4).
 {{% /alert %}}
 
 ## Kontakt i England
