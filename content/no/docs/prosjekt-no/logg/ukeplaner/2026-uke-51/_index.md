@@ -34,12 +34,3 @@ Bent Smørsteen har kontakten med leverandørene og arbeider for bidragsavtaler 
 |---|---|---|---|---|
 | 2.1 | Sette opp en liste over utstyr og tjenester vi trenger, og når vi trenger dem | Thomas Evensen  | {{< status "pågår" >}} |
 | 2.2 | Sende listen til Bent Smørsteen, og melde inn nye behov etter hvert | Thomas Evensen  | {{< status "pågår" >}} |
-
-## 3. Planlegge dugnad
-
-Trekking av propeller og aksler og demontering av ror og styremaskin er tenkt gjort på dugnad.
-
-## 4. Befaringer 6. og 7. januar 2027
-
-I første uke av januar 2027 er det befaringer på KNM Skrei med Isegran Fartøyvernsenter AS og Engelsviken Slipp AS.
-
