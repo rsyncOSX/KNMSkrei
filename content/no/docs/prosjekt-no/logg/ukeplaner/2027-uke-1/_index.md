@@ -1,10 +1,8 @@
 ---
-title: "Uke1, 4.–10. januar 2027"
+title: "Uke 1, 4.–10. januar 2027"
 linkTitle: "Uke 1 (2027)"
 weight: 949
 description: "Oppdrag og oppgaver for uke 1, 2027."
-aliases:
-  - /docs/prosjekt-no/ukeplaner/2026-uke-51/
 loggdato: "2027-01-04"
 loggslutt: "2027-01-10"
 tema: [Verksted, Skrog, Propeller og ror, Hjelpemotorer]

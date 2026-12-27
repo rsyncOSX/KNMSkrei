@@ -1,7 +1,6 @@
 ---
 title: "Hovedmotorer"
 weight: 20
-aliases: ["/docs/project/scope/main-engines/"]
 description: "Hovedmotorene Napier Deltic T18-37K"
 linkTitle: "Om Deltic-motorene"
 ---

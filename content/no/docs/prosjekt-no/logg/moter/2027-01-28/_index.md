@@ -3,9 +3,6 @@ title: "Neste møte, KNM Narvik, 28. januar 2027"
 linkTitle: "28. januar 2027 (agenda)"
 weight: 10
 description: "Foreløpig agenda og deltakere for neste møte i aktre messe på KNM Narvik, torsdag 28. januar 2027."
-aliases:
-  - /docs/prosjekt-no/moter/2027-01-28/
-  - /docs/meetings/2027-01/
 loggdato: "2027-01-28"
 tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
 ---

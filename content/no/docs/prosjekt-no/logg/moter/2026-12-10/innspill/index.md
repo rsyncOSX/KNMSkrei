@@ -3,9 +3,6 @@ title: "Innspill etter møtet 10. desember 2026"
 linkTitle: "Innspill"
 weight: 10
 description: "Innspill og status fra deltakerne etter møtet og befaringen 10. desember 2026."
-aliases:
-  - /docs/prosjekt-no/moter/2026-12-10/innspill/
-  - /docs/meetings/2026-12-10/innspill/
 tema: [Hjelpemotorer, Hovedmotorer, Asbest]
 ---
 

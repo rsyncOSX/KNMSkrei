@@ -3,8 +3,6 @@ title: "Hovedplan for motorbytte"
 linkTitle: "Hovedplan for motorbytte"
 weight: 10
 description: "Overordnet plan for å løfte ut og overhale Napier Deltic-hovedmotorene på KNM Skrei."
-aliases:
-  - /docs/prosjekt-no/hovedmotorer/hovedplan/
 tema: [Hovedmotorer]
 ---
 

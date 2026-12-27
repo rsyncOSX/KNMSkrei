@@ -2,7 +2,6 @@
 title: "Napier Deltic T18-37K manual"
 linkTitle: "T18-37K manual"
 weight: 5
-aliases: ["/docs/t18_37k/t1837k/"]
 description: "Searchable Napier Deltic T18-37K course notes, with original illustrations, page-by-page links to the source PDFs and the original scans."
 ---
 

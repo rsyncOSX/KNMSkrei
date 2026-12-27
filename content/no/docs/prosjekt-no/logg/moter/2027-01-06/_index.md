@@ -3,9 +3,6 @@ title: "Befaring KNM Skrei Isegran Fartøyvernsenter AS, 6 januar 2027"
 linkTitle: "6. januar 2027 (agenda)"
 weight: 20
 description: "Befaring KNM Skrei Isegran Fartøyvernsenter AS:"
-aliases:
-  - /docs/prosjekt-no/moter/2027-01-06/
-  - /docs/meetings/2027-01/
 loggdato: "2027-01-06"
 tema: [Asbest, Skrog, Propeller og ror]
 ---

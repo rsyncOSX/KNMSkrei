@@ -1,7 +1,6 @@
 ---
 title: "Lenker om Napier-historien"
 weight: 20
-aliases: ["/docs/links/"]
 description: "Engelskspråklige kilder om Napier Deltic-motorer."
 ---
 

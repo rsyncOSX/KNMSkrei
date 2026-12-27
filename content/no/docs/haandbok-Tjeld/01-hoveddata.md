@@ -4,7 +4,6 @@ linkTitle: "1. Hoveddata"
 description: "Hoveddata, ytelse, stabilitet og bestykning for Tjeld-klassen."
 type: docs
 weight: 10
-aliases: ["/handbok_knm_skrei/"]
 ---
 
 Kapittelet samler ytelsesdiagram, trim- og stabilitetskurver og tegninger av de tre bestykningsvariantene.

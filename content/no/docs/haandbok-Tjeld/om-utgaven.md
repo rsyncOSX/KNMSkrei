@@ -4,7 +4,6 @@ linkTitle: "Om utgaven"
 description: "Hva som er med, hva som mangler i kilden, og hvordan teksten er bearbeidet."
 type: docs
 weight: 100
-aliases: ["/kvalitetsrapport/"]
 ---
 
 ## Kilde og bearbeiding

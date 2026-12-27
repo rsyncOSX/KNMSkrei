@@ -1,7 +1,6 @@
 ---
 title: "Nasty/Tjeld-klassen og Napier Deltic-motorene"
 weight: 10
-aliases: ["/docs/vessels-and-engines/"]
 description: "Bakgrunn om fartøyklassen og motorene."
 ---
 

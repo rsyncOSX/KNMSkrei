@@ -3,8 +3,6 @@ title: "Uke 51 og 52, 14.–27. desember 2026"
 linkTitle: "Uke 51 og 52 (2026)"
 weight: 949
 description: "Oppdrag og oppgaver for uke 51 og 52, 2026."
-aliases:
-  - /docs/prosjekt-no/ukeplaner/2026-uke-51/
 loggdato: "2026-12-14"
 loggslutt: "2026-12-27"
 tema: [Verksted, Skrog, Propeller og ror]

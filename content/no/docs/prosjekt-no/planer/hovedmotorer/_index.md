@@ -4,8 +4,6 @@ linkTitle: "Hovedmotorer"
 weight: 20
 no_list: true
 description: "Restaurering og overhaling av Napier Deltic-hovedmotorene."
-aliases:
-  - /docs/prosjekt-no/hovedmotorer/
 ---
 
 Hovedmotorene skal overhales på verksted før de skal om bord igjen:

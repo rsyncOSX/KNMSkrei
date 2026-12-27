@@ -4,9 +4,6 @@ linkTitle: "10. desember 2026"
 weight: 30
 date: 2026-12-10
 description: "Oppsummering av møte og befaring om bord på KNM Narvik og KNM Skrei, torsdag 10. desember 2026."
-aliases:
-  - /docs/prosjekt-no/moter/2026-12-10/
-  - /docs/meetings/2026-12-10/
 loggdato: "2026-12-10"
 tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer]
 ---

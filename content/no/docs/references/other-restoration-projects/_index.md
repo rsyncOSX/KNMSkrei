@@ -1,7 +1,6 @@
 ---
 title: "Andre Deltic-restaureringer"
 weight: 30
-aliases: ["/docs/other-restoration-projects/"]
 description: "Andre restaureringsprosjekter for Napier Deltic, spor til marine verneprosjekter og kilder."
 ---
 
