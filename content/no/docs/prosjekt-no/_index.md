@@ -28,7 +28,7 @@ Prosjektplaner for maskin- og elektrodetaljens restaureringsarbeid på KNM Skrei
 - [Maskinrommet]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}): maskinrom, instrumentering og skipsteknisk kontrollsystem (STK)
     - [Liste over hovedkomponentene]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#liste-hovedkomponenter)
 - [Hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/_index.md" >}}): bytte av hovedmotorer, overhaling av hovedmotorer
-- [Våren 2027]({{< relref "/docs/prosjekt-no/planer/2027/var-2027.md" >}}): propellaksler, ror og styremaskin, og klargjøring for løft
+- [Vinter og vår 2027]({{< relref "/docs/prosjekt-no/planer/2027-vinter-vaar/" >}}): hjelpemotor, propellaksler, ror og styremaskin, og klargjøring for løft
 
 ## Logg
 
