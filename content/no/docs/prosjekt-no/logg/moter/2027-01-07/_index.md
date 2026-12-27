@@ -19,4 +19,7 @@ tema: [Hovedmotorer, Hjelpemotorer]
 
 ## Agenda
 
-Kommer
+{{% alert title="Foto og merking" color="warning" %}}
+**Alt arbeid skal dokumenteres med bilder, og utstyret skal merkes før demontering.**
+{{% /alert %}}
+

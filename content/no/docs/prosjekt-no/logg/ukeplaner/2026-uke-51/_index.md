@@ -39,10 +39,7 @@ Bent Smørsteen har kontakten med leverandørene og arbeider for bidragsavtaler 
 
 Trekking av propeller og aksler og demontering av ror og styremaskin er tenkt gjort på dugnad.
 
-- Se [aksler, propeller, ror og styremaskin]({{< relref "/docs/prosjekt-no/planer/2027/var-2027.md" >}}).
-
 ## 4. Befaringer 6. og 7. januar 2027
 
 I første uke av januar 2027 er det befaringer på KNM Skrei med Isegran Fartøyvernsenter AS og Engelsviken Slipp AS.
 
-- Se [befaringer 6. og 7. januar 2027]({{< relref "/docs/prosjekt-no/logg/ukeplaner/2027-uke-01/_index.md" >}}).

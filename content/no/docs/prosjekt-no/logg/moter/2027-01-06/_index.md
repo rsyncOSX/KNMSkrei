@@ -19,4 +19,50 @@ tema: [Asbest, Skrog, Propeller og ror]
 
 ## Agenda
 
-Kommer
+{{% alert title="Foto og merking" color="warning" %}}
+**Alt arbeid skal dokumenteres med bilder, og utstyret skal merkes før demontering.**
+{{% /alert %}}
+
+Funnene legges til grunn for [planen for våren 2027]({{< relref "/docs/prosjekt-no/planer/2027/var-2027.md" >}}).
+
+## Skrog og skroggjennomføringer
+
+Isegran Fartøyvernsenter AS har ansvaret for å:
+
+- restaurere skroget
+- demontere og sjekke skroggjennomføringene på alt utstyr som går gjennom skroget
+
+Arbeidet gjøres etter **egen avtale med Isegran**.
+
+### Referanse til tilbudet
+
+Isegran Fartøyvernsenter AS, *KNM Skrei – Budsjettbeskrivelse*, datert 2. desember 2026. Budsjettet bygger på befaringen 18. og 20. november 2026.
+
+#### Arbeidet Isegran foreslår
+
+Isegran vurderer KNM Skrei til å være i forholdsvis god stand, men mener noen punkter bør utbedres.
+
+**Skroggjennomføringer**
+
+- Alle 15 skroggjennomføringer (vann, eksos, ror og akslinger) demonteres, sjekkes, får en enkel rengjøring og remonteres.
+- Reparasjon og utskifting av deler er ikke med i budsjettet. Isegran regner med at noe må repareres eller skiftes.
+
+**Hud**
+
+- Huden rett over kimingen har sprekker, særlig i det nederste bordet, og duken mellom hudlagene er revnet flere steder.
+- 100 m av den ytre huden byttes, og duken fornyes der huden byttes. Det gjelder to planker over kimingen på begge sider, og noe dårlig hud rundt ror- og akselgjennomføringene.
+
+**Innredning**
+
+- Noe innredning demonteres og monteres igjen, om det trengs for å komme til skruene fra innsiden.
+
+## Tilleggsoppdrag til Isegran: asbestsanering
+
+Asbestsanering i **maskinrommet og styremaskinrommet**. Arbeidet gjelder:
+
+- eksos på hovedmotorene
+- eksos på hjelpemotorene
+- isolasjon på kompressorer og turbiner
+
+Mattene må tas av og måles opp, eller det må lages maler, fordi vi trenger ny isolasjon. Vi spør om Isegran også kan skaffe den.
+
