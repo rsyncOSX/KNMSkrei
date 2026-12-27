@@ -1,7 +1,7 @@
 ---
 title: "Befaring KNM Skrei Isegran Fartøyvernsenter AS, 6 januar 2027"
 linkTitle: "6. januar 2027 (agenda)"
-weight: 5
+weight: 20
 description: "Befaring KNM Skrei Isegran Fartøyvernsenter AS:"
 aliases:
   - /docs/prosjekt-no/moter/2027-01-06/
