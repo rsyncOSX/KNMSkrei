@@ -70,6 +70,8 @@ module:
   mounts:
     - source: static/images
       target: static/images
+    - source: static/asbest
+      target: static/asbest
     - source: static/favicon.svg
       target: static/favicon.svg
     - source: static/favicon.ico
