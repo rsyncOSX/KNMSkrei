@@ -114,7 +114,7 @@ Tallene er fra Tjeld-håndboken og kontrolleres om bord.
 | **24 V-anlegg** | Likeretter med trinnkobler og batterier 2 × 12 V, 200 Ah |
 | **Landstrøm** | 440 V 35 A og 220 V 60 A |
 | **Instrumentpanel** | 18 pyrometre per motor (ett per sylinder), målere i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, varsellampe for smøreolje |
-| **Eksosanlegg** | Eksosrør med nyere sølvfarget bekledning. Opprinnelig isolasjon oppgitt som asbestmatter |
+| **Eksosanlegg** | Eksosrør med nyere sølvfarget bekledning. Opprinnelig isolasjon oppgitt som asbestmatter. Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover). |
 
 ## 3. Prinsipper for restaureringen
 
@@ -140,7 +140,7 @@ Tallene er fra Tjeld-håndboken og kontrolleres om bord.
 * **Isolerte nett.** Anlegget ser ut til å være bygget som isolerte nett (IT-system) med jordvoltmetre. Ingen midlertidige eller nye installasjoner, heller ikke STK, må koble det til skrog eller jord.
 
 ### 4.3 Asbest og andre farlige materialer
-Behandle følgende som mulig asbest til prøver viser noe annet:
+**Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).** Materialer som ikke er prøvetatt, behandles fortsatt som mulig asbest til prøver viser noe annet:
 * isolasjon på eksosrør og varme rør (også eldre lag under nyere bekledning). Tjeld-håndboken oppgir asbestmatter på eksosrørene;
 * pakninger, flenspakninger og pakkbokser;
 * materialer i tavler, sikringsholdere, brytere og kabelisolasjon;
@@ -159,7 +159,7 @@ Hver fase har **krav** som må være oppfylt før neste starter. STK går som et
 | Fase | Maskinrom og elektro | STK-spor | Krav før neste fase |
 | :--- | :--- | :--- | :--- |
 | **0. Forarbeid** | Dokumentasjon, løfteutstyr, miljøkontroll, foto og merking | – | Dokumentasjon samlet; løftevurdering ferdig; RF stabil |
-| **1. Kartlegging** | Boroskop, oljeprøver, asbestprøver, isolasjonsmåling, utstyrsregister | Kartlegging av alle instrumenter og givere; signalliste fylt ut | Tilstandsrapport per system; signalliste «Kartlagt» |
+| **1. Kartlegging** | Boroskop, oljeprøver, asbestprøver (negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover)), isolasjonsmåling, utstyrsregister | Kartlegging av alle instrumenter og givere; signalliste fylt ut | Tilstandsrapport per system; signalliste «Kartlagt» |
 | **2. Avklaring og plan** | Arbeidsomfang per system: om bord eller på land, overhaling eller reparasjon | Avklaring med vernemyndighet; metode per signal; prosjektering | Godkjent arbeidsplan og budsjett; godkjent STK-konsept |
 | **3. Demontering og løft** | Løft av komponenter som må på land; tomt rom inspiseres | Prototyp på benk | Komponenter i land; rom inspisert |
 | **4. Overhaling** | Overhaling og benketesting på land og om bord | Benktest med simulerte givere | Komponenter testet og godkjent |
@@ -220,7 +220,7 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 * **Smøreolje:** forsmøring, trykk- og returpumper, filtre, kjølere, trykkreduksjon og oljefordeling til motor, turboblåser, fasingsgir og reverseringsgir.
 * **Kjøling:** ferskvannskrets med pumper, termostater og varmevekslere; sjøvannskrets med sjøkister, sjøventiler, siler og pumper. Rengjøring, trykkprøving og nye anoder der det er aktuelt.
 * **Drivstoff:** tanker, sirkulasjon, filtre og priming. Rengjør tankene. Vurder diskret vannutskiller foran originale filtre.
-* **Eksos:** Tjeld-håndboken oppgir 17″ hovedrør, 8″ utløp gjennom akterspeilet og undervannsutløp med spjeld, med 1″ spylerør for sjøvann i grenrøret. **Isolasjonen er oppgitt som asbestmatter** og behandles som asbest (punkt 4.3). Kontroller føringen på Skrei og sjekk rørene for lekkasjer; lekkasje kan gi sjøvann i sylindrene.
+* **Eksos:** Tjeld-håndboken oppgir 17″ hovedrør, 8″ utløp gjennom akterspeilet og undervannsutløp med spjeld, med 1″ spylerør for sjøvann i grenrøret. **Isolasjonen er oppgitt som asbestmatter** (se punkt 4.3). Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover). Kontroller føringen på Skrei og sjekk rørene for lekkasjer; lekkasje kan gi sjøvann i sylindrene.
 * **Sjøventiler og skroggjennomføringer:** overhal alle ventiler og kontroller gjennomføringene mens båten står på land.
 * **Lensing og brannvern:** overhal lensepumper, brannpumpe og tilbakeslagsventiler. Tjeld-håndboken oppgir et fast CO₂-anlegg med 4 flasker à 20 kg; kontroller om det finnes om bord. Kartlegg røykanlegget.
 * **Bevaring:** Originale ventiler, seglass og målere i messing og bronse repareres og beholdes.
@@ -254,7 +254,7 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 ### 7.6 Elektrisk anlegg (det som angår maskinrom og STK)
 * **Generatorer:** rengjør, tørk og isolasjonsmål viklinger; skift lagre; overhal spenningsregulering. Registrer merkedata for hvert aggregat (punkt 2.4).
-* **Hovedtavle:** rengjør (etter asbestprøver), kontroller sikringsholdere, pakkebrytere, samleskinner og klemmer. Reparer og kalibrer volt-, ampere-, kW- og frekvensmålere og synkroniseringsinstrumentet.
+* **Hovedtavle:** rengjør (etter asbestprøver; prøvene fra maskinrom og styremaskinrom er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover)), kontroller sikringsholdere, pakkebrytere, samleskinner og klemmer. Reparer og kalibrer volt-, ampere-, kW- og frekvensmålere og synkroniseringsinstrumentet.
 * **Isolasjonsovervåking:** de originale jordvoltmetrene restaureres og brukes. Vurder i tillegg en skjult moderne isolasjonsovervåker (IMD) med signal til STK.
 * **Vern:** kartlegg om dagens sikringer gir forsvarlig vern. Der moderne vern kreves, monteres det skjult bak tavlen.
 * **24 V og lading:** kontroller likeretter, trinnkobler, batteribank og batterikasse med ventilasjon. Ladeampermetrene for st.b./b.b. mangler i dag (blindplater).
@@ -271,7 +271,7 @@ STK er beskrevet på en egen side: [Skipsteknisk kontrollsystem (STK)]({{< relre
 - [ ] Logg temperatur og relativ fuktighet før hver måleøkt.
 - [ ] Visuell kontroll: fukt, salt, irr, korrosjon, skadedyr, løse deler.
 - [ ] Kontroll av kabelgjennomføringer i skott.
-- [ ] Asbestprøver av relevante materialer i tavlene før rengjøring.
+- [ ] Asbestprøver av relevante materialer i tavlene før rengjøring. Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).
 
 ### 9.2 Inspeksjon
 - [ ] Samleskinner, skjøter og isolatorer: misfarging, oksidering, krypestrømspor, løse bolter.
@@ -353,7 +353,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | Få fagfolk med Deltic-erfaring | Feil ved overhaling og drift | Knytte til seg eksterne fagmiljøer tidlig |
 | Mangel på deler og dokumentasjon | Forsinkelser, spesialtilvirking | Dokumentjakt i fase 0; reservedelsoversikt |
 | Hovedmotorene veier ca. 6,2 tonn | Krever egen løfteløsning | Løfteplan, løfteåk og mobilkran (punkt 6.1) |
-| Asbest | Helsefare, stans, saneringskostnad | Prøver tidlig; godkjent firma |
+| Asbest | Helsefare, stans, saneringskostnad | Prøver tidlig; godkjent firma. Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover). |
 | STK påvirker originalen | Feilvisning, oljelekkasje, jordfeil | Prinsippene i [punkt 8.2]({{< relref "/docs/prosjekt-no/planer/maskinrommet/stk.md" >}}#82-grunnprinsipper); sjekkliste [punkt 8.10]({{< relref "/docs/prosjekt-no/planer/maskinrommet/stk.md" >}}#810-sjekkliste-for-hver-tilkobling) |
 | Regelverk og vernestatus uavklart | Krav til brannvern, alarmer, el-anlegg | Avklar tidlig med Sjøfartsdirektoratet og vernemyndighet (punkt 15) |
 | Kostnader | Prosjektet stopper | Budsjett etter kartlegging; søknader |
@@ -365,7 +365,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Hva betyr skalaen 85–155 på «Pumpeåpning»?
 * Stemmer arbeidstrykket i startluftanlegget (30 kg/cm² ifølge Tjeld-håndboken) med anlegget om bord?
 * Hvilken grense for kontinuerlig effekt gjelder for Skreis motorer? (Se punkt 2.2.)
-* Er eksosen ført slik Tjeld-håndboken beskriver, og er asbestmattene fortsatt der?
+* Er eksosen ført slik Tjeld-håndboken beskriver, og er asbestmattene fortsatt der? Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).
 * Hvilken vernestatus har Skrei, og under hvilket regelverk skal hun seile? (Se punkt 15.)
 * Skal STK-data synkroniseres til land, og hvem skal ha tilgang?
 
@@ -374,7 +374,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 | Uke | Maskin | Elektro, instrumentering og STK |
 | :--- | :--- | :--- |
 | **1** | Avfuktere; registrer skilt og serienumre på begge motorer, girhus og aggregater; start løfteplan for hovedmotorene (bekreftet vekt, løfteløsning, løfteåk). | Midlertidig 230 V arbeidsstrøm; LOTO på anlegget; foto og merking av tavler og motorpaneler. |
-| **2** | Oljeprøver fra gir og V-drev. | Asbestprøver (tavler, eksosisolasjon, himling); start kartlegging av instrumenter (mekanisk/elektrisk) til signallisten. |
+| **2** | Oljeprøver fra gir og V-drev. | Asbestprøver (tavler, eksosisolasjon, himling; negative svar fra maskinrom og styremaskinrom, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover)); start kartlegging av instrumenter (mekanisk/elektrisk) til signallisten. |
 | **3** | Inspiser sjøkister, sjøventiler og eksosføring; kartlegg startluftanlegget. | Isolasjonsmåling av hovedkurser; åpne generatorer for inspeksjon; kontroller batterier og likeretter. |
 | **4** | Gjennomgang av funn; forslag til arbeidsomfang for rørsystemer og hjelpesystemer. | Signallisten «Kartlagt»; første utkast til STK-prosjektering og avklaring med vernemyndighet. |
 

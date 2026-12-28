@@ -23,6 +23,9 @@ Det er svært betryggende for maskinprosjektet at flere med samme interesse og b
    * eksos på hovedmotorene
    * eksos på hjelpemotorene
    * isolasjon på kompressorer og turbiner
+
+   *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
+
 2. Bent Smørsteen leverer manualene til kopiering: tre papirkopier og en PDF av hver.
 3. Thomas E får PDF-ene, digitaliserer manualene på samme måte som [T18-37K-manualen](/docs/t18_37k/) og sender ut lenke.
 

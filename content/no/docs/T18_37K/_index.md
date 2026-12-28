@@ -299,6 +299,8 @@ The three cylinder blocks are identical light alloy castings and their use as 'A
 
 Air inlet ducts, connected to the blower volute casing, are cast along both sides of each block; the ducts are provided with drain points to enable any accumulation of fluids to be drained away. A machined mounting face is formed on the outside of the block lying parallel with the air inlet duct. To this face the water cooled exhaust manifolds are secured on studs, by nuts and spring washers, a copper and asbestos gasket forming the joint between the manifold and the mounting face on the cylinder block. The air inlet ducts and the exhaust manifold communicate with the respective ports in the cylinder liners through chambers, formed in the cylinder block round the liners.
 
+*Editor's note, December 2026: asbestos samples from the engine room and steering gear room of KNM Skrei were negative, see the [test reports]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
+
 Between the air inlet duct on the outward side and the exhaust manifold mounting face on each block a further machined mounting face is provided for the attachment, on studs, of a camshaft casing. Dowels are positioned at the free end and drive end of this face to provide correct location of the camshaft casing.
 
 Apertures are provided on the outward side of the cylinder block for adapters which carry the fuel injectors. These apertures lie between the camshaft casing and exhaust manifold mounting faces.

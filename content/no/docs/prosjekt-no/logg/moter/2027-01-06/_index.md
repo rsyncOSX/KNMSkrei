@@ -55,6 +55,8 @@ Isegran vurderer KNM Skrei til å være i forholdsvis god stand, men mener noen 
 
 ## Tilleggsoppdrag til Isegran: asbestsanering
 
+*Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
+
 Asbestsanering i **maskinrommet og styremaskinrommet**. Arbeidet gjelder:
 
 - eksos på hovedmotorene
