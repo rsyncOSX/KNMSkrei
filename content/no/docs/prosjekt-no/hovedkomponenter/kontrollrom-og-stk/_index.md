@@ -1,7 +1,7 @@
 ---
 title: "Kontrollrom og STK"
 weight: 110
-description: "Instrumenter og fjernregulering. 18 pyrometre per motor (ett per sylinder), målere i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, og varsellampe for smøreolje. Nytt kontrollsystem (STK) ved siden av det originale."
+description: "Instrumenter og fjernregulering. 18 pyrometre per motor (ett per sylinder), målere i lb/in² og °C. Pumpeåpning, clutch-, V-gear- og boosttrykk, og varsellampe for smøreolje. Nytt kontrollsystem (STK) ved siden av det originale."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: ikke startet
 merknad: "Ingen signaler er kartlagt."
@@ -30,10 +30,10 @@ no_list: true
 | Diesel trykk | 0–50 lb/in² | |
 | Boost trykk | 0–25 lb/in² | Ladelufttrykk |
 | Sm.olje trykk | 0–200 lb/in² | **Mest kritiske målepunkt** |
-| V-drive trykk | 0–50 lb/in² | |
+| V-drive trykk | 0–50 lb/in² | Gjelder V-gearet |
 | Kj.veske trykk | 0–50 lb/in² | |
 | Sm.olje inn / Sm.olje ut | 0–100 °C | |
-| V-drive temp | 0–100 °C | |
+| V-drive temp | 0–100 °C | Gjelder V-gearet |
 | Kj.veske temp | 0–100 °C | |
 | Rød lampe nederst på panelet | – | Funksjon avklares |
 

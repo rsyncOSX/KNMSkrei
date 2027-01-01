@@ -26,7 +26,7 @@ Prosjektets bidragsyter har identifisert hovedmotorene på Skrei som Napier Delt
 | --- | --- |
 | Hovedmotorer | To Napier Deltic T 18-37K-dieselmotorer, hver på 3 100 HK ved 2 100 o/min; utveksling 1,8574:1. |
 | Hjelpemotorer | To Perkins P 4(M)-dieselmotorer, hver på 38 HK ved 1 800 o/min. |
-| Kraftoverføring | V-drev med 18° vinkel; kilden plasserer opplysningen under hjelpemaskineri, så det er uklart hva den gjelder. Kontroller mot tegningene av fremdriftsanlegget. |
+| Kraftoverføring | V-gear med 18° vinkel; kilden plasserer opplysningen under hjelpemaskineri, så det er uklart hva den gjelder. Kontroller mot tegningene av fremdriftsanlegget. |
 | HANSA-generatorer | To selvregulerende trefase vekselstrømsgeneratorer, type SG. 25 4, hver på 27,4 kVA. |
 | Alternative generatorer | To Onan selvregulerende enfase vekselstrømsgeneratorer, hver på 15 kVA, 220 V, 60 Hz; oppgitt som alternativt utstyr i klassen. |
 | Kompressorer | To Wilhelm Poppe GmbH WP 2340 S, hver oppgitt til 127,4 l/min ved 30,3 bar. |

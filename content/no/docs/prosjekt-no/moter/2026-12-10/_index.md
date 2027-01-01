@@ -63,7 +63,7 @@ Prosjektet bør demontere og overhale kompressorene.
 1. Leif Rune, ansvarlig for elektro, bes foreslå hvem som bør overhale generatorene, og om de skal følge hjelpemotorene til Mandal. Svar gjerne innen midten av januar 2027.
 2. Kompressorene demonteres, og remdrift og clutchkobling kontrolleres.
 3. Prosjektet har ansvaret for å løfte ut hjelpemotorene. Hvem som gjør det, og hvordan, avgjøres senere. Løftet er planlagt i april/mai 2027, etter besøket i England.
-   * Det antatte oljereservoaret til V-giret må fjernes først.
+   * Det antatte oljereservoaret til V-gearet må fjernes først.
    * Maskinluken bak luftvernkanonen på akterdekket må løftes av.
    * Vi trenger kranbil.
 

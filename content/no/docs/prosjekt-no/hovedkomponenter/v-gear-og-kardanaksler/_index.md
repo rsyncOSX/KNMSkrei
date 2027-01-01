@@ -1,7 +1,7 @@
 ---
 title: "V-gear og kardanaksler"
 weight: 20
-description: "Ett V-gear (V-drev) per motor, vinkel 18°, utveksling 1:1, med trykk- og temperaturmåling på panelet. Kardanaksel mellom motor og V-gear."
+description: "Ett V-gear per motor, vinkel 18°, utveksling 1:1, med trykk- og temperaturmåling på panelet. Kardanaksel mellom motor og V-gear."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: ikke startet
 merknad: "Koblingen mellom SB motor og V-gearet mangler."

@@ -33,7 +33,7 @@ Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktig
 
 ## 4. Dublering av givere med T-stykker (metode B)
 
-**Trykk (smøreolje, clutch, V-drev, diesel, kjølevæske, ladeluft, startluft):**
+**Trykk (smøreolje, clutch, V-gear, diesel, kjølevæske, ladeluft, startluft):**
 * Monter et **T-stykke** i den eksisterende trykkledningen til originalinstrumentet. Det ene løpet går til originalinstrumentet som før, det andre til en ny **trykktransmitter** (4–20 mA).
 * Sett en **instrumentventil (stengeventil/nålventil)** foran transmitteren, slik at den kan skiftes eller kobles ut uten å påvirke originalinstrumentet.
 * Bruk **pulsdemper (snubber)** der trykket pulserer.
@@ -41,7 +41,7 @@ Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktig
 * **Smøreolje og drivstoff krever ekstra omhu.** Et brudd i et T-stykke eller en slange kan tømme motoren for olje på sekunder. Bruk godkjente høytrykksfittings, sikre mot vibrasjon, og trykkprøv etter montering. Vurder plassering (ved motoruttaket eller ved panelet) ut fra vibrasjon og tilkomst.
 * Velg transmittere med område som dekker originalskalaen (for eksempel 0–15 bar for 0–200 lb/in²) og vis verdiene i STK i **lb/in²**, slik at de kan sammenlignes direkte med originalinstrumentene. Vis bar i tillegg.
 
-**Temperatur (smøreolje inn/ut, kjølevæske, V-drev):**
+**Temperatur (smøreolje inn/ut, kjølevæske, V-gear):**
 * Hvis originalen er **kapillærtermometer**: monter ny **termolomme** i et T-stykke eller en ledig studs i samme rør, med ny Pt100-føler og transmitter.
 * Hvis originalen har **elektrisk giver**: bruk metode A.
 
@@ -90,7 +90,7 @@ Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktig
 | `FO-P` | Drivstofftrykk | Diesel trykk 0–50 lb/in² | B |
 | `CA-P` | Ladelufttrykk | Boost trykk 0–25 lb/in² | B |
 | `CL-P` | Clutchtrykk | Clutch trykk 0–200 lb/in² | B |
-| `VD-P` / `VD-T` | V-drev trykk / temperatur | V-drive trykk / temp | B / A eller B |
+| `VD-P` / `VD-T` | V-gear trykk / temperatur | V-drive trykk / temp | B / A eller B |
 | `RPM` | Turtall | Omdr./min 0–2 400 | A eller B |
 | `RACK` | Pumpeåpning (drivstoffpådrag) | Pumpeåpning 85–155 | A eller B |
 | `EX-A1`…`EX-C6` | Eksostemperatur per sylinder (18) | Pyrometre 0–800 °C | A |
