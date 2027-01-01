@@ -1,7 +1,12 @@
 // Kjører hver natt på Netlify. Bestiller et nytt bygg bare når dagens dato endrer listene på nettstedet,
 // for hver publisering bruker av kvoten hos Netlify. Datoene kommer fra bygg.json, se layouts/home.bygg.json.
 // Tidspunktet står i netlify.toml. Adressen til byggkroken ligger i miljøvariabelen BYGG_HOOK på Netlify.
-export const trengerBygg = ({ bygget, endres }, idag) => endres.some((dag) => dag > bygget && dag <= idag);
+// Høyst tre forsøk per dato, slik at kvoten ikke brukes opp hvis byggene ikke blir publisert.
+const FORSOK = 3;
+const dagerTil = (fra, til) => (Date.parse(til) - Date.parse(fra)) / 86_400_000;
+
+export const trengerBygg = ({ bygget, endres }, idag) =>
+  endres.some((dag) => dag > bygget && dag <= idag && dagerTil(dag, idag) < FORSOK);
 
 export default async () => {
   const krok = process.env.BYGG_HOOK;

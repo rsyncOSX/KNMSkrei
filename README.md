@@ -18,7 +18,7 @@ Sett `baseURL` i `hugo.yaml` til den bekreftede offentlige adressen før publise
 
 ## Automatisk bygg
 
-Lister som «Kommende» og «Hva skjer videre» regnes ut når nettstedet bygges. Netlify sjekker derfor hver natt kl. 03:00 UTC om dagens dato endrer noen av listene, og bygger bare når det trengs. Det er dagen etter et møte, en milepæl eller en ukeplan, og på nyttårsdag. Slik brukes ikke kvoten hos Netlify opp av bygg som ikke endrer noe.
+Lister som «Kommende» og «Hva skjer videre» regnes ut når nettstedet bygges. Netlify sjekker derfor hver natt kl. 03:00 UTC om dagens dato endrer noen av listene, og bygger bare når det trengs. Det er dagen etter et møte, en milepæl eller en ukeplan, og på nyttårsdag. Slik brukes ikke kvoten hos Netlify opp av bygg som ikke endrer noe. Blir et bygg ikke publisert, prøver Netlify høyst tre netter på rad.
 
 - `layouts/home.bygg.json` lager `/bygg.json`, med byggedatoen og dagene listene endrer seg.
 - `netlify/functions/nattbygg.mjs` leser filen og bestiller bygget.
