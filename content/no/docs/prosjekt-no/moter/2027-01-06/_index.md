@@ -1,8 +1,8 @@
 ---
-title: "Befaring med Isegran Fartøyvernsenter 6. januar 2027"
+title: "Møte hos Isegran Fartøyvernsenter 6. januar 2027"
 linkTitle: "6. januar 2027"
 weight: 9629
-description: "Skrog og skroggjennomføringer. KNM Skrei, kl. 11:00–14:00."
+description: "Skrog og skroggjennomføringer. KNM Skrei, kl. 11:00–13:00."
 loggdato: "2027-01-06"
 tema: [Skrog, Propellarrangement, Styrearrangement, Ekshaust og lufttilførsel, Asbest]
 ---
@@ -10,7 +10,7 @@ tema: [Skrog, Propellarrangement, Styrearrangement, Ekshaust og lufttilførsel, 
 | | |
 |---|---|
 | **Dato** | Onsdag 6. januar 2027, kl. 11:00–14:00 |
-| **Sted** | KNM Skrei, flyhangar Karljohansvern |
+| **Sted** | Hos Isegran Fartøyvernsenter |
 | **Fra Isegran** | Andreas Pagander |
 | **Fra SMVS** | Bent Smørsteen, Thomas Evensen |
 
