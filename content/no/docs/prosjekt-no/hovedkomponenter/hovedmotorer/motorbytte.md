@@ -21,7 +21,7 @@ Første utkast, desember 2026. Planen er et hovedtema på [møtet i januar 2027]
 
 ### Funn om bord
 
-- **SB motor:** Minst én bolt i den bakre fundamentlabben er løs, og koblingen mellom motorens uttaksflens og V-gearet mangler. Trolig har noen begynt å ta ut motoren, men gitt opp.
+- **SB motor:** Minst én bolt i den bakre fundamentlabben er løs, og tannhjulskoblingen mellom motorens uttaksflens og kardanakselen mangler. Trolig har noen begynt å ta ut motoren, men gitt opp.
 - **BB motor:** Flere sjøvannsrør under luftkompressoren er løse, og flensboltene er rustet bort.
 
 ## Gangen i arbeidet
@@ -63,7 +63,7 @@ Reservemotoren gjøres klar først. Deretter byttes én side om gangen, SB førs
 
 ### Montering (trinn 5 og 8)
 
-- Skaff den **manglende koblingen** mellom motor og V-gear på SB side.
+- Skaff den **manglende tannhjulskoblingen** mellom motor og kardanaksel på SB side.
 - Bruk **nye bolter** i fundamentlabbene.
 - **Rett opp** motoren mot V-gearet.
 - SB side skal være ferdig før arbeidet på BB side starter.
@@ -91,4 +91,4 @@ Hele arbeidet dokumenteres med bilder og notater, til senere bruk og til dokumen
 - Eksakt motorvekt, løftepunkter, løfteåk og løfteløsning.
 - Verksted for sjekk og overhaling.
 - Prøvestart på land.
-- Manglende kobling mellom motor og V-gear på SB side.
+- Manglende tannhjulskobling mellom motor og kardanaksel på SB side.
