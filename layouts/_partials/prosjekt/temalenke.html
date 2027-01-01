@@ -1,0 +1,2 @@
+{{- /* Navnet på et tema, med lenke til hovedkomponenten når den finnes. */ -}}
+{{- with index (partialCached "prosjekt/komponenter.html" "k") . -}}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{- else -}}{{ . }}{{- end -}}

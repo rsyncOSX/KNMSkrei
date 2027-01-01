@@ -97,24 +97,9 @@ Tallene er fra Tjeld-håndboken og kontrolleres om bord.
 
 ### 2.5 Hovedkomponenter {#liste-hovedkomponenter}
 
-| Komponent | Beskrivelse |
-| :--- | :--- |
-| **Fartøy** | MTB i Tjeld-klassen, bygget av A/S Westermoen Båtbyggeri og Mek Verksted, Mandal, levert 14. januar 1966. Skrognummer P380. Treskrog, 24,5 m og ca. 80 tonn fullastet |
-| **Hovedmotorer** | 2 × Napier Deltic T18-37K. 18 sylindre (3 banker × 6), 36 stempler, 3 veivaksler. Maks. 3 100 bhp ved 2 100 o/min; kontinuerlig effekt, se punkt 2.2. Én innsprøytningspumpe og dyse per sylinder. Trykkluftstart. Tørrvekt med girkasse ca. 6 183 kg |
-| **Girhus** | Modifikasjonsstandard IV + C308-312-313-319. Utveksling 1,8574 : 1 |
-| **Reverseringsgir** | Hydrauliske koblinger |
-| **V-drev** | Ett per motor, vinkel 18°, utveksling 1:1, med trykk- og temperaturmåling på panelet |
-| **Propellaksler** | Braketter og hylse |
-| **Propeller** | Diameter 47″, stigning 62,4″, 120 kg per stk. |
-| **Hjelpemotorer** | Perkins, firesylindret firetakts diesel, 38 BHK ved 1 800 o/min |
-| **Startluftanlegg** | Poppe WP 2340 S-kompressor på hver generator og én startluftbeholder (126,5 l, 30 kg/cm²) per kompressor |
-| **Generatorer** | HANSA SG 25 4, 26 kVA, 440 V, 3-fase, 60 Hz |
-| **Hovedtavle** | Produsent fra Kristiansand. Skrusikringer, pakkebrytere og jordvoltmetre for 440, 220 og 115 V |
-| **Transformatorer** | 440/220 V og 440/115 V |
-| **24 V-anlegg** | Likeretter med trinnkobler og batterier 2 × 12 V, 200 Ah |
-| **Landstrøm** | 440 V 35 A og 220 V 60 A |
-| **Instrumentpanel** | 18 pyrometre per motor (ett per sylinder), målere i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, varsellampe for smøreolje |
-| **Eksosanlegg** | Eksosrør med nyere sølvfarget bekledning. Opprinnelig isolasjon oppgitt som asbestmatter. Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover). |
+Hver hovedkomponent har en egen side med status, oppgaver, møter og planer. Fartøyet er beskrevet i punkt 2.1.
+
+{{< komponenter "beskrivelse" >}}
 
 ## 3. Prinsipper for restaureringen
 
@@ -172,7 +157,7 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 ### 6.1 Løft og løfteutstyr
 * **Tiltak:**
-  1. Hovedmotorene (ca. 6,2 tonn tørrvekt, punkt 2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}}).
+  1. Hovedmotorene (ca. 6,2 tonn tørrvekt, punkt 2.2) løftes én om gangen, etter [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/motorbytte.md" >}}).
   2. Velg løfteløsning (for eksempel mobilkran), løftevei og løfteåk.
   3. Bekreft vekten av motor med girkasse (ca. 6 183 kg tørr ifølge Deltic-manualen), og fastsett vekten av V-drevet. Ta med væsker og løfteutstyr i beregningen.
   4. Lag løfteplan med sertifisert løfteansvarlig.
@@ -197,7 +182,7 @@ Hovedmotorene følger en egen plan (punkt 7.1).
 
 ### 7.1 Hovedmotorer (2 × Napier Deltic T18-37K)
 
-[Se egen plan for hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/overhalinghovedmotor.md" >}}).
+[Se egen plan for hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/overhalinghovedmotor.md" >}}).
 
 
 ### 7.2 Kraftoverføring: reverseringsgir, V-drev og aksellinjer
@@ -342,7 +327,7 @@ Oppretting av aksellinjen og prøving av fremdrift skjer etter sjøsetting.
 * Felles oversikt over delenumre, beholdning, lagersted og ansvar. Prioriter etter kritikalitet og leveringstid.
 * Mange pakninger og tetninger må trolig lages etter prøver.
 * Skill mellom verktøy om bord og verkstedutstyr på land. Avklar hva som skal finnes i **Horten og Mandal**.
-* Reservemotorer: se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}}).
+* Reservemotorer: se [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/motorbytte.md" >}}).
 
 ## 13. Risikoer og åpne spørsmål
 

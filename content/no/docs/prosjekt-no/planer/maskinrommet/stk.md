@@ -3,7 +3,7 @@ title: "Skipsteknisk kontrollsystem (STK)"
 linkTitle: "STK"
 weight: 10
 description: "Formål, tilkobling, signalliste, arkitektur og gjennomføring av STK. Kapittel 8 i maskinromsplanen."
-tema: [Hovedmotorer, Hjelpemotorer]
+tema: [Instrumentering og STK, Hovedmotorer, Hjelpemotorer]
 ---
 
 Dette er kapittel 8 i [planen for maskinrommet]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}). Henvisninger til andre punktnumre gjelder den planen.

@@ -1,0 +1,11 @@
+{{- /* Returnerer tema som liste. «tema» i datafilene kan være ett navn eller flere. */ -}}
+{{- $ut := slice -}}
+{{- with . -}}{{- if reflect.IsSlice . -}}{{- $ut = . -}}{{- else -}}{{- $ut = slice . -}}{{- end -}}{{- end -}}
+{{- range $ut -}}
+  {{- if not (index site.Taxonomies.tema (anchorize .)) -}}
+    {{- if not (index (partialCached "prosjekt/komponenter.html" "k") .) -}}
+      {{- warnf "Ukjent tema %q i data/. Bruk navnet på en hovedkomponent, eller et tema som finnes på en side" . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $ut -}}

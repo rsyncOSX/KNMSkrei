@@ -1,0 +1,6 @@
+{{- /* Returnerer hovedkomponentene som navn -> side. */ -}}
+{{- $d := dict -}}
+{{- with site.GetPage "/docs/prosjekt-no/planer/hovedkomponenter" -}}
+  {{- range .Pages -}}{{- $d = merge $d (dict .Title .) -}}{{- end -}}
+{{- end -}}
+{{- return $d -}}

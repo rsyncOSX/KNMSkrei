@@ -3,12 +3,14 @@
 # dato:   første dag, ÅÅÅÅ-MM-DD
 # slutt:  siste dag (kan utelates)
 # vis:    tekst i stedet for datoen, når tidspunktet er omtrentlig (kan utelates)
+# tema:   hovedkomponentene den gjelder (kan utelates)
 # tittel, tekst og lenke (tekst og lenke kan utelates)
 
 - dato: 2027-03-04
   slutt: 2027-03-07
   tittel: Besøk hos Deltic-miljøet i England
   tekst: Spørsmålene sendes et par uker før besøket.
+  tema: Hovedmotorer
   lenke: /docs/prosjekt-no/planer/2027-vinter-vaar/besok-england.md
 
 - dato: 2027-04-01
@@ -16,4 +18,5 @@
   vis: April/mai
   tittel: Løft av hjelpemotorer og generatorer
   tekst: Nordic Crane trenger omtrent én ukes varsel.
+  tema: [Hjelpemotorer, Generatorer]
   lenke: /docs/prosjekt-no/planer/2027-vinter-vaar/var-2027.md

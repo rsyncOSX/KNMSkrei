@@ -5,7 +5,7 @@ weight: 9631
 description: "Befaringer med Isegran og Engelsviken, og planlegging av dugnaden i vår."
 loggdato: "2027-01-04"
 loggslutt: "2027-01-10"
-tema: [Verksted, Skrog, Propeller og ror, Hjelpemotorer]
+tema: [Hovedmotorer, Hjelpemotorer, Generatorer, Propellaksler, Propeller, Ror og styremaskin, Skrog, Verksted]
 ---
 
 ## Dette skjer
@@ -21,7 +21,7 @@ Verksted for overhaling av hovedmotorer. Det er kostbart og tidkrevende å etabl
 *Tentativ plan*
 
 Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen (teltet) inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren.
-Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/verkstedtelt.md" >}}).
+Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/verkstedtelt.md" >}}).
 
 ## 2. Planlegge dugnad
 

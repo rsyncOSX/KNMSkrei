@@ -13,11 +13,11 @@ Legg til en blokk i `data/oppgaver.yaml`. Når noe er gjort, endrer du bare `sta
   hvem: Leif Rune Olsen
   frist: 2027-01-15     # kan utelates
   status: åpen          # åpen, pågår, venter eller utført
-  tema: Hjelpemotorer
+  tema: [Generatorer, Hjelpemotorer]   # én eller flere hovedkomponenter
   fra: 2026-12-10       # datoen for møtet, eller mandagen i ukeplanen
 ```
 
-Oppgaven vises på Oppgaver, på siden for møtet og i ukeplanen for uken med fristen. Oppgaver som pågår, følger med fra uke til uke.
+Oppgaven vises på Oppgaver, på sidene for hovedkomponentene, på siden for møtet og i ukeplanen for uken med fristen. Oppgaver som pågår, følger med fra uke til uke.
 
 Har teksten et kolon, må den stå i anførselstegn: `oppgave: "Kopiere manualer: tre av hver"`.
 
@@ -37,6 +37,22 @@ npm run ny:mote 2027-02-25
 
 Fyll inn sted, deltakere og agenda. Etter møtet skriver du referatet på samme side, og legger oppgavene i `data/oppgaver.yaml`. Dagen etter flyttes møtet fra Kommende til Gjennomført.
 
+## Koble noe til en hovedkomponent
+
+Skriv navnet på komponenten i `tema`, nøyaktig som i tittelen på siden. Det gjelder møter, ukeplaner, planer, oppgaver, milepæler og nyheter.
+
+```yaml
+tema: [Hovedmotorer, Propellaksler]
+```
+
+Da vises det på komponentens side. Andre tema, som Asbest og Manualer, kan brukes i tillegg.
+
+## Ny hovedkomponent
+
+```bash
+npm run ny:komponent "Drivstoffanlegg"
+```
+
 ## Ny milepæl
 
 Legg til en blokk i `data/milepaeler.yaml`, for ting som ikke er møter.
@@ -45,12 +61,13 @@ Legg til en blokk i `data/milepaeler.yaml`, for ting som ikke er møter.
 - dato: 2027-03-04
   slutt: 2027-03-07
   tittel: Besøk hos Deltic-miljøet i England
+  tema: Hovedmotorer
 ```
 
 ## Ny status
 
 - **Kort status og fase:** endre `description` og `fase` øverst i `content/no/docs/prosjekt-no/_index.md`.
-- **Status per område:** endre teksten i `data/omrader.yaml`.
+- **Status for en hovedkomponent:** endre `status`, `na` og `neste` øverst på komponentens egen side, for eksempel `planer/hovedkomponenter/hovedmotorer/_index.md`.
 - **Siste nytt:** legg til en blokk i `data/nytt.yaml`.
 
 Datoene regnes ut når nettstedet bygges. Lister som avhenger av dagens dato, endres derfor først ved neste bygg.

@@ -1,7 +1,7 @@
 ---
 title: "Planer"
 weight: 30
-description: "Fasene i prosjektet og planene for hvert område."
+description: "Fasene i prosjektet og planene for hovedkomponentene."
 ---
 
 Her legger vi ut **hovedplaner** og **milepæler** i prosjektet. De oppdateres etter hvert som vi får mer kunnskap om hva som må gjøres i delprosjektet.
@@ -10,4 +10,4 @@ Her legger vi ut **hovedplaner** og **milepæler** i prosjektet. De oppdateres e
 
 {{< faser "tabell" >}}
 
-## Planer per område
+## Planer

@@ -4,7 +4,7 @@ linkTitle: "28. januar 2027"
 weight: 9607
 description: "Hovedplan for motorbytte, hjelpemotorer og besøket i England. Aktre messe, kl. 12:00–15:00."
 loggdato: "2027-01-28"
-tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
+tema: [Hovedmotorer, Hjelpemotorer, Generatorer, Startluftanlegg, Eksosanlegg, Skrog, Asbest, Manualer, Verksted]
 ---
 
 | | |
@@ -19,7 +19,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
 1. Velkommen og godkjenning av [referatet fra 10. desember 2026]({{< relref "/docs/prosjekt-no/moter/2026-12-10/_index.md" >}})
 2. Hovedmotorer
    - 2.1 Status for motoren på Marinemuseet (MMU). Søknaden om permanent utlån er sendt til og mottatt av [Forsvarshistorisk museum](https://www.forsvarshistoriskmuseum.no) (FhM), saksnummer 26/01508.
-   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}})
+   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/motorbytte.md" >}})
    {.agenda-sub}
 3. Oppfølging fra forrige møte
    - 3.1 Asbestsanering og oppmåling av isolasjonsmatter (Isegran). Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).

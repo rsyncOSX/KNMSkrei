@@ -23,11 +23,12 @@ Innholdet ligger i `content/no/`. Prosjektsidene ligger i `docs/prosjekt-no/`:
 - `planer/`: planer, ordnet etter tema.
 - `ukeplaner/` og `moter/`: ukeplaner og møter, ordnet etter dato.
 
-Oppgaver, milepæler, områdestatus, nyheter og faser ligger i `data/`. Nye sider lages med:
+Oppgaver, milepæler, nyheter og faser ligger i `data/`. Hver hovedkomponent har en side under `planer/hovedkomponenter/`, med status i front matter. Nye sider lages med:
 
 ```sh
 npm run ny:uke 2027-2
 npm run ny:mote 2027-02-25
+npm run ny:komponent "Drivstoffanlegg"
 ```
 
 Se `content/no/docs/prosjekt-no/nytt.md` for hele veiledningen. Lister som avhenger av dagens dato, beregnes når nettstedet bygges.

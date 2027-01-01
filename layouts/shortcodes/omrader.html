@@ -1,6 +1,0 @@
-{{- /* Status per område fra data/omrader.yaml. Bruk: {{< omrader >}} */ -}}
-<div class="table-responsive"><table class="table omrader"><thead><tr><th>Område</th><th>Status</th><th>Nå</th><th>Neste steg</th></tr></thead><tbody>
-{{- range hugo.Data.omrader }}
-<tr><td>{{ if .lenke }}<a href="{{ relref $.Page .lenke }}">{{ .tema }}</a>{{ else }}{{ .tema }}{{ end }}</td><td>{{ partial "prosjekt/merke.html" .status }}</td><td>{{ .na }}</td><td>{{ .neste }}</td></tr>
-{{- end }}
-</tbody></table></div>

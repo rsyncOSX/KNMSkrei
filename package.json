@@ -14,6 +14,7 @@
     "serve": "node scripts/hugo.mjs server --buildDrafts",
     "ny:uke": "node scripts/ny.mjs uke",
     "ny:mote": "node scripts/ny.mjs mote",
+    "ny:komponent": "node scripts/ny.mjs komponent",
     "update:docsy:pack": "hugo mod npm pack"
   },
   "devDependencies": {

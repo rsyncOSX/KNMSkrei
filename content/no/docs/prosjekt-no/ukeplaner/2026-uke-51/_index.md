@@ -5,7 +5,7 @@ weight: 9652
 description: "Oppdrag og oppgaver for uke 51 og 52, 2026."
 loggdato: "2026-12-14"
 loggslutt: "2026-12-27"
-tema: [Verksted, Skrog, Propeller og ror]
+tema: [Hovedmotorer, Verksted]
 ---
 
 {{% alert title="Utkast" color="warning" %}}
@@ -17,7 +17,7 @@ Verksted for overhaling av hovedmotorer. Det er kostbart og tidkrevende å etabl
 *Tentativ plan*
 
 Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen (teltet) inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren.
-Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/verkstedtelt.md" >}}).
+Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/verkstedtelt.md" >}}).
 
 ## 2. Behov for utstyr og tjenester
 

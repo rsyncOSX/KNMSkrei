@@ -1,0 +1,78 @@
+{{- /* Oppgavetabell fra data/oppgaver.yaml. Brukes av shortcodene oppgaver og komponent.
+visning: side, apne, alle eller komponent. side: siden tabellen står på. */ -}}
+{{- $visning := .visning | default "side" -}}
+{{- $idag := now.Format "2006-01-02" -}}
+{{- $side := .side -}}
+{{- $start := "" -}}{{- with $side.Params.loggdato -}}{{- $start = time.Format "2006-01-02" . -}}{{- end -}}
+{{- $slutt := "" -}}{{- with $side.Params.loggslutt -}}{{- $slutt = time.Format "2006-01-02" . -}}{{- end -}}
+
+{{- /* Kildesidene, slått opp på dato */ -}}
+{{- $kilder := dict -}}
+{{- range where site.Pages ".Params.loggdato" "!=" nil -}}
+  {{- $kilder = merge $kilder (dict (time.Format "2006-01-02" .Params.loggdato) .) -}}
+{{- end -}}
+
+{{- $alle := slice -}}
+{{- range $nr, $o := hugo.Data.oppgaver -}}
+  {{- if not (and .oppgave .status) -}}{{- errorf "Oppgave nr. %d i data/oppgaver.yaml mangler oppgave eller status" (add $nr 1) -}}{{- end -}}
+  {{- $frist := "" -}}{{- with .frist -}}{{- $frist = time.Format "2006-01-02" . -}}{{- end -}}
+  {{- $fra := "" -}}{{- with .fra -}}{{- $fra = time.Format "2006-01-02" . -}}{{- end -}}
+  {{- if and $fra (not (index $kilder $fra)) -}}{{- warnf "Oppgaven %q viser til %s, men det finnes ikke noe møte eller noen ukeplan med den datoen" .oppgave $fra -}}{{- end -}}
+  {{- $status := lower .status -}}
+  {{- $orden := index (dict "venter" 1 "åpen" 2 "pågår" 3 "utført" 4) $status | default 5 -}}
+  {{- $alle = $alle | append (dict "oppgave" .oppgave "hvem" (.hvem | default "Ikke satt") "tema" (partial "prosjekt/temaliste.html" .tema) "status" $status "frist" $frist "fra" $fra "apen" (ne $status "utført") "sortering" (printf "%s-%d-%03d" ($frist | default "9999") $orden $nr)) -}}
+{{- end -}}
+{{- $alle = sort $alle "sortering" -}}
+{{- $apne := where $alle "apen" true -}}
+
+{{- $liste := slice -}}
+{{- $tom := "Ingen oppgaver er lagt inn ennå." -}}
+{{- if eq $visning "alle" -}}
+  {{- $liste = $alle -}}
+{{- else if eq $visning "apne" -}}
+  {{- $liste = first 5 $apne -}}
+{{- else if $slutt -}}
+  {{- /* Ukeplan: det som kom til denne uken. Før uken er over, også det som pågår eller har frist. */ -}}
+  {{- range $alle -}}
+    {{- $nyIUken := and .fra (ge .fra $start) (le .fra $slutt) -}}
+    {{- $fristIUken := and .frist (ge .frist $start) (le .frist $slutt) -}}
+    {{- $folgerMed := and (ge $slutt $idag) .apen (or (eq .status "pågår") (and .frist (lt .frist $start))) -}}
+    {{- if or $nyIUken $fristIUken $folgerMed -}}{{- $liste = $liste | append . -}}{{- end -}}
+  {{- end -}}
+{{- else if $start -}}
+  {{- $liste = where $alle "fra" $start -}}
+{{- else if eq $visning "komponent" -}}
+  {{- range $alle -}}{{- if in .tema $side.Title -}}{{- $liste = $liste | append . -}}{{- end -}}{{- end -}}
+{{- else -}}
+  {{- errorf "{{< oppgaver >}} på %s trenger «alle» eller «apne», siden siden ikke har loggdato" $side.Path -}}
+{{- end -}}
+
+{{- if eq $visning "apne" }}
+<p><strong>{{ len $apne }} {{ cond (eq (len $apne) 1) "åpen oppgave" "åpne oppgaver" }}:</strong> {{ len (where $apne "status" "pågår") }} pågår, {{ len (where $apne "status" "venter") }} venter og {{ len (where $apne "status" "åpen") }} er ikke startet. {{ len (where $apne "frist" "") }} mangler frist.</p>
+{{- end }}
+{{- if eq $visning "alle" }}
+<div class="oppgave-filter" hidden>
+{{- range slice (dict "navn" "Ansvarlig" "felt" "hvem") (dict "navn" "Komponent eller tema" "felt" "tema") }}
+<label>{{ .navn }} <select class="form-select" data-felt="{{ .felt }}"><option value="">Alle</option>
+{{- $verdier := slice -}}{{- $felt := .felt -}}
+{{- range $alle -}}{{- $v := index . $felt -}}{{- if reflect.IsSlice $v -}}{{- range $v -}}{{- $verdier = $verdier | append . -}}{{- end -}}{{- else -}}{{- $verdier = $verdier | append $v -}}{{- end -}}{{- end -}}
+{{- range sort (uniq $verdier) }}<option>{{ . }}</option>{{ end }}</select></label>
+{{- end }}
+<label>Status <select class="form-select" data-felt="status"><option value="apne">Alle åpne</option><option value="åpen">Åpen</option><option value="pågår">Pågår</option><option value="venter">Venter</option><option value="utført">Utført</option><option value="">Alle</option></select></label>
+</div>
+<p class="oppgave-antall" role="status"></p>
+{{- end }}
+{{- if $liste }}
+<div class="table-responsive"><table class="table oppgaver"><thead><tr><th>Oppgave</th><th>Ansvarlig</th><th>Frist</th><th>Status</th></tr></thead><tbody>
+{{- range $liste }}
+<tr data-hvem="{{ .hvem }}" data-tema="{{ delimit .tema "|" }}" data-status="{{ .status }}"><td>{{ .oppgave | markdownify }}<small>{{ range $i, $t := .tema }}{{ if $i }}, {{ end }}{{ if eq $t $side.Title }}{{ $t }}{{ else }}{{ partial "prosjekt/temalenke.html" $t }}{{ end }}{{ end }}{{ with index $kilder .fra }}{{ if ne . $side }} · <a href="{{ .RelPermalink }}">{{ cond (isset .Params "loggslutt") "" "Møtet " }}{{ .LinkTitle }}</a>{{ end }}{{ end }}</small></td><td>{{ .hvem }}</td><td>{{ if .frist }}{{ partial "prosjekt/dato.html" (dict "fra" .frist) }}{{ if and .apen (lt .frist $idag) }}<br><strong>Forfalt</strong>{{ end }}{{ else }}<span class="text-body-secondary">Ikke satt</span>{{ end }}</td><td>{{ partial "prosjekt/merke.html" .status }}</td></tr>
+{{- end }}
+</tbody></table></div>
+{{- else if ne $visning "komponent" }}
+<p>{{ $tom }}</p>
+{{- end }}
+{{- if eq $visning "alle" }}
+{{- with resources.Get "js/oppgaver.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{- end }}
+{{- end -}}

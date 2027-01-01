@@ -32,9 +32,9 @@ menu:
 
 [Se alle oppgavene]({{< relref "/docs/prosjekt-no/oppgaver.md" >}})
 
-## Status per område
+## Status per hovedkomponent
 
-{{< omrader >}}
+{{< komponenter "aktive" >}}
 
 ## Siste nytt
 

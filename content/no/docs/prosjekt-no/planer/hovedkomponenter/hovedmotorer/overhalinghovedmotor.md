@@ -12,7 +12,7 @@ Første utkast til plan for full overhaling av hovedmotorene. Vedlikeholdsmanual
 
 **Viktigste risiko i prosjektet.** Motorene kan ikke erstattes, det finnes få deler, og vedlikehold krever praktisk Deltic-erfaring.
 
-**Hovedmotorene løftes ut.** De statussjekkes ikke om bord; alt arbeid gjøres på land. Rekkefølge, reservemotor og prøvestart står i [plan for bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}}).
+**Hovedmotorene løftes ut.** De statussjekkes ikke om bord; alt arbeid gjøres på land. Rekkefølge, reservemotor og prøvestart står i [plan for bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/motorbytte.md" >}}).
 
 **Om bord før løft:** Registrer skilt, serienumre og modifikasjonsstandard for begge motorer og girhus.
 

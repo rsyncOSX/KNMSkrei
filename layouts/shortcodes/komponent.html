@@ -1,0 +1,62 @@
+{{- /* Alt om én hovedkomponent: status, oppgaver, hva som skjer videre, historikk og planer.
+Seksjoner uten innhold utelates. Bruk {{% komponent %}}, slik at overskriftene kommer med i innholdslisten.
+Resultatet går gjennom markdown, og kan derfor ikke ha tomme linjer inne i HTML-blokkene. */ -}}
+{{- $side := .Page -}}
+{{- $navn := .Page.Title -}}
+{{- $idag := now.Format "2006-01-02" -}}
+{{- $seksjoner := slice -}}
+
+{{- $oppgaver := partial "prosjekt/oppgaver.html" (dict "side" $side "visning" "komponent") -}}
+{{- $seksjoner = $seksjoner | append (dict "tittel" "Oppgaver" "innhold" $oppgaver) -}}
+
+{{- $hendelser := partial "prosjekt/hendelser.html" . -}}
+{{- $videre := "" -}}
+{{- $tidligere := slice -}}
+{{- range $hendelser -}}
+  {{- if in .tema $navn -}}
+    {{- if ge .til $idag -}}{{- $videre = print $videre (partial "prosjekt/rad.html" .) -}}
+    {{- else -}}{{- $tidligere = $tidligere | append . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $seksjoner = $seksjoner | append (dict "tittel" "Hva skjer videre" "innhold" $videre) -}}
+
+{{- range (site.GetPage "/docs/prosjekt-no/ukeplaner").Pages -}}
+  {{- if and .Params.loggdato (in (.Params.tema | default slice) $navn) -}}
+    {{- $fra := time.Format "2006-01-02" .Params.loggdato -}}
+    {{- $tidligere = $tidligere | append (dict "fra" $fra "dato" (partial "prosjekt/dato.html" (dict "fra" $fra "til" .Params.loggslutt)) "tittel" .Title "tekst" .Description "url" .RelPermalink) -}}
+  {{- end -}}
+{{- end -}}
+{{- range hugo.Data.nytt -}}
+  {{- if in (partial "prosjekt/temaliste.html" .tema) $navn -}}
+    {{- $fra := time.Format "2006-01-02" .dato -}}
+    {{- $url := "" -}}{{- with .lenke -}}{{- $url = relref site.Home . -}}{{- end -}}
+    {{- $tidligere = $tidligere | append (dict "fra" $fra "dato" (partial "prosjekt/dato.html" (dict "fra" $fra)) "tittel" .tittel "tekst" .tekst "url" $url) -}}
+  {{- end -}}
+{{- end -}}
+{{- $logg := "" -}}
+{{- range sort $tidligere "fra" "desc" -}}{{- $logg = print $logg (partial "prosjekt/rad.html" .) -}}{{- end -}}
+{{- $seksjoner = $seksjoner | append (dict "tittel" "Møter, ukeplaner og nytt" "innhold" $logg) -}}
+
+{{- $planer := "" -}}
+{{- range (site.GetPage "/docs/prosjekt-no/planer").RegularPagesRecursive -}}
+  {{- if in (.Params.tema | default slice) $navn -}}
+    {{- $planer = print $planer (printf "<li><a href=%q>%s</a>: %s</li>" .RelPermalink .Title .Description) -}}
+  {{- end -}}
+{{- end -}}
+{{- with $planer -}}{{- $planer = printf "<ul>%s</ul>" . -}}{{- end -}}
+{{- $seksjoner = $seksjoner | append (dict "tittel" "Planer" "innhold" $planer) -}}
+
+{{- with .Page.Params -}}
+<p>{{ partial "prosjekt/merke.html" (.status | default "ikke startet") }}</p>
+{{- with .na }}<p><strong>Nå:</strong> {{ . | markdownify }}</p>{{ end }}
+{{- with .neste }}<p><strong>Neste steg:</strong> {{ . | markdownify }}</p>{{ end }}
+{{- end }}
+{{ range $seksjoner }}
+{{- $innhold := trim (replaceRE `\n\s*\n` "\n" (string .innhold)) "\n " -}}
+{{- if $innhold }}
+
+## {{ .tittel }}
+
+{{ $innhold | safeHTML }}
+{{ end -}}
+{{- end }}

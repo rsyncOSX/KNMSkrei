@@ -11,7 +11,7 @@
     for (const rad of rader) {
       const vis = valg.every(({ value, dataset }) => {
         const verdi = rad.dataset[dataset.felt];
-        return value === 'apne' ? verdi !== 'utført' : !value || verdi === value;
+        return value === 'apne' ? verdi !== 'utført' : !value || verdi.split('|').includes(value);
       });
       rad.hidden = !vis;
       if (vis) n += 1;

@@ -1,0 +1,35 @@
+{{- /* Hovedkomponentene, hentet fra sidene under planer/hovedkomponenter/.
+{{< komponenter >}}                status for alle
+{{< komponenter "aktive" >}}       status for dem arbeidet har startet på
+{{< komponenter "beskrivelse" >}}  navn og beskrivelse */ -}}
+{{- $visning := .Get 0 | default "alle" -}}
+{{- $del := site.GetPage "/docs/prosjekt-no/planer/hovedkomponenter" -}}
+{{- $alle := $del.Pages.ByWeight -}}
+{{- if eq $visning "beskrivelse" -}}
+<div class="table-responsive"><table class="table"><thead><tr><th>Komponent</th><th>Beskrivelse</th></tr></thead><tbody>
+{{- range $alle }}
+<tr><td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td><td>{{ .Description }}</td></tr>
+{{- end }}
+</tbody></table></div>
+{{- else -}}
+{{- $apne := dict -}}
+{{- range hugo.Data.oppgaver -}}
+  {{- if ne (lower .status) "utført" -}}
+    {{- range partial "prosjekt/temaliste.html" .tema -}}{{- $apne = merge $apne (dict . (add (index $apne . | default 0) 1)) -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $ventende := 0 -}}
+<div class="table-responsive"><table class="table omrader"><thead><tr><th>Hovedkomponent</th><th>Status</th><th>Nå</th><th>Neste steg</th><th>Åpne oppgaver</th></tr></thead><tbody>
+{{- range $alle }}
+{{- $status := lower (.Params.status | default "ikke startet") -}}
+{{- if and (eq $visning "aktive") (eq $status "ikke startet") -}}
+{{- $ventende = add $ventende 1 -}}
+{{- else }}
+<tr><td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td><td>{{ partial "prosjekt/merke.html" $status }}</td><td>{{ .Params.na }}</td><td>{{ .Params.neste }}</td><td>{{ index $apne .Title | default 0 }}</td></tr>
+{{- end -}}
+{{- end }}
+</tbody></table></div>
+{{- if eq $visning "aktive" }}
+<p>{{ with $ventende }}{{ . }} hovedkomponenter er ikke startet. {{ end }}<a href="{{ $del.RelPermalink }}">Se alle hovedkomponentene</a></p>
+{{- end }}
+{{- end -}}
