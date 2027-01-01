@@ -1,5 +1,5 @@
 {{- /* Ukeplanene, nyeste først. Tar med sider som har loggdato i front matter. Bruk: {{< ukeplaner >}} */ -}}
-{{- $sider := (site.GetPage "/docs/prosjekt-no/ukeplaner").Pages -}}
+{{- $sider := (site.GetPage "/docs/prosjekt-no/planer/ukeplaner").Pages -}}
 {{- range $sider -}}
   {{- if not .Params.loggdato -}}{{- warnf "%s mangler loggdato og vises ikke i listene" .Path -}}{{- end -}}
 {{- end -}}

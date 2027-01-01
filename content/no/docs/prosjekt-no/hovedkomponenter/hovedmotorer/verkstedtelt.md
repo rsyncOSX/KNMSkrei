@@ -6,7 +6,7 @@ description: "Forslag til plassbehov og innredning av verkstedteltet i Hangar B,
 tema: [Verksted, Hovedmotorer]
 ---
 
-**Gjelder:** oppgavene om plassbehov og innredning i [ukeplanen for uke 51 og 52]({{< relref "/docs/prosjekt-no/ukeplaner/2026-uke-51/_index.md" >}}).
+**Gjelder:** oppgavene om plassbehov og innredning i [ukeplanen for uke 51 og 52]({{< relref "/docs/prosjekt-no/planer/ukeplaner/2026-uke-51/_index.md" >}}).
 
 {{% alert title="Utkast" color="warning" %}}
 Dette er et forslag til diskusjon. Mål og vekter må kontrolleres mot Napier-dokumentasjonen før noe bestilles. Se [Åpne punkter](#åpne-punkter).

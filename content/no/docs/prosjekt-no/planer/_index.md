@@ -1,13 +1,13 @@
 ---
 title: "Planer"
-weight: 30
-description: "Fasene i prosjektet og planene for periodene framover."
+weight: 10
+description: "Ukeplaner, planer for periodene framover og fasene i prosjektet."
 ---
 
-Her legger vi ut **hovedplaner** og **milepæler** i prosjektet. De oppdateres etter hvert som vi får mer kunnskap om hva som må gjøres i delprosjektet.
+Planene oppdateres etter hvert som vi får mer kunnskap om hva som må gjøres.
 
 ## Faser
 
 {{< faser "tabell" >}}
 
-## Planer
+## Ukeplaner og planer

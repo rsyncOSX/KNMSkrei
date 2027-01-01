@@ -1,6 +1,6 @@
 ---
-title: "Felles retningslinjer"
-weight: 10
+title: "Retningslinjer"
+weight: 40
 description: "Prinsipper, sikkerhet, dokumentasjon, foto og merking, og miljøkontroll. Gjelder for alle hovedkomponentene."
 ---
 

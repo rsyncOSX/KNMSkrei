@@ -1,6 +1,6 @@
 ---
 title: "Ukeplaner"
-weight: 10
+weight: 5
 description: "Hva som skjer uke for uke, nyeste først."
 no_list: true
 ---

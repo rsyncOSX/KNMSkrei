@@ -20,8 +20,10 @@ Sett `baseURL` i `hugo.yaml` til den bekreftede offentlige adressen før publise
 
 Innholdet ligger i `content/no/`. Prosjektsidene ligger i `docs/prosjekt-no/`:
 
-- `planer/`: planer, ordnet etter tema.
-- `ukeplaner/` og `moter/`: ukeplaner og møter, ordnet etter dato.
+- `planer/`: ukeplaner og planer for periodene framover.
+- `moter/`: møter og befaringer, ordnet etter dato.
+- `hovedkomponenter/`: én side per hovedkomponent.
+- `retningslinjer.md`: felles regler for arbeidet.
 
 Oppgaver, milepæler, nyheter og faser ligger i `data/`. Hver hovedkomponent har en side under `hovedkomponenter/`, med status i front matter. Nye sider lages med:
 
