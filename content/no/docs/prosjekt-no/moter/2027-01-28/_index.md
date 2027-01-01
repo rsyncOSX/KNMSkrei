@@ -22,7 +22,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Startluftsystem, Ekshaust 
    - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/motorbytte.md" >}})
    {.agenda-sub}
 3. Oppfølging fra forrige møte
-   - 3.1 Asbestsanering og oppmåling av isolasjonsmatter (Isegran). Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).
+   - 3.1 Oppmåling av isolasjonsmatter (Isegran). Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).
    - 3.2 Kopiering og digitalisering av manualene
    - 3.3 Generatorene: hvem overhaler, og skal de følge hjelpemotorene til Mandal? (Leif Rune)
    - 3.4 Kontakt med Sverre (svela.no) om deler, propellaksler og motorer
@@ -51,8 +51,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Startluftsystem, Ekshaust 
    {.agenda-sub}
 8. Andre arbeider på Skrei
    - 8.1 Skrogarbeider
-   - 8.2 Asbestsanering. Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).
-   - 8.3 Andre planlagte aktiviteter
+   - 8.2 Andre planlagte aktiviteter
    {.agenda-sub}
 9. Fotografering og merking
    - 9.1 Utstyr må fotograferes og merkes når demonteringen om bord begynner

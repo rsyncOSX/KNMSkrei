@@ -53,17 +53,17 @@ Isegran vurderer KNM Skrei til å være i forholdsvis god stand, men mener noen 
 
 - Noe innredning demonteres og monteres igjen, om det trengs for å komme til skruene fra innsiden.
 
-## Tilleggsoppdrag til Isegran: asbestsanering
+## Tilleggsoppdrag til Isegran: oppmåling av isolasjonsmatter
 
-*Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
-
-Asbestsanering i **maskinrommet og styremaskinrommet**. Arbeidet gjelder:
+Demontering og oppmåling av isolasjonsmattene i **maskinrommet og styremaskinrommet**. Arbeidet gjelder:
 
 - ekshaust på hovedmotorene
 - ekshaust på hjelpemotorene
 - isolasjon på kompressorer og turbiner
 
 Mattene må tas av og måles opp, eller det må lages maler, fordi vi trenger ny isolasjon. Vi spør om Isegran også kan skaffe den.
+
+Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover). Materialer som ikke er prøvetatt, behandles som mulig asbest, se [reglene]({{< relref "/docs/prosjekt-no/retningslinjer.md" >}}#asbest-og-andre-farlige-materialer).
 
 ## Oppgaver fra befaringen
 
