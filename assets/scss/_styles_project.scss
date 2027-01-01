@@ -134,15 +134,12 @@
 }
 
 @include media-breakpoint-down(md) {
-  .oppgaver, .omrader, .steg {
+  .oppgaver, .steg {
     thead { display: none; }
     tr:not([hidden]) { display: block; padding: .75rem 0; border-bottom: 1px solid var(--bs-border-color); }
     td { display: block; padding: .1rem 0 !important; border: 0; background: none !important; box-shadow: none !important; }
   }
   .oppgaver td:nth-child(3)::before { content: "Frist: "; }
-  .omrader td:nth-child(4):not(:empty)::before { content: "Nå: "; }
-  .omrader td:nth-child(5):not(:empty)::before { content: "Neste: "; }
-  .omrader td:nth-child(6)::before { content: "Åpne oppgaver: "; }
 }
 
 // /docs/ er forelder til prosjektet, men skal ikke stå som aktiv i toppmenyen der

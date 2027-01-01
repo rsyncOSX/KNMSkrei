@@ -89,7 +89,7 @@ steg:
   - navn: Løfte ut        # uten status: ikke startet
 ```
 
-Samlet status, antall utførte steg, hva som skjer nå, og neste steg regnes ut fra listen og vises på Status og Hovedkomponenter. Bruk stegene til de store milepælene, helst fire til åtte. Det som har ansvarlig og frist, er en oppgave.
+Samlet status regnes ut fra listen og vises på Status og Hovedkomponenter. Bruk stegene til de store milepælene, helst fire til åtte. Det som har ansvarlig og frist, er en oppgave.
 
 ## Annen status
 

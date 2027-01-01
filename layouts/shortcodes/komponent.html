@@ -12,7 +12,7 @@ Resultatet går gjennom markdown, og kan derfor ikke ha tomme linjer inne i HTML
   {{- range . -}}
     {{- $rader = printf "%s<tr><td>%s</td><td>%s</td><td>%s</td></tr>" $rader (.navn | markdownify) (partial "prosjekt/merke.html" (.status | default "ikke startet")) (.merknad | default "" | markdownify) -}}
   {{- end -}}
-  {{- $status := printf "<p>%s %d av %d steg er utført.</p><div class=\"table-responsive\"><table class=\"table steg\"><thead><tr><th>Steg</th><th>Status</th><th>Merknad</th></tr></thead><tbody>%s</tbody></table></div>" (partial "prosjekt/merke.html" $s.status) $s.utfort $s.antall $rader -}}
+  {{- $status := printf "<p>%s</p><div class=\"table-responsive\"><table class=\"table steg\"><thead><tr><th>Steg</th><th>Status</th><th>Merknad</th></tr></thead><tbody>%s</tbody></table></div>" (partial "prosjekt/merke.html" $s) $rader -}}
   {{- $seksjoner = $seksjoner | append (dict "tittel" "Status" "innhold" $status) -}}
 {{- end -}}
 
