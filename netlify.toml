@@ -8,3 +8,7 @@ NODE_VERSION = "26"
 
 [context.production]
 command = "npm run build:production"
+
+# Nytt bygg når datoene endrer listene, se README.md. Klokken er UTC.
+[functions."nattbygg"]
+schedule = "0 3 * * *"

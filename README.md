@@ -16,6 +16,23 @@ npm-skriptene legger den lokale Dart Sass-kompilatoren i PATH. Det ferdige netts
 
 Sett `baseURL` i `hugo.yaml` til den bekreftede offentlige adressen før publisering. For lokal utvikling brukes foreløpig `/`. Forhåndsvisninger på Netlify bruker adressen til den enkelte utrullingen. Det er ikke lagt til grunn noe offentlig domene eller noen adresse til kildekoden.
 
+## Automatisk bygg
+
+Lister som «Kommende» og «Hva skjer videre» regnes ut når nettstedet bygges. Netlify sjekker derfor hver natt kl. 03:00 UTC om dagens dato endrer noen av listene, og bygger bare når det trengs. Det er dagen etter et møte, en milepæl eller en ukeplan, og på nyttårsdag. Slik brukes ikke kvoten hos Netlify opp av bygg som ikke endrer noe.
+
+- `layouts/home.bygg.json` lager `/bygg.json`, med byggedatoen og dagene listene endrer seg.
+- `netlify/functions/nattbygg.mjs` leser filen og bestiller bygget.
+- Tidspunktet står i `netlify.toml`.
+
+Dette må settes opp én gang på Netlify:
+
+1. Åpne prosjektet, gå til **Project configuration** og finn **Build hooks** (under Developer settings eller Continuous deployment). Velg **Add build hook**, lag en krok med navnet `Nattbygg` for grenen `main`, og kopier adressen.
+2. Lag en miljøvariabel under **Project configuration → Environment variables**. Navnet er `BYGG_HOOK`, og verdien er adressen.
+3. Publiser `main` på nytt, slik at funksjonen får variabelen.
+4. Åpne `nattbygg` under **Functions**, og velg **Run now**. Loggen skal si «ingen lister endrer seg» eller «nytt bygg er bestilt».
+
+Adressen til kroken er hemmelig, for alle som har den, kan starte bygg. Ikke legg den i kildekoden, som er offentlig.
+
 ## Oppdatere innholdet
 
 **[oppdateringer.md](oppdateringer.md)** viser steg for steg hvordan du legger til og endrer oppgaver, planer, møter, referater, milepæler, nyheter og status. Der står også hvordan endringene sjekkes og publiseres.
