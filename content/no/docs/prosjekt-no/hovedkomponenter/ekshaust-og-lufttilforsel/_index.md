@@ -18,7 +18,7 @@ no_list: true
 
 ### Ekshaust
 
-Tjeld-håndboken oppgir 17″ rør, 8″ utløp gjennom akterspeilet og undervannsutløp med spjeld, med 1″ spylerør for sjøvann i grenrøret. **Isolasjonen er oppgitt som asbestmatter**. Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover). Kontroller føringen på Skrei og sjekk rørene for lekkasjer; lekkasje kan gi sjøvann i sylindrene. Materialer som ikke er prøvetatt, behandles som mulig asbest, se [reglene]({{< relref "/docs/prosjekt-no/retningslinjer.md" >}}#asbest-og-andre-farlige-materialer).
+Tjeld-håndboken oppgir 17″ rør, 8″ utløp gjennom akterspeilet og undervannsutløp med spjeld, med 1″ spylerør for sjøvann i grenrøret. **Isolasjonen er oppgitt som asbestmatter**. Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover). Kontroller føringen på Skrei og sjekk rørene for lekkasjer; lekkasje kan gi sjøvann i sylindrene. Materialer som ikke er prøvetatt, behandles som mulig asbest, se [reglene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbest-og-andre-farlige-materialer).
 
 ### Lufttilførsel
 

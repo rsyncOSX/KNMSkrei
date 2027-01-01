@@ -30,9 +30,10 @@ Her står det hvordan du legger til nytt innhold og endrer det som finnes. Byggi
 | legge til en milepæl | Ny blokk i `data/milepaeler.yaml` |
 | legge til en nyhet | Ny blokk i `data/nytt.yaml` |
 | endre status for en hovedkomponent | Endre `status` øverst i filen for komponenten |
+| endre deltakere, samarbeidspartnere eller retningslinjer | Endre `om-prosjektet.md` |
 | lage en ny hovedkomponent | `npm run ny:komponent "Ventilasjon"` |
 
-Mappene `planer/`, `moter/` og `hovedkomponenter/` ligger i `content/no/docs/prosjekt-no/`. Mappen `data/` ligger øverst i prosjektet.
+Filen `om-prosjektet.md` og mappene `planer/`, `moter/` og `hovedkomponenter/` ligger i `content/no/docs/prosjekt-no/`. Mappen `data/` ligger øverst i prosjektet.
 
 **Skriv hver ting ett sted.** En oppgave står bare i `data/oppgaver.yaml`, og et møte bare på sin egen side. Listene på Status, Oppgaver, ukeplanene og komponentsidene lages av dette.
 
@@ -251,7 +252,7 @@ Legg nyheten i `data/nytt.yaml`:
   tittel: Asbest ikke påvist
   tekst: Prøvene fra maskinrommet og styremaskinrommet er negative.
   tema: [Ekshaust og lufttilførsel, Asbest]
-  lenke: /docs/prosjekt-no/_index.md#asbestprover
+  lenke: /docs/prosjekt-no/om-prosjektet.md#asbestprover
 ```
 
 `tekst`, `tema` og `lenke` kan utelates. Siste nytt viser de fire nyeste sakene. Gjennomførte møter kommer med av seg selv.

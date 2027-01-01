@@ -11,7 +11,7 @@ tema: [Elektrisk anlegg]
 - [ ] Logg temperatur og relativ fuktighet før hver måleøkt.
 - [ ] Visuell kontroll: fukt, salt, irr, korrosjon, skadedyr, løse deler.
 - [ ] Kontroll av kabelgjennomføringer i skott.
-- [ ] Asbestprøver av relevante materialer i tavlene før rengjøring. Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).
+- [ ] Asbestprøver av relevante materialer i tavlene før rengjøring. Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover).
 
 ## Inspeksjon
 - [ ] Samleskinner, skjøter og isolatorer: misfarging, oksidering, krypestrømspor, løse bolter.

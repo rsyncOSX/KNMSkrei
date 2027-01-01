@@ -22,7 +22,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Startluftsystem, Ekshaust 
    - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/motorbytte.md" >}})
    {.agenda-sub}
 3. Oppfølging fra forrige møte
-   - 3.1 Oppmåling av isolasjonsmatter (Isegran). Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).
+   - 3.1 Oppmåling av isolasjonsmatter (Isegran). Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover).
    - 3.2 Kopiering og digitalisering av manualene
    - 3.3 Generatorene: hvem overhaler, og skal de følge hjelpemotorene til Mandal? (Leif Rune)
    - 3.4 Kontakt med Sverre (svela.no) om deler, propellaksler og motorer

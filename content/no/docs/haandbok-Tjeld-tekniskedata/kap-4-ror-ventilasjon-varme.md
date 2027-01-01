@@ -71,9 +71,9 @@ description: "Tanker, trykkprøving, kjølesystemer, startluft, ekshaust, lense-
 | Utløp gjennom speilet | 8″ rør med fleksible stykker |
 | Undervannsutløp | Kvadratisk tverrsnitt med spjeld, rustfritt stål |
 | Materialer | Rustfritt stål; kaskadebend og 8″ fleksible rør av vanlig stål; 17″ fleksible rør av «Monel alloy 400» |
-| Isolasjon | Asbestmatter; «Caposil» isolasjonsplate ved skott og speil. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).* |
+| Isolasjon | Asbestmatter; «Caposil» isolasjonsplate ved skott og speil. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover).* |
 | Spylerør i grenrør | 1″, vann fra hovedmotorens sjøvannspumpe |
-| Hjelpemotor | Stålrør (asbestisolert), fleksibelt rør og gummilyddemper; vannkjølt. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).* |
+| Hjelpemotor | Stålrør (asbestisolert), fleksibelt rør og gummilyddemper; vannkjølt. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover).* |
 
 ## Lufttilførsel (art. 4.6)
 

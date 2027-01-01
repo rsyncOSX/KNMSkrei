@@ -505,7 +505,7 @@ De kvadratiske utløp i bunnen samt alle rør, unntatt de fleksible rørstykkene
 
 Alle rør er beskyttet med asbestmatter.
 
-*Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
+*Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover).*
 
 For å kjøle ekshausten før den ledes ut gjennom utløpet i bunnen, er der i grenrøret (3) satt inn et 1" dia. spylerør. Dette tilføres vann fra hovedmotorens sjøkjølevannspumpe, se artikkel [4.3.1](#a-4-3-1).
 
@@ -515,7 +515,7 @@ Ved starting, sakte kjøring og akterover kjøring går hovedsakelig ekshausten 
 
 Ekshausten fra hjelpemotorene ledes ut gjennom et stålrør (10), et fleksibelt rør (11) og en gummilyddemper (12). Stålrøret (10) er isolert med asbest.
 
-*Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
+*Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover).*
 
 Ekshaustrøret og lyddemperen blir kjølt med vann fra hjelpemotorens sjøkjølevannsystem, se artikkel [4.3.1](#a-4-3-1). Motorene må ikke kjøres uten vannkjøling på ekshausten, da lyddemperne ikke tåler høye temperaturer.
 

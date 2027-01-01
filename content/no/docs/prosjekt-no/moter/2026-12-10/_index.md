@@ -36,7 +36,7 @@ Statusen er den som gjelder i dag, ikke den som gjaldt på møtet.
    * ekshaust på hjelpemotorene
    * isolasjon på kompressorer og turbiner
 
-   *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
+   *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover).*
 
 2. Bent Smørsteen leverer manualene til kopiering: tre papirkopier og en PDF av hver. *Utført.*
 3. Thomas E får PDF-ene, digitaliserer manualene på samme måte som [T18-37K-manualen](/docs/t18_37k/) og sender ut lenke.

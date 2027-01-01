@@ -59,7 +59,7 @@ no_list: true
 ## Arbeid
 
 * **Generatorer:** rengjør, tørk og isolasjonsmål viklinger; skift lagre; overhal spenningsregulatorene. Registrer merkedata for hver generator.
-* **Hovedtavle og kontrolltavle:** rengjør (etter asbestprøver; prøvene fra maskinrom og styremaskinrom er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover)), kontroller sikringsholdere, pakkebrytere, samleskinner og klemmer. Reparer og kalibrer volt-, ampere-, kW- og frekvensmetre og synkroniseringsinstrumentet.
+* **Hovedtavle og kontrolltavle:** rengjør (etter asbestprøver; prøvene fra maskinrom og styremaskinrom er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover)), kontroller sikringsholdere, pakkebrytere, samleskinner og klemmer. Reparer og kalibrer volt-, ampere-, kW- og frekvensmetre og synkroniseringsinstrumentet.
 * **Isolasjonsovervåking:** de originale jordvoltmetrene restaureres og brukes. Vurder i tillegg en skjult moderne isolasjonsovervåker (IMD) med signal til STK.
 * **Vern:** kartlegg om dagens sikringer gir forsvarlig vern. Der moderne vern kreves, monteres det skjult bak tavlen.
 * **Kabler:** isolasjonsmål alle kurser. Kabler som feiler, skiftes med marin kabel. Synlig utseende avklares med vernemyndighet, innenfor brannkravene.

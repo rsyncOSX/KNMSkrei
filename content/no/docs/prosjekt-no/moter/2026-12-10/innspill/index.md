@@ -13,7 +13,7 @@ Sendt etter [møtet og befaringen 10. desember 2026]({{< relref "/docs/prosjekt-
 * **Sverre (svela.no):** kontaktet, venter på svar.
 * **Deltic-motoren på Marinemuseet:** søknad om permanent utlån er sendt til Forsvarets museer (FhM).
 * **Engelsviken Slipp AS:** e-post sendes om møte og befaring torsdag 7. januar 2027.
-* **Isegran:** e-post sendes om asbest og ekshaustmatter, venter på svar. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
+* **Isegran:** e-post sendes om asbest og ekshaustmatter, venter på svar. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover).*
 * **Løft av maskinromsluken:** Kontakten er Nordic Crane. Løftet er sponset, så de trenger omtrent én ukes varsel. De løfter gjerne mer når de først er i Horten, for eksempel hjelpemotorene.
 * **England-turen:** fly, hotell og leiebil bestilles i andre uke av januar 2027.
 * **Neste møte:** både 27. og 28. januar 2027 passer.
