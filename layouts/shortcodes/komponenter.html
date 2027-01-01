@@ -1,17 +1,9 @@
-{{- /* Hovedkomponentene, hentet fra sidene under planer/hovedkomponenter/.
+{{- /* Hovedkomponentene, hentet fra sidene under hovedkomponenter/.
 {{< komponenter >}}                status for alle
-{{< komponenter "aktive" >}}       status for dem arbeidet har startet på
-{{< komponenter "beskrivelse" >}}  navn og beskrivelse */ -}}
+{{< komponenter "aktive" >}}       status for dem arbeidet har startet på */ -}}
 {{- $visning := .Get 0 | default "alle" -}}
-{{- $del := site.GetPage "/docs/prosjekt-no/planer/hovedkomponenter" -}}
+{{- $del := site.GetPage "/docs/prosjekt-no/hovedkomponenter" -}}
 {{- $alle := $del.Pages.ByWeight -}}
-{{- if eq $visning "beskrivelse" -}}
-<div class="table-responsive"><table class="table"><thead><tr><th>Komponent</th><th>Beskrivelse</th></tr></thead><tbody>
-{{- range $alle }}
-<tr><td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td><td>{{ .Description }}</td></tr>
-{{- end }}
-</tbody></table></div>
-{{- else -}}
 {{- $apne := dict -}}
 {{- range hugo.Data.oppgaver -}}
   {{- if ne (lower .status) "utført" -}}
@@ -32,4 +24,3 @@
 {{- if eq $visning "aktive" }}
 <p>{{ with $ventende }}{{ . }} hovedkomponenter er ikke startet. {{ end }}<a href="{{ $del.RelPermalink }}">Se alle hovedkomponentene</a></p>
 {{- end }}
-{{- end -}}

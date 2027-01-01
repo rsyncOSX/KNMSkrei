@@ -19,7 +19,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Generatorer, Startluftanlegg, Eksosanlegg, S
 1. Velkommen og godkjenning av [referatet fra 10. desember 2026]({{< relref "/docs/prosjekt-no/moter/2026-12-10/_index.md" >}})
 2. Hovedmotorer
    - 2.1 Status for motoren på Marinemuseet (MMU). Søknaden om permanent utlån er sendt til og mottatt av [Forsvarshistorisk museum](https://www.forsvarshistoriskmuseum.no) (FhM), saksnummer 26/01508.
-   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/motorbytte.md" >}})
+   - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/motorbytte.md" >}})
    {.agenda-sub}
 3. Oppfølging fra forrige møte
    - 3.1 Asbestsanering og oppmåling av isolasjonsmatter (Isegran). Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).

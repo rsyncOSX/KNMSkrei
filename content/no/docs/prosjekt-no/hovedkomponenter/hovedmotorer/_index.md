@@ -1,0 +1,51 @@
+---
+title: "Hovedmotorer"
+weight: 10
+description: "2 × Napier Deltic T18-37K. 18 sylindre (3 banker × 6), 36 stempler og 3 veivaksler. Maks. 3 100 bhp ved 2 100 o/min. Én innsprøytningspumpe og dyse per sylinder. Trykkluftstart. Tørrvekt med girkasse ca. 6 183 kg."
+# Status: ikke startet, planlegges, pågår, venter eller utført
+status: venter
+na: "Søknad om lån av reservemotor er sendt til Forsvarets museer. Forslag til verkstedtelt er lagt ut"
+neste: "Gå gjennom hovedplanen på møtet 28. januar"
+no_list: true
+---
+
+{{% komponent %}}
+
+## Tekniske data
+
+*Tallene er fra håndbøker og merkeskilt, og må kontrolleres om bord før de brukes i drift.*
+
+| Opplysning | Verdi |
+| :--- | :--- |
+| Type | 2 × **Napier Deltic T18-37K** |
+| Modifikasjonsstandard | *IV plus C308-312-313-319* på én motor (BB/SB avklares). Den andre er ikke registrert |
+| Oppbygging | 18 sylindre i tre banker (A, B, C), 36 motstående stempler, tre veivaksler |
+| Veivaksler | AB og BC roterer med klokka, CA mot klokka (sett fra fri ende) |
+| Arbeidsprinsipp | Totakt, væskekjølt, mekanisk drevet turboblåser, trykkluftstart, kaldstartsystem |
+| Kontinuerlig effekt | Kildene er uenige. Tjeld-håndboken: **2 200 bhp ved 1 700 o/min** uten tidsgrense, og 2 400 bhp ved 1 800 o/min i maks. 2 timer. Deltic-manualen: 2 400 bhp ved 1 800 o/min uten tidsgrense. Den strengeste grensen brukes til driftsgrensene for Skrei er fastsatt |
+| Maksimal effekt | **3 100 bhp ved 2 100 o/min**, maks. 15 min over 1 800 o/min |
+| Driftsgrenser for Skrei | Fastsettes etter prøvedrift |
+| Innsprøytning | Én innsprøytningspumpe og én dyse per sylinder (18 per motor) |
+| Girutveksling | **1,8574 : 1** (ca. 1 131 o/min ut ved 2 100 o/min) |
+| Motorvekt | Tørrvekt med girkasse **ca. 6 183 kg** (13 630 lb) ifølge Deltic-manualen. Bekreftes før løfteplanen godkjennes |
+| Farge i dag | Kremhvit/beige, «NAPIER DELTIC» i rødt på bankdekslene |
+| Opprinnelig farge | Ikke kjent |
+
+## Løft
+
+* **Tiltak:**
+  1. Hovedmotorene (ca. 6,2 tonn tørrvekt) løftes én om gangen, etter [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/motorbytte.md" >}}).
+  2. Velg løfteløsning (for eksempel mobilkran), løftevei og løfteåk.
+  3. Bekreft vekten av motor med girkasse (ca. 6 183 kg tørr ifølge Deltic-manualen), og fastsett vekten av V-drevet. Ta med væsker og løfteutstyr i beregningen.
+  4. Lag løfteplan med sertifisert løfteansvarlig.
+* **Krav:** Dokumentert vekt, godkjent løfteutstyr og løfteplan før noe løftes.
+
+## Sikkerhet
+
+* **Ikke drei hovedmotorene om bord.** På verksted dreies de først når tilstanden er undersøkt med boroskop, oljen er kontrollert og en dreieprosedyre er fastsatt. Tvinges en fastsatt Deltic rundt, kan fasingsgiret eller sylinderblokkene skades.
+
+## Bakgrunn
+
+- [Napier Deltic T18-37K-manualen]({{< relref "/docs/T18_37K/_index.md" >}}) (på engelsk)
+- [Om Deltic-motorene]({{< relref "/docs/main-engines/_index.md" >}})
+- [Andre Deltic-restaureringer]({{< relref "/docs/references/other-restoration-projects/_index.md" >}})

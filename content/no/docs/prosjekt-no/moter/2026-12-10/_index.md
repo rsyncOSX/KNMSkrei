@@ -44,7 +44,7 @@ Statusen er den som gjelder i dag, ikke den som gjaldt på møtet.
 ## Hovedmotorer
 
 {{% alert title="Oppdatert etter møtet" color="info" %}}
-[Hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/motorbytte.md" >}}) gjelder nå: én reservemotor, bytte av én side om gangen og ingen statussjekk om bord. Avsnittet under viser arbeidshypotesen 10. desember.
+[Hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/motorbytte.md" >}}) gjelder nå: én reservemotor, bytte av én side om gangen og ingen statussjekk om bord. Avsnittet under viser arbeidshypotesen 10. desember.
 {{% /alert %}}
 
 Arbeidshypotesen etter samtalen om bord: Prosjektet skaffer to overhalte hovedmotorer. Motorene om bord løftes ut for hovedoverhaling, og de overhalte settes inn i stedet. Planen forutsetter at vi klarer å skaffe to motorer, og at byttet er gjort før første prøvestart etter sjøsetting.

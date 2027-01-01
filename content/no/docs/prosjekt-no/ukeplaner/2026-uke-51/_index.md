@@ -17,7 +17,7 @@ Verksted for overhaling av hovedmotorer. Det er kostbart og tidkrevende å etabl
 *Tentativ plan*
 
 Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen (teltet) inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren.
-Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/hovedkomponenter/hovedmotorer/verkstedtelt.md" >}}).
+Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/verkstedtelt.md" >}}).
 
 ## 2. Behov for utstyr og tjenester
 

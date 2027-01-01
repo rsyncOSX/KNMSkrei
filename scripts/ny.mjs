@@ -104,7 +104,7 @@ Skrives etter møtet.
   const mappe = navn.toLowerCase().replaceAll('æ', 'ae').replaceAll('ø', 'o').replaceAll('å', 'a')
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   if (!mappe || /["\\]/.test(navn)) avbryt('Skriv navnet på komponenten, for eksempel: npm run ny:komponent "Drivstoffanlegg"');
-  skriv(`planer/hovedkomponenter/${mappe}`, `---
+  skriv(`hovedkomponenter/${mappe}`, `---
 title: "${navn}"
 weight: 500
 description: ""

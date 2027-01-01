@@ -67,7 +67,7 @@ Legg til en blokk i `data/milepaeler.yaml`, for ting som ikke er møter.
 ## Ny status
 
 - **Kort status og fase:** endre `description` og `fase` øverst i `content/no/docs/prosjekt-no/_index.md`.
-- **Status for en hovedkomponent:** endre `status`, `na` og `neste` øverst på komponentens egen side, for eksempel `planer/hovedkomponenter/hovedmotorer/_index.md`.
+- **Status for en hovedkomponent:** endre `status`, `na` og `neste` øverst på komponentens egen side, for eksempel `hovedkomponenter/hovedmotorer/_index.md`.
 - **Siste nytt:** legg til en blokk i `data/nytt.yaml`.
 
 Datoene regnes ut når nettstedet bygges. Lister som avhenger av dagens dato, endres derfor først ved neste bygg.
