@@ -17,7 +17,7 @@ Se også hovedplanen for maskinrommet:
 - [Tekniske data (punkt 2.2)]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#22-hovedmotorer)
 - [Løft og løfteutstyr (punkt 6.1)]({{< relref "/docs/prosjekt-no/planer/maskinrommet/_index.md" >}}#61-løft-og-løfteutstyr)
 
-## Fra loggen om hovedmotorer
+## Møter og ukeplaner om hovedmotorer
 
 {{< logg tema="Hovedmotorer" >}}
 

@@ -1,7 +1,7 @@
 ---
 title: "Møte og befaring 10. desember 2026"
 linkTitle: "10. desember 2026"
-weight: 30
+weight: 9656
 date: 2026-12-10
 description: "Oppsummering av møte og befaring om bord på KNM Narvik og KNM Skrei, torsdag 10. desember 2026."
 loggdato: "2026-12-10"
@@ -16,6 +16,18 @@ tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer]
 | **Kopi** | Leif Rune Olsen, Paul Storholt (Mandal) |
 
 Det er svært betryggende for maskinprosjektet at flere med samme interesse og bakgrunn tenker sammen. Befaringen ga også mer kunnskap om Skrei.
+
+## Kort sagt
+
+- Hjelpemotorene løftes ut i april eller mai 2027, etter besøket i England.
+- Kompressorene demonteres, og remdrift og clutchkobling kontrolleres.
+- Tilstanden på hovedmotorene må kartlegges. Vi ber Deltic-miljøet i England om hjelp.
+
+## Oppgaver fra møtet
+
+Statusen er den som gjelder i dag, ikke den som gjaldt på møtet.
+
+{{< oppgaver >}}
 
 ## Videre arbeid
 
@@ -65,4 +77,4 @@ Torsdag 28. januar 2027, kl. 12:00–15:00, aktre messe, KNM Narvik.
 
 ## Innspill etter møtet
 
-Se [innspill fra deltakerne]({{< relref "/docs/prosjekt-no/logg/moter/2026-12-10/innspill/index.md" >}}).
+Se [innspill fra deltakerne]({{< relref "/docs/prosjekt-no/moter/2026-12-10/innspill/index.md" >}}).

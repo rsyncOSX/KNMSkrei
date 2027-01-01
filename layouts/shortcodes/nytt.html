@@ -1,0 +1,9 @@
+{{- /* De siste nyhetene og gjennomførte møtene, nyeste først. Bruk: {{< nytt >}} */ -}}
+{{- $idag := now.Format "2006-01-02" -}}
+{{- $alle := where (where (partial "prosjekt/hendelser.html" .) "mote" true) "fra" "lt" $idag -}}
+{{- range hugo.Data.nytt -}}
+  {{- $d := time.Format "2006-01-02" .dato -}}
+  {{- $url := "" -}}{{- with .lenke -}}{{- $url = relref site.Home . -}}{{- end -}}
+  {{- $alle = $alle | append (dict "fra" $d "til" $d "dato" (partial "prosjekt/dato.html" (dict "fra" $d)) "tittel" .tittel "tekst" .tekst "url" $url "mote" false) -}}
+{{- end -}}
+{{- range first 4 (sort $alle "fra" "desc") -}}{{- partial "prosjekt/rad.html" . -}}{{- end -}}

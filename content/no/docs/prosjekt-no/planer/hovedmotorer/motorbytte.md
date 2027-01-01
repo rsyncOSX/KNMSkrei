@@ -7,7 +7,7 @@ tema: [Hovedmotorer]
 ---
 
 {{% alert title="Arbeidsdokument" color="info" %}}
-Første utkast, desember 2026. Planen er et hovedtema på [møtet i januar 2027]({{< relref "/docs/prosjekt-no/logg/moter/2027-01-28/_index.md" >}}) og revideres etter hvert som vi lærer motorene å kjenne.
+Første utkast, desember 2026. Planen er et hovedtema på [møtet i januar 2027]({{< relref "/docs/prosjekt-no/moter/2027-01-28/_index.md" >}}) og revideres etter hvert som vi lærer motorene å kjenne.
 {{% /alert %}}
 
 ## Utgangspunkt

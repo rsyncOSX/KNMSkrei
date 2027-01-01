@@ -1,0 +1,77 @@
+# Alle oppgavene i prosjektet. Hver oppgave står bare her, og hentes til Status,
+# Oppgaver, ukeplanene og møtesidene.
+#
+# oppgave: hva som skal gjøres
+# hvem:    ansvarlig
+# frist:   ÅÅÅÅ-MM-DD (kan utelates)
+# status:  åpen, pågår, venter eller utført
+# tema:    området oppgaven hører til
+# fra:     datoen for møtet, eller første dag i ukeplanen, der oppgaven kom fra
+
+- oppgave: Foreslå hvem som bør overhale generatorene, og om de skal følge hjelpemotorene til Mandal
+  hvem: Leif Rune Olsen
+  frist: 2027-01-15
+  status: åpen
+  tema: Hjelpemotorer
+  fra: 2026-12-10
+
+- oppgave: Bestille fly, hotell og leiebil til England
+  hvem: Bent Smørsteen
+  frist: 2027-01-17
+  status: åpen
+  tema: Hovedmotorer
+  fra: 2026-12-10
+
+- oppgave: Få låne Deltic-motoren på Marinemuseet. Søknaden er sendt til Forsvarets museer
+  hvem: Bent Smørsteen
+  status: venter
+  tema: Hovedmotorer
+  fra: 2026-12-10
+
+- oppgave: Få svar fra Sverre (svela.no) om deler, drivaksler og motorer
+  hvem: Bent Smørsteen
+  status: venter
+  tema: Hovedmotorer
+  fra: 2026-12-10
+
+- oppgave: "Levere manualene til kopiering: tre papirkopier og en PDF av hver"
+  hvem: Bent Smørsteen
+  status: åpen
+  tema: Manualer
+  fra: 2026-12-10
+
+- oppgave: Digitalisere manualene når PDF-ene er klare, og sende ut lenke
+  hvem: Thomas Evensen
+  status: venter
+  tema: Manualer
+  fra: 2026-12-10
+
+- oppgave: Avtale befaring med Engelsviken Slipp
+  hvem: Bent Smørsteen
+  status: utført
+  tema: Hovedmotorer
+  fra: 2026-12-10
+
+- oppgave: Vurdere hvor mye plass vi trenger rundt motoren
+  hvem: Thomas Evensen
+  status: pågår
+  tema: Verksted
+  fra: 2026-12-14
+
+- oppgave: Beskrive hvordan arbeidsplassen skal innredes (benker, løfteutstyr, strøm, lys, lagring)
+  hvem: Thomas Evensen
+  status: pågår
+  tema: Verksted
+  fra: 2026-12-14
+
+- oppgave: Sette opp en liste over utstyr og tjenester vi trenger, og når vi trenger dem
+  hvem: Thomas Evensen
+  status: pågår
+  tema: Verksted
+  fra: 2026-12-14
+
+- oppgave: Sende listen til Bent Smørsteen, og melde inn nye behov etter hvert
+  hvem: Thomas Evensen
+  status: pågår
+  tema: Verksted
+  fra: 2026-12-14

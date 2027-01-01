@@ -2,11 +2,11 @@
 title: "Forslag: verkstedtelt for Deltic-motorer i Hangar B"
 linkTitle: "Verkstedtelt"
 weight: 30
-description: "Forslag til plassbehov og innredning av verkstedteltet i Hangar B, med truck til å flytte motorene inn og ut. Svar på oppgave 1.1 og 1.2 i uke 51 og 52."
+description: "Forslag til plassbehov og innredning av verkstedteltet i Hangar B, med truck til å flytte motorene inn og ut."
 tema: [Verksted, Hovedmotorer]
 ---
 
-**Gjelder:** oppgave 1.1 og 1.2 i [ukeplanen for uke 51 og 52]({{< relref "/docs/prosjekt-no/logg/ukeplaner/2026-uke-51/_index.md" >}}).
+**Gjelder:** oppgavene om plassbehov og innredning i [ukeplanen for uke 51 og 52]({{< relref "/docs/prosjekt-no/ukeplaner/2026-uke-51/_index.md" >}}).
 
 {{% alert title="Utkast" color="warning" %}}
 Dette er et forslag til diskusjon. Mål og vekter må kontrolleres mot Napier-dokumentasjonen før noe bestilles. Se [Åpne punkter](#åpne-punkter).
@@ -96,4 +96,4 @@ Teltet blir ca. **150 m²**.
 3. Hvor mye gulvet i Hangar B tåler, og hvor mye fritt gulv det er foran teltet.
 4. Hangareierens krav til brannsikring og til bruk av truck innendørs.
 5. **Prøvekjøring etter overhaling.** Det kan ikke gjøres i et telt inne i en hangar, og motorene skal ikke prøvekjøres om bord. Det må gjøres på en prøvebenk på land.
-6. Truck, portalkran og rammer må legges inn i behovslisten til leverandøravtalene (oppgave 2.1).
+6. Truck, portalkran og rammer må legges inn i behovslisten til leverandøravtalene.

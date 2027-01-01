@@ -1,8 +1,8 @@
 ---
-title: "Neste møte, KNM Narvik, 28. januar 2027"
-linkTitle: "28. januar 2027 (agenda)"
-weight: 10
-description: "Foreløpig agenda og deltakere for neste møte i aktre messe på KNM Narvik, torsdag 28. januar 2027."
+title: "Prosjektmøte på KNM Narvik 28. januar 2027"
+linkTitle: "28. januar 2027"
+weight: 9607
+description: "Hovedplan for motorbytte, hjelpemotorer og besøket i England. Aktre messe, kl. 12:00–15:00."
 loggdato: "2027-01-28"
 tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
 ---
@@ -16,7 +16,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
 
 ## Foreløpig agenda
 
-1. Velkommen og godkjenning av [referatet fra 10. desember 2026]({{< relref "/docs/prosjekt-no/logg/moter/2026-12-10/_index.md" >}})
+1. Velkommen og godkjenning av [referatet fra 10. desember 2026]({{< relref "/docs/prosjekt-no/moter/2026-12-10/_index.md" >}})
 2. Hovedmotorer
    - 2.1 Status for motoren på Marinemuseet (MMU). Søknaden om permanent utlån er sendt til og mottatt av [Forsvarshistorisk museum](https://www.forsvarshistoriskmuseum.no) (FhM), saksnummer 26/01508.
    - 2.2 [Hovedplan for restaurering og bytte av hovedmotorer]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/motorbytte.md" >}})
@@ -36,7 +36,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
    {.agenda-sub}
 5. Hjelpemotorer til Mandal
    - 5.1 Med eller uten generatorer
-   - 5.2 Planlegge demontering av den felles smøreoljetanken for motor og gir, som må gjøres først. Se [innspill fra Reidar Gullbrå]({{< relref "/docs/prosjekt-no/logg/moter/2026-12-10/innspill/index.md" >}})
+   - 5.2 Planlegge demontering av den felles smøreoljetanken for motor og gir, som må gjøres først. Se [innspill fra Reidar Gullbrå]({{< relref "/docs/prosjekt-no/moter/2026-12-10/innspill/index.md" >}})
    - 5.3 Planlegge løft av hjelpemotorene (Nordic Crane, ca. én ukes varsel, april/mai), samordnet med løft av maskinluken
    - 5.4 Maskinluken: settes den på igjen etter løftet?
    - 5.5 Demontering og overhaling av trykkluftkompressorene
@@ -61,3 +61,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Asbest, Manualer, Verksted, Skrog]
 10. Ansvar og frister fram mot neste møte
 11. Neste møte
 12. Eventuelt
+
+## Oppgaver fra møtet
+
+{{< oppgaver >}}

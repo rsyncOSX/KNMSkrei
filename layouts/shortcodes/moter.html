@@ -1,0 +1,7 @@
+{{- /* Bruk: {{< moter "kommende" >}} eller {{< moter "holdt" >}} */ -}}
+{{- $idag := now.Format "2006-01-02" -}}
+{{- $holdt := eq (.Get 0) "holdt" -}}
+{{- $liste := where (partial "prosjekt/hendelser.html" .) "mote" true -}}
+{{- $liste = where $liste "fra" (cond $holdt "lt" "ge") $idag -}}
+{{- if $holdt -}}{{- $liste = sort $liste "fra" "desc" -}}{{- end -}}
+{{- range $liste -}}{{- partial "prosjekt/rad.html" . -}}{{- else }}<p>Ingen møter.</p>{{ end -}}

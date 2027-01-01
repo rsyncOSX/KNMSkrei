@@ -1,0 +1,23 @@
+# Fasene i prosjektet. Hvilken fase vi er i, står som «fase» i docs/prosjekt-no/_index.md.
+
+- navn: Forarbeid
+  arbeid: Dokumentasjon, løfteutstyr, miljøkontroll, foto og merking
+  ferdig: dokumentasjonen er samlet, løftevurderingen er ferdig og luftfuktigheten er stabil
+- navn: Kartlegging
+  arbeid: Boroskop, oljeprøver, asbestprøver, isolasjonsmåling og utstyrsregister
+  ferdig: det finnes en tilstandsrapport per system, og signallisten er kartlagt
+- navn: Avklaring og plan
+  arbeid: "Arbeidsomfang per system: om bord eller på land, overhaling eller reparasjon"
+  ferdig: arbeidsplan, budsjett og STK-konsept er godkjent
+- navn: Demontering og løft
+  arbeid: Løft av komponenter som må på land
+  ferdig: komponentene er i land og rommet er inspisert
+- navn: Overhaling
+  arbeid: Overhaling og benketesting på land og om bord
+  ferdig: komponentene er testet og godkjent
+- navn: Montering
+  arbeid: Gjeninstallasjon, oppretting av aksellinjen, rør og kabler
+  ferdig: anlegget er mekanisk ferdig og isolasjonsmålingen er godkjent
+- navn: Igangkjøring
+  arbeid: Trinnvis igangkjøring og prøvetur
+  ferdig: prøveprotokollen er godkjent og driftskortet er fastsatt

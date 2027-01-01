@@ -1,0 +1,21 @@
+{{- /* Returnerer møter og milepæler som en liste, eldste først. */ -}}
+{{- $alle := slice -}}
+{{- with site.GetPage "/docs/prosjekt-no/moter" -}}
+  {{- range .Pages -}}
+    {{- if .Params.loggdato -}}
+      {{- $d := time.Format "2006-01-02" .Params.loggdato -}}
+      {{- $alle = $alle | append (dict "fra" $d "til" $d "dato" (partial "prosjekt/dato.html" (dict "fra" $d)) "tittel" .Title "tekst" .Description "url" .RelPermalink "mote" true) -}}
+    {{- else -}}
+      {{- warnf "%s mangler loggdato og vises ikke i listene" .Path -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- range hugo.Data.milepaeler -}}
+  {{- $d := time.Format "2006-01-02" .dato -}}
+  {{- $s := $d -}}{{- with .slutt -}}{{- $s = time.Format "2006-01-02" . -}}{{- end -}}
+  {{- $til := "" -}}{{- if ne $s $d -}}{{- $til = $s -}}{{- end -}}
+  {{- $url := "" -}}{{- with .lenke -}}{{- $url = relref site.Home . -}}{{- end -}}
+  {{- $vis := .vis | default (partial "prosjekt/dato.html" (dict "fra" $d "til" $til)) -}}
+  {{- $alle = $alle | append (dict "fra" $d "til" $s "dato" $vis "tittel" .tittel "tekst" .tekst "url" $url "mote" false) -}}
+{{- end -}}
+{{- return sort $alle "fra" -}}

@@ -1,12 +1,16 @@
 ---
 title: "Uke 1, 4.–10. januar 2027"
 linkTitle: "Uke 1 (2027)"
-weight: 949
-description: "Oppdrag og oppgaver for uke 1, 2027."
+weight: 9631
+description: "Befaringer med Isegran og Engelsviken, og planlegging av dugnaden i vår."
 loggdato: "2027-01-04"
 loggslutt: "2027-01-10"
 tema: [Verksted, Skrog, Propeller og ror, Hjelpemotorer]
 ---
+
+## Dette skjer
+
+{{< hendelser >}}
 
 {{% alert title="Utkast" color="warning" %}}
 Verksted for overhaling av hovedmotorer. Det er kostbart og tidkrevende å etablere et fullverdig verksted for overhaling av hovedmotorer. Det anbefales å se på alternative og kanskje mer permanente løsninger.
@@ -25,11 +29,6 @@ Trekking av propeller og aksler og demontering av ror og styremaskin er tenkt gj
 
 - [Våren 2027]({{< relref "/docs/prosjekt-no/planer/2027-vinter-vaar/" >}}): hjelpemotor, propellaksler, ror og styremaskin, og klargjøring for løft
 
-## 3. Befaringer 6. og 7. januar 2027
+## Oppgaver denne uken
 
-I første uke av januar 2027 er det befaringer på KNM Skrei med Isegran Fartøyvernsenter AS og Engelsviken Slipp AS.
-
-- [6.januar 2027]({{< relref "/docs/prosjekt-no/logg/moter/2027-01-06/" >}}): befaring med Isegran Fartøyvernsenter AS 
-- [7.januar 2027]({{< relref "/docs/prosjekt-no/logg/moter/2027-01-07/" >}}): befaring med Engelsviken Slipp AS
-
-
+{{< oppgaver >}}

@@ -1,8 +1,8 @@
 ---
-title: "Befaring KNM Skrei Isegran Fartøyvernsenter AS, 6 januar 2027"
-linkTitle: "6. januar 2027 (agenda)"
-weight: 20
-description: "Befaring KNM Skrei Isegran Fartøyvernsenter AS:"
+title: "Befaring med Isegran Fartøyvernsenter 6. januar 2027"
+linkTitle: "6. januar 2027"
+weight: 9629
+description: "Skrog og skroggjennomføringer. KNM Skrei, kl. 11:00–14:00."
 loggdato: "2027-01-06"
 tema: [Asbest, Skrog, Propeller og ror]
 ---
@@ -65,3 +65,6 @@ Asbestsanering i **maskinrommet og styremaskinrommet**. Arbeidet gjelder:
 
 Mattene må tas av og måles opp, eller det må lages maler, fordi vi trenger ny isolasjon. Vi spør om Isegran også kan skaffe den.
 
+## Oppgaver fra befaringen
+
+{{< oppgaver >}}

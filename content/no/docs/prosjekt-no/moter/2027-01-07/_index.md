@@ -1,8 +1,8 @@
 ---
-title: "Befaring KNM Skrei Engelsviken Slipp AS, 7 januar 2027"
-linkTitle: "7. januar 2027 (agenda)"
-weight: 15
-description: "Befaring KNM Skrei Engelsviken Slipp AS"
+title: "Befaring med Engelsviken Slipp 7. januar 2027"
+linkTitle: "7. januar 2027"
+weight: 9628
+description: "KNM Skrei, kl. 11:00–14:00."
 loggdato: "2027-01-07"
 tema: [Hovedmotorer, Hjelpemotorer]
 ---
@@ -20,3 +20,6 @@ tema: [Hovedmotorer, Hjelpemotorer]
 **Alt arbeid skal dokumenteres med bilder, og utstyret skal merkes før demontering.**
 {{% /alert %}}
 
+## Oppgaver fra befaringen
+
+{{< oppgaver >}}

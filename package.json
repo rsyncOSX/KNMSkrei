@@ -12,6 +12,8 @@
     "build:production": "node scripts/hugo.mjs --minify --cleanDestinationDir",
     "build:preview": "node scripts/hugo.mjs --minify --cleanDestinationDir --baseURL \"${DEPLOY_PRIME_URL:-/}\"",
     "serve": "node scripts/hugo.mjs server --buildDrafts",
+    "ny:uke": "node scripts/ny.mjs uke",
+    "ny:mote": "node scripts/ny.mjs mote",
     "update:docsy:pack": "hugo mod npm pack"
   },
   "devDependencies": {

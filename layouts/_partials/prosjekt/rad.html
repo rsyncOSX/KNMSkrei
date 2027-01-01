@@ -1,0 +1,10 @@
+{{- /* Én rad med dato, tittel og tekst. */ -}}
+<div class="logg-rad">
+  <div class="logg-type logg-dato">{{ .dato }}</div>
+  <div>
+    {{ with .url }}<a class="logg-tittel" href="{{ . }}">{{ $.tittel }}</a>{{ else }}<span class="logg-tittel">{{ .tittel }}</span>{{ end }}
+    {{- with .tekst }}
+    <p>{{ . | markdownify }}</p>
+    {{- end }}
+  </div>
+</div>

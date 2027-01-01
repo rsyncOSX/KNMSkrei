@@ -1,0 +1,16 @@
+{{- /* Møter og milepæler framover. På en ukeplan vises bare det som skjer i uken.
+Bruk: {{< hendelser >}} */ -}}
+{{- $fra := now.Format "2006-01-02" -}}
+{{- $til := "9999-12-31" -}}
+{{- with .Page.Params.loggslutt -}}
+  {{- $fra = time.Format "2006-01-02" $.Page.Params.loggdato -}}
+  {{- $til = time.Format "2006-01-02" . -}}
+{{- end -}}
+{{- $antall := 0 -}}
+{{- range partial "prosjekt/hendelser.html" . -}}
+  {{- if and (ge .til $fra) (le .fra $til) -}}
+    {{- $antall = add $antall 1 -}}
+    {{- partial "prosjekt/rad.html" . -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $antall }}<p>Ingen møter eller milepæler er lagt inn.</p>{{ end -}}

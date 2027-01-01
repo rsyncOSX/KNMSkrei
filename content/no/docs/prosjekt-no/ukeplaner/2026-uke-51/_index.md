@@ -1,7 +1,7 @@
 ---
 title: "Uke 51 og 52, 14.–27. desember 2026"
 linkTitle: "Uke 51 og 52 (2026)"
-weight: 949
+weight: 9652
 description: "Oppdrag og oppgaver for uke 51 og 52, 2026."
 loggdato: "2026-12-14"
 loggslutt: "2026-12-27"
@@ -19,16 +19,10 @@ Verksted for overhaling av hovedmotorer. Det er kostbart og tidkrevende å etabl
 Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen (teltet) inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren.
 Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/planer/hovedmotorer/verkstedtelt.md" >}}).
 
-| Nr. | Oppgave | Utføres av  | Status |
-|---|---|---|---|---|
-| 1.1 | Vurdere hvor mye plass vi trenger rundt motoren | Thomas Evensen  | {{< status "pågår" >}} |
-| 1.2 | Beskrive hvordan arbeidsplassen skal innredes (benker, løfteutstyr, strøm, lys, lagring) | Thomas Evensen  | {{< status "pågår" >}} |
-
 ## 2. Behov for utstyr og tjenester
 
 Bent Smørsteen har kontakten med leverandørene og arbeider for bidragsavtaler som dekker mest mulig til lavest mulig kostnad. Meld behov tidlig, slik at det er tid til å finne gode løsninger før bestilling.
 
-| Nr. | Oppgave | Utføres av  | Status |
-|---|---|---|---|---|
-| 2.1 | Sette opp en liste over utstyr og tjenester vi trenger, og når vi trenger dem | Thomas Evensen  | {{< status "pågår" >}} |
-| 2.2 | Sende listen til Bent Smørsteen, og melde inn nye behov etter hvert | Thomas Evensen  | {{< status "pågår" >}} |
+## Oppgaver
+
+{{< oppgaver >}}

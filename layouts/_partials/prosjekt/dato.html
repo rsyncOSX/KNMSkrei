@@ -1,0 +1,12 @@
+{{- /* Kort dato eller periode: «6. jan.» eller «4.–7. mars». */ -}}
+{{- $mnd := slice "jan." "feb." "mars" "april" "mai" "juni" "juli" "aug." "sep." "okt." "nov." "des." -}}
+{{- $a := time.AsTime .fra -}}
+{{- $ma := index $mnd (sub (int $a.Month) 1) -}}
+{{- $ar := cond (ne $a.Year now.Year) (printf " %d" $a.Year) "" -}}
+{{- with .til -}}
+  {{- $b := time.AsTime . -}}
+  {{- $mb := index $mnd (sub (int $b.Month) 1) -}}
+  {{- if eq $ma $mb -}}{{ $a.Day }}.–{{ $b.Day }}. {{ $mb }}{{ $ar }}{{- else -}}{{ $a.Day }}. {{ $ma }}–{{ $b.Day }}. {{ $mb }}{{ $ar }}{{- end -}}
+{{- else -}}
+  {{ $a.Day }}. {{ $ma }}{{ $ar }}
+{{- end -}}

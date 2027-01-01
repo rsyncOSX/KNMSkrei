@@ -1,6 +1,6 @@
 ---
 # Menylenke til prosjektets forside. Overskriften øverst i menyen fører ut til /docs/.
-title: "Prosjektoversikt"
+title: "Status"
 weight: 1
 manualLinkRelref: "/docs/prosjekt-no/_index.md"
 exclude_search: true
