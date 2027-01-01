@@ -1,0 +1,6 @@
+{{- /* Planene under planer/ som ikke er ukeplaner. Bruk: {{< planer >}} */ -}}
+<ul>
+{{- range where (site.GetPage "/docs/prosjekt-no/planer").Pages.ByWeight ".Params.loggslutt" "==" nil }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}: {{ . }}{{ end }}</li>
+{{- end }}
+</ul>

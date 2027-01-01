@@ -13,5 +13,5 @@ Gjeldende fase leses fra «fase» i docs/prosjekt-no/_index.md. */ -}}
 <li{{ if eq $i $na }} class="fase-na" aria-current="step"{{ end }}><b>{{ $i }}</b><span>{{ $f.navn }}</span>{{ if eq $i $na }}<em>Her er vi</em>{{ end }}</li>
 {{- end }}
 </ol>
-<p><strong>Fasen er ferdig når</strong> {{ (index hugo.Data.faser $na).ferdig }}. <a href="{{ relref .Page "/docs/prosjekt-no/planer/_index.md" }}">Se alle fasene</a></p>
+<p><strong>Fasen er ferdig når</strong> {{ (index hugo.Data.faser $na).ferdig }}. <a href="{{ relref .Page "/docs/prosjekt-no/planer/_index.md" }}#faser">Se alle fasene</a></p>
 {{- end -}}

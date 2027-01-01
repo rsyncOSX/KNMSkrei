@@ -1,9 +1,9 @@
-{{- /* Ukeplanene, nyeste først. Tar med sider som har loggdato i front matter. Bruk: {{< ukeplaner >}} */ -}}
-{{- $sider := (site.GetPage "/docs/prosjekt-no/planer/ukeplaner").Pages -}}
+{{- /* Ukeplanene under planer/, nyeste først. Ukeplaner har loggslutt i front matter. Bruk: {{< ukeplaner >}} */ -}}
+{{- $sider := (site.GetPage "/docs/prosjekt-no/planer").Pages -}}
 {{- range $sider -}}
-  {{- if not .Params.loggdato -}}{{- warnf "%s mangler loggdato og vises ikke i listene" .Path -}}{{- end -}}
+  {{- if and (in .Path "-uke-") (not (and .Params.loggdato .Params.loggslutt)) -}}{{- warnf "%s mangler loggdato eller loggslutt og vises ikke blant ukeplanene" .Path -}}{{- end -}}
 {{- end -}}
-{{- range sort (where $sider ".Params.loggdato" "!=" nil) ".Params.loggdato" "desc" }}
+{{- range sort (where $sider ".Params.loggslutt" "!=" nil) ".Params.loggdato" "desc" }}
 {{- $d := dict "fra" (time.Format "2006-01-02" .Params.loggdato) "til" .Params.loggslutt -}}
 {{- partial "prosjekt/rad.html" (dict "dato" (partial "prosjekt/dato.html" $d) "url" .RelPermalink "tittel" .Title "tekst" .Description) -}}
 {{- end -}}

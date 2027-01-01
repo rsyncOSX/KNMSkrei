@@ -29,6 +29,19 @@ npm run ny:uke 2027-2
 
 Kommandoen lager siden med tittel, datoer og overskrifter. Du skriver målene for uken. Møter og oppgaver kommer av seg selv.
 
+## Ny plan
+
+Lag en fil i `planer/`, for eksempel `planer/sommer-2027.md`. Den vises i menyen og på Planer-siden.
+
+```yaml
+---
+title: "Sommer 2027"
+weight: 30
+description: "Kort om hva planen gjelder."
+tema: [Hjelpemotorer]
+---
+```
+
 ## Nytt møte
 
 ```bash

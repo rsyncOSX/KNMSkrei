@@ -27,8 +27,8 @@ tema: [Hovedmotorer, Hjelpemotorer, Generatorer, Startluftanlegg, Eksosanlegg, S
    - 3.3 Generatorene: hvem overhaler, og skal de følge hjelpemotorene til Mandal? (Leif Rune)
    - 3.4 Kontakt med Sverre (svela.no) om deler, drivaksler og motorer
    {.agenda-sub}
-4. [Besøket i England 4.–7. mars 2027]({{< relref "/docs/prosjekt-no/planer/2027-vinter-vaar/besok-england.md" >}}): hva ønsker vi å få ut av besøket?
-   - 4.1 [Kontakt i Deltic Preservation Society (DPS)]({{< relref "/docs/prosjekt-no/planer/2027-vinter-vaar/besok-england.md" >}}#kontakt-i-england)
+4. [Besøket i England 4.–7. mars 2027]({{< relref "/docs/prosjekt-no/planer/besok-england.md" >}}): hva ønsker vi å få ut av besøket?
+   - 4.1 [Kontakt i Deltic Preservation Society (DPS)]({{< relref "/docs/prosjekt-no/planer/besok-england.md" >}}#kontakt-i-england)
    - 4.2 Deltic-ressurser
    - 4.3 Kompetanseoverføring satt i system
    - 4.4 Erfaringer de har gjort

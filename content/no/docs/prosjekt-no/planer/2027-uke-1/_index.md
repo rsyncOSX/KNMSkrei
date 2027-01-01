@@ -27,7 +27,7 @@ Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [
 
 Trekking av propeller og aksler og demontering av ror og styremaskin er tenkt gjort på dugnad. Hjelpemotorer og generator må demonteres og løftes ut for forsendelse til Mandal.
 
-- [Våren 2027]({{< relref "/docs/prosjekt-no/planer/2027-vinter-vaar/" >}}): hjelpemotor, propellaksler, ror og styremaskin, og klargjøring for løft
+- [Våren 2027]({{< relref "/docs/prosjekt-no/planer/var-2027.md" >}}): hjelpemotor, propellaksler, ror og styremaskin, og klargjøring for løft
 
 ## Oppgaver denne uken
 

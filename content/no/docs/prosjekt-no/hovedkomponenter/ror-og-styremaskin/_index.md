@@ -17,4 +17,4 @@ Se [styrearrangement i Tjeld-håndboken]({{< relref "/docs/haandbok-Tjeld/03-hov
 
 ## Arbeid
 
-Se [ror og styremaskin i vårens plan]({{< relref "/docs/prosjekt-no/planer/2027-vinter-vaar/var-2027.md" >}}#2-ror-og-styremaskin).
+Se [ror og styremaskin i vårens plan]({{< relref "/docs/prosjekt-no/planer/var-2027.md" >}}#2-ror-og-styremaskin).

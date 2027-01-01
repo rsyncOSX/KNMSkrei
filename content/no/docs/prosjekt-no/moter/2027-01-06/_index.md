@@ -20,7 +20,7 @@ tema: [Skrog, Propellaksler, Ror og styremaskin, Eksosanlegg, Asbest]
 **Alt arbeid skal dokumenteres med bilder, og utstyret skal merkes før demontering.**
 {{% /alert %}}
 
-Funnene legges til grunn for [planen for våren 2027]({{< relref "/docs/prosjekt-no/planer/2027-vinter-vaar/" >}}).
+Funnene legges til grunn for [planen for våren 2027]({{< relref "/docs/prosjekt-no/planer/var-2027.md" >}}).
 
 ## Skrog og skroggjennomføringer
 

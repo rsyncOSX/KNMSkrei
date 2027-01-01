@@ -45,7 +45,7 @@ if (type === 'uke') {
   const fra = mandag(ar, uke);
   if (uke < 1 || fra >= mandag(ar + 1, 1)) avbryt(`${ar} har ikke uke ${uke}.`);
   const til = new Date(fra.getTime() + 6 * DAG);
-  skriv(`planer/ukeplaner/${ar}-uke-${uke}`, `---
+  skriv(`planer/${ar}-uke-${uke}`, `---
 title: "Uke ${uke}, ${periode(fra, til)}"
 linkTitle: "Uke ${uke} (${ar})"
 weight: ${vekt(fra)}

@@ -1,7 +1,7 @@
 ---
 title: "Besøket i England 4.–7. mars 2027: spørsmål til Deltic-miljøet"
 linkTitle: "Besøk i England"
-weight: 40
+weight: 20
 description: "Utkast til spørsmål til Deltic-miljøet i England før besøket 4.–7. mars 2027."
 tema: [Hovedmotorer]
 ---
