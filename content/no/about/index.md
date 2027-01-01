@@ -11,7 +11,7 @@ menu:
 
 # Om restaureringen
 
-Restaureringen av KNM Skrei er ett av flere prosjekter i regi av [Marinens Veteranskip](https://www.marinensveteranskip.no). Dette nettstedet dokumenterer restaureringen av maskinrommet, som en del av det større arbeidet med å gjøre henne sjødyktig igjen.
+Restaureringen av KNM Skrei er ett av flere prosjekter i regi av [Marinens Veteranskip](https://www.marinensveteranskip.no). Dette nettstedet dokumenterer restaureringen av maskin- og elektrodetaljen, som en del av det større arbeidet med å gjøre henne sjødyktig igjen.
 
 Jeg heter Thomas og er frivillig. Jeg koordinerer arbeidet med å gjøre maskinrommet klart for prøvetur, som en del av arbeidet med å få KNM Skrei til sjøs igjen.
 

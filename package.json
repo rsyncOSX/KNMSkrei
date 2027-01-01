@@ -1,8 +1,8 @@
 {
   "name": "knm-skrei-documentation",
   "version": "0.1.0",
-  "description": "Dokumentasjon av restaureringen av maskinrommet på KNM Skrei.",
-  "author": "Prosjektet for restaurering av maskinrommet på KNM Skrei",
+  "description": "Dokumentasjon av restaureringen av maskin- og elektrodetaljen på KNM Skrei.",
+  "author": "Prosjektet for restaurering av maskin- og elektrodetaljen på KNM Skrei",
   "license": "Apache-2.0",
   "workspaces": [
     "packages/hugoautogen"

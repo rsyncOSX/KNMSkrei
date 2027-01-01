@@ -1,6 +1,6 @@
 # Dokumentasjon av restaureringen av KNM Skrei
 
-Norsk dokumentasjon av prosjektet for restaurering av maskinrommet på KNM Skrei. T18-37K-manualen er på engelsk.
+Norsk dokumentasjon av prosjektet for restaurering av maskin- og elektrodetaljen på KNM Skrei. T18-37K-manualen er på engelsk.
 
 ## Bygging og forhåndsvisning
 

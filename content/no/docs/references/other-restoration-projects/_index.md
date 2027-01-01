@@ -4,7 +4,7 @@ weight: 30
 description: "Andre restaureringsprosjekter for Napier Deltic, spor til marine verneprosjekter og kilder."
 ---
 
-Andre prosjekter gir nyttig sammenligningsgrunnlag for restaureringen av maskinrommet på Skrei. Jernbaneprosjektene har de tydeligste publiserte beskrivelsene av motoroverhaling, mens de marine prosjektene nedenfor gjelder fartøyer i slekt med Nasty/Tjeld-konstruksjonen.
+Andre prosjekter gir nyttig sammenligningsgrunnlag for restaureringen av maskin- og elektrodetaljen på Skrei. Jernbaneprosjektene har de tydeligste publiserte beskrivelsene av motoroverhaling, mens de marine prosjektene nedenfor gjelder fartøyer i slekt med Nasty/Tjeld-konstruksjonen.
 
 Kildene ble gjennomgått **1. november 2026**. Et restaurert fartøy har ikke nødvendigvis fortsatt Deltic-motorer som virker, og eldre restaureringsplaner gjenspeiler kanskje ikke dagens arbeid. Jernbanevariantene av motoren skiller seg også fra marine installasjoner; beskrivelsene av overhalingene er referanser, ikke prosedyrer for maskineriet på Skrei.
 

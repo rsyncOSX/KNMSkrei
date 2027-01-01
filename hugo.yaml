@@ -1,6 +1,6 @@
 # Sett baseURL til den endelige offentlige adressen før publisering.
 baseURL: /
-title: KNM Skrei – restaurering av maskinrommet
+title: KNM Skrei – restaurering av maskin- og elektrodetaljen
 contentDir: content/no
 defaultContentLanguage: "no"
 enableRobotsTXT: true
@@ -11,7 +11,7 @@ languages:
     label: Norsk
     title: KNM Skrei
     params:
-      description: Dokumentasjon av restaureringen av maskinrommet på KNM Skrei og Napier Deltic-motorene.
+      description: Dokumentasjon av restaureringen av maskin- og elektrodetaljen på KNM Skrei og Napier Deltic-motorene.
 markup:
   goldmark:
     parser:
@@ -29,7 +29,7 @@ outputs:
   home: [HTML, RSS]
   section: [HTML, RSS]
 params:
-  description: Dokumentasjon av restaureringen av maskinrommet på KNM Skrei.
+  description: Dokumentasjon av restaureringen av maskin- og elektrodetaljen på KNM Skrei.
   taxonomy:
     taxonomyCloud: [tema]
     taxonomyCloudTitle: [Tema]
@@ -37,7 +37,7 @@ params:
   offlineSearch: true
   prism_syntax_highlighting: false
   copyright:
-    authors: Prosjektet for restaurering av maskinrommet på KNM Skrei
+    authors: Prosjektet for restaurering av maskin- og elektrodetaljen på KNM Skrei
     from_year: 2026
     to_year: i dag
   ui:
