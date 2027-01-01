@@ -2,14 +2,9 @@
 title: "Rørsystemer"
 weight: 152
 description: "Smøreolje, kjøling med ferskvann og sjøvann, og drivstoff."
-# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
-steg:
-  - navn: Kartlegge rørene
-  - navn: Overhale smøreoljesystemet
-  - navn: Overhale kjølesystemet
-  - navn: Overhale drivstoffsystemet
-    merknad: Tankene rengjøres
-  - navn: Trykkteste og prøve
+# Status: ikke startet, planlegges, pågår, venter eller utført
+status: ikke startet
+merknad: ""
 no_list: true
 ---
 

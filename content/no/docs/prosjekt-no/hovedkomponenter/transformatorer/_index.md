@@ -2,11 +2,9 @@
 title: "Transformatorer"
 weight: 120
 description: "440/220 V og 440/115 V."
-# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
-steg:
-  - navn: Isolasjonsmåle og inspisere
-  - navn: Utbedre etter tilstand
-  - navn: Koble til og prøve
+# Status: ikke startet, planlegges, pågår, venter eller utført
+status: ikke startet
+merknad: ""
 no_list: true
 ---
 

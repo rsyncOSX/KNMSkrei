@@ -79,17 +79,12 @@ Legg til en blokk i `data/milepaeler.yaml`, for ting som ikke er møter.
 
 ## Status for en hovedkomponent
 
-Hver komponent har sine egne steg, øverst i filen for komponenten, for eksempel `hovedkomponenter/hjelpemotorer/_index.md`. Når noe skjer, endrer du `status` på steget. Du kan legge til, fjerne og flytte steg fritt.
+Endre `status` øverst i filen for komponenten, for eksempel `hovedkomponenter/hjelpemotorer/_index.md`. Statusen vises på Status, Hovedkomponenter og komponentens egen side.
 
 ```yaml
-steg:
-  - navn: Avklare hvem som overhaler
-    status: pågår         # planlegges, pågår, venter eller utført
-    merknad: Mandal ønsker å overhale dem   # kan utelates
-  - navn: Løfte ut        # uten status: ikke startet
+status: planlegges    # ikke startet, planlegges, pågår, venter eller utført
+merknad: "Løft i april eller mai."   # vises bare på komponentens side, kan være tom
 ```
-
-Samlet status regnes ut fra listen og vises på Status og Hovedkomponenter. Bruk stegene til de store milepælene, helst fire til åtte. Det som har ansvarlig og frist, er en oppgave.
 
 ## Annen status
 

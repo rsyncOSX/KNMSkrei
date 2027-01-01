@@ -2,12 +2,9 @@
 title: "Lensing og brannvern"
 weight: 154
 description: "Lensepumper, brannpumpe, CO₂-anlegg og røykanlegg."
-# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
-steg:
-  - navn: Kartlegge pumper, CO₂-anlegg og røykanlegg
-  - navn: Overhale pumper og ventiler
-  - navn: Avklare brannslokkeanlegget
-  - navn: Prøve anleggene
+# Status: ikke startet, planlegges, pågår, venter eller utført
+status: ikke startet
+merknad: ""
 no_list: true
 ---
 

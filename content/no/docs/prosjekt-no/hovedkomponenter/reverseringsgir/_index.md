@@ -2,12 +2,9 @@
 title: "Reverseringsgir"
 weight: 30
 description: "Hydrauliske koblinger."
-# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
-steg:
-  - navn: Tappe og analysere oljen
-  - navn: Inspisere tannhjul, koblinger, pumpe og kontrollenhet
-  - navn: Overhale etter tilstand
-  - navn: Montere og prøve
+# Status: ikke startet, planlegges, pågår, venter eller utført
+status: ikke startet
+merknad: ""
 no_list: true
 ---
 

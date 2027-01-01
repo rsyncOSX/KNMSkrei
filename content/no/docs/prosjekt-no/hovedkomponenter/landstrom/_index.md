@@ -2,12 +2,9 @@
 title: "Landstrøm"
 weight: 140
 description: "440 V 35 A og 220 V 60 A."
-# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
-steg:
-  - navn: Kartlegge anlegget
-  - navn: Isolasjonsmåle
-  - navn: Utbedre etter tilstand
-  - navn: Koble til og prøve
+# Status: ikke startet, planlegges, pågår, venter eller utført
+status: ikke startet
+merknad: ""
 no_list: true
 ---
 

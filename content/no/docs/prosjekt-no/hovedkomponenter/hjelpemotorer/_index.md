@@ -2,16 +2,9 @@
 title: "Hjelpemotorer"
 weight: 80
 description: "2 × Perkins, firesylindret firetakts diesel, 38 BHK ved 1 800 o/min."
-# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
-steg:
-  - navn: Avklare hvem som overhaler
-    status: planlegges
-    merknad: Mandal ønsker å overhale dem
-  - navn: Koble fra og demontere kompressorene
-  - navn: Løfte ut
-    merknad: April eller mai
-  - navn: Overhale
-  - navn: Montere og prøvekjøre
+# Status: ikke startet, planlegges, pågår, venter eller utført
+status: planlegges
+merknad: "Mandal ønsker å overhale dem. Løft i april eller mai."
 no_list: true
 ---
 

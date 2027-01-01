@@ -7,7 +7,7 @@
 {{- $ventende := 0 -}}
 <div class="table-responsive"><table class="table omrader"><thead><tr><th>Hovedkomponent</th><th>Status</th></tr></thead><tbody>
 {{- range $alle }}
-{{- $status := partial "prosjekt/steg.html" . -}}
+{{- $status := lower (.Params.status | default "ikke startet") -}}
 {{- if and (eq $visning "aktive") (eq $status "ikke startet") -}}
 {{- $ventende = add $ventende 1 -}}
 {{- else }}

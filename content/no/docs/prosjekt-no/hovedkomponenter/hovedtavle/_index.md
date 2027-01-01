@@ -2,13 +2,9 @@
 title: "Hovedtavle"
 weight: 110
 description: "Produsent fra Kristiansand. Skrusikringer, pakkebrytere og jordvoltmetre for 440, 220 og 115 V."
-# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
-steg:
-  - navn: Fotografere og merke
-  - navn: Isolasjonsmåle og inspisere
-  - navn: Rengjøre og reparere
-  - navn: Kalibrere instrumentene
-  - navn: Sette på spenning og prøve
+# Status: ikke startet, planlegges, pågår, venter eller utført
+status: ikke startet
+merknad: ""
 no_list: true
 ---
 

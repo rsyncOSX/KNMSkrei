@@ -3,6 +3,6 @@
 {{- $klasser := dict "åpen" "apen" "pågår" "pagar" "venter" "venter" "utført" "utfort" "planlegges" "plan" "ikke startet" "plan" -}}
 {{- $klasse := index $klasser $s -}}
 {{- if not $klasse -}}
-  {{- errorf "Ukjent status %q i data/oppgaver.yaml eller på en hovedkomponent. Bruk: åpen, pågår, venter eller utført (steg også: planlegges)" . -}}
+  {{- errorf "Ukjent status %q i data/oppgaver.yaml eller på en hovedkomponent. Bruk: åpen, pågår, venter eller utført (hovedkomponenter også: planlegges, ikke startet)" . -}}
 {{- end -}}
 <span class="status-merke status-{{ $klasse }}">{{ strings.FirstUpper $s }}</span>

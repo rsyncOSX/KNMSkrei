@@ -117,7 +117,7 @@
 .status-utfort { background: #c9ead2; color: #124424; }
 .status-plan { border-color: var(--bs-border-color); }
 
-.td-content table.oppgaver, .td-content table.omrader, .td-content table.steg { display: table; width: 100%; }
+.td-content table.oppgaver, .td-content table.omrader { display: table; width: 100%; }
 .oppgaver {
   small { display: block; margin-top: .15rem; color: var(--bs-secondary-color); }
   td:nth-child(2) { min-width: 8rem; }
@@ -134,7 +134,7 @@
 }
 
 @include media-breakpoint-down(md) {
-  .oppgaver, .steg {
+  .oppgaver {
     thead { display: none; }
     tr:not([hidden]) { display: block; padding: .75rem 0; border-bottom: 1px solid var(--bs-border-color); }
     td { display: block; padding: .1rem 0 !important; border: 0; background: none !important; box-shadow: none !important; }
