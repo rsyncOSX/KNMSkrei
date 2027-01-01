@@ -1,6 +1,6 @@
 ---
 title: "Skrog"
-weight: 170
+weight: 120
 description: "Treskrog, 24,5 m og ca. 80 tonn fullastet."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: planlegges
@@ -11,6 +11,8 @@ no_list: true
 {{% komponent %}}
 
 ## Tekniske data
+
+**I Tjeld-håndboken:** [2.1 Skrogbeskrivelse]({{< relref "/docs/haandbok-Tjeld/02-skrogbeskrivelse.md" >}}#a-2-1), [9.2 Opplag og dokksetting]({{< relref "/docs/haandbok-Tjeld/09-diverse.md" >}}#a-9-2).
 
 *Tallene er fra håndbøker og merkeskilt, og må kontrolleres om bord før de brukes i drift.*
 

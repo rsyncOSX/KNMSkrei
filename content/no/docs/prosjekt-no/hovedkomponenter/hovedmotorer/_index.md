@@ -12,6 +12,8 @@ no_list: true
 
 ## Tekniske data
 
+**I Tjeld-håndboken:** [3.2.2 Maskinrom]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-2-2), [8.1 Hovedmotorer i bruk]({{< relref "/docs/haandbok-Tjeld/08-rettledning-i-bruk.md" >}}#a-8-1).
+
 *Tallene er fra håndbøker og merkeskilt, og må kontrolleres om bord før de brukes i drift.*
 
 | Opplysning | Verdi |
@@ -25,17 +27,23 @@ no_list: true
 | Maksimal effekt | **3 100 bhp ved 2 100 o/min**, maks. 15 min over 1 800 o/min |
 | Driftsgrenser for Skrei | Fastsettes etter prøvedrift |
 | Innsprøytning | Én innsprøytningspumpe og én dyse per sylinder (18 per motor) |
-| Girutveksling | **1,8574 : 1** (ca. 1 131 o/min ut ved 2 100 o/min) |
+| Reverseringsgir | Innebygd i motoren, med hydrauliske koblinger og egen oljeforsyning |
+| Reduksjonsgir | Innebygd i motoren, **1,8574 : 1** (ca. 1 131 o/min ut ved 2 100 o/min) |
 | Motorvekt | Tørrvekt med girkasse **ca. 6 183 kg** (13 630 lb) ifølge Deltic-manualen. Bekreftes før løfteplanen godkjennes |
 | Farge i dag | Kremhvit/beige, «NAPIER DELTIC» i rødt på bankdekslene |
 | Opprinnelig farge | Ikke kjent |
+
+## Arbeid
+
+* **Motorene:** se [planen for overhaling]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/overhalinghovedmotor.md" >}}).
+* **Reverseringsgir:** tapp og analyser olje; inspiser tannhjul, hydrauliske koblinger, pumpe og kontrollenhet (sperrer og forsinkelse ved girskift).
 
 ## Løft
 
 * **Tiltak:**
   1. Hovedmotorene (ca. 6,2 tonn tørrvekt) løftes én om gangen, etter [hovedplanen for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/motorbytte.md" >}}).
   2. Velg løfteløsning (for eksempel mobilkran), løftevei og løfteåk.
-  3. Bekreft vekten av motor med girkasse (ca. 6 183 kg tørr ifølge Deltic-manualen), og fastsett vekten av V-drevet. Ta med væsker og løfteutstyr i beregningen.
+  3. Bekreft vekten av motor med girkasse (ca. 6 183 kg tørr ifølge Deltic-manualen), og fastsett vekten av V-gearet. Ta med væsker og løfteutstyr i beregningen.
   4. Lag løfteplan med sertifisert løfteansvarlig.
 * **Krav:** Dokumentert vekt, godkjent løfteutstyr og løfteplan før noe løftes.
 

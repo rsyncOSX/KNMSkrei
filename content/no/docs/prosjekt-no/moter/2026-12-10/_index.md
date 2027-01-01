@@ -5,7 +5,7 @@ weight: 9656
 date: 2026-12-10
 description: "Oppsummering av møte og befaring om bord på KNM Narvik og KNM Skrei, torsdag 10. desember 2026."
 loggdato: "2026-12-10"
-tema: [Hovedmotorer, Hjelpemotorer, Generatorer, Startluftanlegg, Eksosanlegg, Asbest, Manualer]
+tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Startluftsystem, Ekshaust og lufttilførsel, Asbest, Manualer]
 ---
 
 | | |

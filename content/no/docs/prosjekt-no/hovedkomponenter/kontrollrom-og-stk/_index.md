@@ -1,7 +1,7 @@
 ---
-title: "Instrumentering og STK"
-weight: 150
-description: "18 pyrometre per motor (ett per sylinder), målere i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, og varsellampe for smøreolje. Nytt kontrollsystem (STK) ved siden av det originale."
+title: "Kontrollrom og STK"
+weight: 110
+description: "Instrumenter og fjernregulering. 18 pyrometre per motor (ett per sylinder), målere i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, og varsellampe for smøreolje. Nytt kontrollsystem (STK) ved siden av det originale."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: ikke startet
 merknad: "Ingen signaler er kartlagt."
@@ -12,9 +12,11 @@ no_list: true
 
 ## Tekniske data
 
+**I Tjeld-håndboken:** [3.2.3 Kontrollrommet]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-2-3), [3.3.1 Fjernregulering]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-3-1).
+
 *Tallene er fra håndbøker og merkeskilt, og må kontrolleres om bord før de brukes i drift.*
 
-**Betjening:** turtallsregulator og servo, mekaniske overføringer fra bro og maskinrom, hydraulisk kontrollenhet for gir, stoppmekanisme og indikator for drivstoffpådrag. Registrer hva som faktisk er montert og i bruk.
+**Betjening:** turtallsregulator og servo, mekaniske overføringer fra bro og maskinrom, hydraulisk kontrollenhet for gir, stoppmekanisme og indikator for drivstoffpådrag. Registrer hva som faktisk er montert og i bruk. Tjeld-håndboken oppgir fjernregulering med «Teleflex»-kabler fra bro og kontrollrom, for både hovedmotorer og hjelpemotorer.
 
 **Original instrumentering per hovedmotor** (motorpanelet, bilde om bord):
 
@@ -37,6 +39,6 @@ no_list: true
 
 ## Arbeid
 
-* Avklar for hvert instrument om det er **mekanisk** (Bourdon-rør, kapillær) eller **elektrisk** (resistiv giver, termoelement, tachogenerator). Dette styrer STK-tilkoblingen ([STK]({{< relref "/docs/prosjekt-no/hovedkomponenter/instrumentering-og-stk/stk.md" >}})).
+* Avklar for hvert instrument om det er **mekanisk** (Bourdon-rør, kapillær) eller **elektrisk** (resistiv giver, termoelement, tachogenerator). Dette styrer STK-tilkoblingen ([STK]({{< relref "/docs/prosjekt-no/hovedkomponenter/kontrollrom-og-stk/stk.md" >}})).
 * Reparer og kalibrer instrumentene hos spesialist før prøvedrift, deretter årlig.
 * Prøv varsellamper og alarmer.

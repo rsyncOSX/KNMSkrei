@@ -3,7 +3,7 @@ title: "Skipsteknisk kontrollsystem (STK)"
 linkTitle: "STK"
 weight: 10
 description: "Formål, tilkobling, signalliste, arkitektur og gjennomføring av STK."
-tema: [Instrumentering og STK, Hovedmotorer, Hjelpemotorer]
+tema: [Kontrollrom og STK, Hovedmotorer, Hjelpemotorer]
 ---
 
 ## 1. Formål

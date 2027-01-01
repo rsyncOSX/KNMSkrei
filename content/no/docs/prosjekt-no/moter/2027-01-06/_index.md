@@ -4,7 +4,7 @@ linkTitle: "6. januar 2027"
 weight: 9629
 description: "Skrog og skroggjennomføringer. KNM Skrei, kl. 11:00–14:00."
 loggdato: "2027-01-06"
-tema: [Skrog, Propellaksler, Ror og styremaskin, Eksosanlegg, Asbest]
+tema: [Skrog, Propellarrangement, Styrearrangement, Ekshaust og lufttilførsel, Asbest]
 ---
 
 | | |

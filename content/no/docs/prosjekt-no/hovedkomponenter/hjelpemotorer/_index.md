@@ -1,6 +1,6 @@
 ---
 title: "Hjelpemotorer"
-weight: 80
+weight: 50
 description: "2 × Perkins, firesylindret firetakts diesel, 38 BHK ved 1 800 o/min."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: planlegges
@@ -11,6 +11,8 @@ no_list: true
 {{% komponent %}}
 
 ## Tekniske data
+
+**I Tjeld-håndboken:** [3.2.2 Maskinrom]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-2-2), [8.2 Hjelpemotorer i bruk]({{< relref "/docs/haandbok-Tjeld/08-rettledning-i-bruk.md" >}}#a-8-2).
 
 *Tallene er fra håndbøker og merkeskilt, og må kontrolleres om bord før de brukes i drift.*
 

@@ -8,8 +8,32 @@ no_list: true
 ## Formål
 Sidene om hovedkomponentene beskriver hvordan maskinrommet på KNM Skrei, med instrumentering og STK, skal kartlegges, restaureres og settes i drift.
 
+## Inndeling
+
+Inndelingen følger [Håndbok for «Tjeld» klasse MTB]({{< relref "/docs/haandbok-Tjeld/_index.md" >}}):
+
+| Hovedkomponent | Omfatter | Artikkel i Tjeld-håndboken |
+| :--- | :--- | :--- |
+| [Hovedmotorer]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/_index.md" >}}) | Motorene med innebygd reverseringsgir og reduksjonsgir (girhus) | [3.2.2]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-2-2), [8.1]({{< relref "/docs/haandbok-Tjeld/08-rettledning-i-bruk.md" >}}#a-8-1) |
+| [V-gear og kardanaksler]({{< relref "/docs/prosjekt-no/hovedkomponenter/v-gear-og-kardanaksler/_index.md" >}}) | V-gearene (V-drevene) og kardanakslene mellom motor og V-gear | [3.2.2]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-2-2), [9.1]({{< relref "/docs/haandbok-Tjeld/09-diverse.md" >}}#a-9-1) |
+| [Propellarrangement]({{< relref "/docs/prosjekt-no/hovedkomponenter/propellarrangement/_index.md" >}}) | Propeller, propellaksler, braketter, hylser og lagre | [3.3.3]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-3-3) |
+| [Styrearrangement]({{< relref "/docs/prosjekt-no/hovedkomponenter/styrearrangement/_index.md" >}}) | Ror, styremaskin og nødstyring | [3.3.2]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-3-2) |
+| [Hjelpemotorer]({{< relref "/docs/prosjekt-no/hovedkomponenter/hjelpemotorer/_index.md" >}}) | De to Perkins-motorene | [3.2.2]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-2-2), [8.2]({{< relref "/docs/haandbok-Tjeld/08-rettledning-i-bruk.md" >}}#a-8-2) |
+| [Elektrisk anlegg]({{< relref "/docs/prosjekt-no/hovedkomponenter/elektrisk-anlegg/_index.md" >}}) | Generatorer, hovedtavle, transformatorer, 24 V-anlegg og landstrøm | [5.1]({{< relref "/docs/haandbok-Tjeld/05-elektrisk-anlegg.md" >}}#a-5-1), [8.5]({{< relref "/docs/haandbok-Tjeld/08-rettledning-i-bruk.md" >}}#a-8-5) |
+| [Rørsystemer]({{< relref "/docs/prosjekt-no/hovedkomponenter/rorsystemer/_index.md" >}}) | Brenselolje, smøreolje, og kjøling med sjøvann og ferskvann | [4.1]({{< relref "/docs/haandbok-Tjeld/04-ror-ventilasjon-varme.md" >}}#a-4-1), [4.2]({{< relref "/docs/haandbok-Tjeld/04-ror-ventilasjon-varme.md" >}}#a-4-2), [4.3]({{< relref "/docs/haandbok-Tjeld/04-ror-ventilasjon-varme.md" >}}#a-4-3) |
+| [Startluftsystem]({{< relref "/docs/prosjekt-no/hovedkomponenter/startluftsystem/_index.md" >}}) | Kompressorer, startluftbeholdere, rør og ventiler | [4.4]({{< relref "/docs/haandbok-Tjeld/04-ror-ventilasjon-varme.md" >}}#a-4-4), [8.4]({{< relref "/docs/haandbok-Tjeld/08-rettledning-i-bruk.md" >}}#a-8-4) |
+| [Ekshaust og lufttilførsel]({{< relref "/docs/prosjekt-no/hovedkomponenter/ekshaust-og-lufttilforsel/_index.md" >}}) | Eksosrør med isolasjon, og luftinntak til motorene | [4.5]({{< relref "/docs/haandbok-Tjeld/04-ror-ventilasjon-varme.md" >}}#a-4-5), [4.6]({{< relref "/docs/haandbok-Tjeld/04-ror-ventilasjon-varme.md" >}}#a-4-6) |
+| [Lensing og brannslukking]({{< relref "/docs/prosjekt-no/hovedkomponenter/lensing-og-brannslukking/_index.md" >}}) | Lense- og brannpumper, CO₂-anlegg og røykanlegg | [4.7]({{< relref "/docs/haandbok-Tjeld/04-ror-ventilasjon-varme.md" >}}#a-4-7), [6.1]({{< relref "/docs/haandbok-Tjeld/06-brannslukning.md" >}}#a-6-1) |
+| [Kontrollrom og STK]({{< relref "/docs/prosjekt-no/hovedkomponenter/kontrollrom-og-stk/_index.md" >}}) | Instrumenter, fjernregulering og det nye kontrollsystemet (STK) | [3.2.3]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-2-3), [3.3.1]({{< relref "/docs/haandbok-Tjeld/03-hovedarrangement.md" >}}#a-3-3-1) |
+| [Skrog]({{< relref "/docs/prosjekt-no/hovedkomponenter/skrog/_index.md" >}}) | Treskroget, sjøventiler og skroggjennomføringer | [2.1]({{< relref "/docs/haandbok-Tjeld/02-skrogbeskrivelse.md" >}}#a-2-1) |
+
+* **Girhus og reverseringsgir er en del av hovedmotoren.** De er bygget inn i motoren og følger med når den løftes ut.
+* **V-gearet er en egen enhet.** Det står på egne fundamenter og er koblet til motoren med en kardanaksel.
+* **Generatorene hører til det elektriske anlegget**, men drives av hjelpemotorene og løftes ut i samme periode.
+* **STK er nytt utstyr** og er ikke beskrevet i håndboken.
+
 ## Omfang
-* **Maskinrommet:** to Napier Deltic T18-37K hovedmotorer, gir og V-drev, aksellinjer og propeller.
+* **Maskinrommet:** to Napier Deltic T18-37K hovedmotorer med innebygd gir, V-gear og kardanaksler, propellarrangement og styrearrangement.
 * **Hjelpemaskineri:** hjelpeaggregater (diesel + HANSA-generator), startluft, pumper og rørsystemer.
 * **Elektrisk anlegg:** generatorer, hovedtavle, transformatorer, likeretter, 24 V-anlegg og landstrøm. Anlegget får egen detaljplan; her tas bare det med som angår maskinrommet og STK.
 * **Instrumentering:** de originale analoge instrumentene og varsellampene.

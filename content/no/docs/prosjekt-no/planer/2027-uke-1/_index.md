@@ -5,7 +5,7 @@ weight: 9631
 description: "Befaringer med Isegran og Engelsviken, og planlegging av dugnaden i vår."
 loggdato: "2027-01-04"
 loggslutt: "2027-01-10"
-tema: [Hovedmotorer, Hjelpemotorer, Generatorer, Propellaksler, Propeller, Ror og styremaskin, Skrog, Verksted]
+tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Propellarrangement, Styrearrangement, Skrog, Verksted]
 ---
 
 ## Dette skjer

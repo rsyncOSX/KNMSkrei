@@ -3,7 +3,7 @@ title: "Isolasjonsmåling og inspeksjon av tavler"
 linkTitle: "Isolasjonsmåling"
 weight: 10
 description: "Sjekklister, testspenning og måleprotokoll for det elektriske anlegget."
-tema: [Hovedtavle, Generatorer, Transformatorer, 24 V-anlegg]
+tema: [Elektrisk anlegg]
 ---
 
 ## Før måling

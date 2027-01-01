@@ -1,6 +1,6 @@
 ---
-title: "Startluftanlegg"
-weight: 90
+title: "Startluftsystem"
+weight: 80
 description: "Poppe WP 2340 S-kompressor på hver generator og én startluftbeholder (126,5 l, 30 kg/cm²) per kompressor."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: planlegges
@@ -11,6 +11,8 @@ no_list: true
 {{% komponent %}}
 
 ## Tekniske data
+
+**I Tjeld-håndboken:** [4.4 Startluftsystem]({{< relref "/docs/haandbok-Tjeld/04-ror-ventilasjon-varme.md" >}}#a-4-4), [8.4 Luftkompressorer]({{< relref "/docs/haandbok-Tjeld/08-rettledning-i-bruk.md" >}}#a-8-4).
 
 *Tallene er fra håndbøker og merkeskilt, og må kontrolleres om bord før de brukes i drift.*
 
@@ -29,4 +31,4 @@ no_list: true
 
 ## Sikkerhet
 
-* **Ikke trykksett startluftanlegget** før beholdere, rør og sikkerhetsventiler er kontrollert og godkjent.
+* **Ikke trykksett startluftsystemet** før beholdere, rør og sikkerhetsventiler er kontrollert og godkjent.

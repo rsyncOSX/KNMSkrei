@@ -4,7 +4,7 @@ linkTitle: "28. januar 2027"
 weight: 9607
 description: "Hovedplan for motorbytte, hjelpemotorer og besøket i England. Aktre messe, kl. 12:00–15:00."
 loggdato: "2027-01-28"
-tema: [Hovedmotorer, Hjelpemotorer, Generatorer, Startluftanlegg, Eksosanlegg, Skrog, Asbest, Manualer, Verksted]
+tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Startluftsystem, Ekshaust og lufttilførsel, Skrog, Asbest, Manualer, Verksted]
 ---
 
 | | |

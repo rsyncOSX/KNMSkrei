@@ -5,14 +5,14 @@
 # hvem:    ansvarlig
 # status:  åpen, pågår, venter eller utført
 # tema:    hovedkomponenten oppgaven gjelder, for eksempel Hovedmotorer. Flere skrives
-#          slik: [Hjelpemotorer, Generatorer]. Oppgaver som ikke gjelder en komponent,
+#          slik: [Hjelpemotorer, Elektrisk anlegg]. Oppgaver som ikke gjelder en komponent,
 #          får et annet tema, for eksempel Manualer
 # fra:     datoen for møtet, eller første dag i ukeplanen, der oppgaven kom fra
 
 - oppgave: Foreslå hvem som bør overhale generatorene, og om de skal følge hjelpemotorene til Mandal
   hvem: Leif Rune Olsen
   status: åpen
-  tema: [Generatorer, Hjelpemotorer]
+  tema: [Elektrisk anlegg, Hjelpemotorer]
   fra: 2026-12-10
 
 - oppgave: Bestille fly, hotell og leiebil til England

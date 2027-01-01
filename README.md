@@ -41,7 +41,7 @@ Legg til en blokk i `data/oppgaver.yaml`. Når noe er gjort, endrer du bare `sta
 - oppgave: Foreslå hvem som overhaler generatorene
   hvem: Leif Rune Olsen
   status: åpen          # åpen, pågår, venter eller utført
-  tema: [Generatorer, Hjelpemotorer]   # én eller flere hovedkomponenter
+  tema: [Elektrisk anlegg, Hjelpemotorer]   # én eller flere hovedkomponenter
   fra: 2026-12-10       # datoen for møtet, eller mandagen i ukeplanen
 ```
 
@@ -83,7 +83,7 @@ Fyll inn sted, deltakere og agenda. Etter møtet skriver du referatet på samme 
 Skriv navnet på komponenten i `tema`, nøyaktig som i tittelen på siden. Det gjelder møter, ukeplaner, planer, oppgaver, milepæler og nyheter.
 
 ```yaml
-tema: [Hovedmotorer, Propellaksler]
+tema: [Hovedmotorer, Propellarrangement]
 ```
 
 Da vises det på komponentens side. Andre tema, som Asbest og Manualer, kan brukes i tillegg.

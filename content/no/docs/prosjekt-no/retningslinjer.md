@@ -20,7 +20,7 @@ description: "Prinsipper, sikkerhet, dokumentasjon, foto og merking, og miljøko
 ### Maskineri og elektrisk anlegg
 
 * **Ikke løft maskineri** før vekten er kjent og løfteutstyret er godkjent for den.
-* Egne regler gjelder for [hovedmotorene]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/_index.md" >}}#sikkerhet), [startluftanlegget]({{< relref "/docs/prosjekt-no/hovedkomponenter/startluftanlegg/_index.md" >}}#sikkerhet) og [det elektriske anlegget]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedtavle/_index.md" >}}#sikkerhet).
+* Egne regler gjelder for [hovedmotorene]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/_index.md" >}}#sikkerhet), [startluftanlegget]({{< relref "/docs/prosjekt-no/hovedkomponenter/startluftsystem/_index.md" >}}#sikkerhet) og [det elektriske anlegget]({{< relref "/docs/prosjekt-no/hovedkomponenter/elektrisk-anlegg/_index.md" >}}#sikkerhet).
 
 ### Asbest og andre farlige materialer
 
