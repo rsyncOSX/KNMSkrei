@@ -16,20 +16,6 @@ menu:
     weight: 10
 ---
 
-## Status per hovedkomponent
-
-{{< komponenter "aktive" >}}
-
-## Hva skjer videre
-
-{{< hendelser >}}
-
-## Åpne oppgaver
-
-{{< oppgaver "apne" >}}
-
-[Se alle oppgavene]({{< relref "/docs/prosjekt-no/oppgaver.md" >}})
-
 ## Siste nytt
 
 {{< nytt >}}
@@ -74,3 +60,17 @@ Maskin- og elektrodetaljen (5. detaljen):
 - Ole Berge (elektro)
 - Rolf Bay Olsen
 - Paul Storholt
+
+## Status per hovedkomponent
+
+{{< komponenter "aktive" >}}
+
+## Hva skjer videre
+
+{{< hendelser >}}
+
+## Åpne oppgaver
+
+{{< oppgaver "apne" >}}
+
+[Se alle oppgavene]({{< relref "/docs/prosjekt-no/oppgaver.md" >}})
