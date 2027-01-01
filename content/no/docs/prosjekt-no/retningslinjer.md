@@ -20,12 +20,12 @@ description: "Prinsipper, sikkerhet, dokumentasjon, foto og merking, og miljøko
 ### Maskineri og elektrisk anlegg
 
 * **Ikke løft maskineri** før vekten er kjent og løfteutstyret er godkjent for den.
-* Egne regler gjelder for [hovedmotorene]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/_index.md" >}}#sikkerhet), [startluftanlegget]({{< relref "/docs/prosjekt-no/hovedkomponenter/startluftsystem/_index.md" >}}#sikkerhet) og [det elektriske anlegget]({{< relref "/docs/prosjekt-no/hovedkomponenter/elektrisk-anlegg/_index.md" >}}#sikkerhet).
+* Egne regler gjelder for [hovedmotorene]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/_index.md" >}}#sikkerhet), [startluftsystemet]({{< relref "/docs/prosjekt-no/hovedkomponenter/startluftsystem/_index.md" >}}#sikkerhet) og [det elektriske anlegget]({{< relref "/docs/prosjekt-no/hovedkomponenter/elektrisk-anlegg/_index.md" >}}#sikkerhet).
 
 ### Asbest og andre farlige materialer
 
 **Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).** Materialer som ikke er prøvetatt, behandles fortsatt som mulig asbest til prøver viser noe annet:
-* isolasjon på eksosrør og varme rør (også eldre lag under nyere bekledning). Tjeld-håndboken oppgir asbestmatter på eksosrørene;
+* isolasjon på ekshaustrør og varme rør (også eldre lag under nyere bekledning). Tjeld-håndboken oppgir asbestmatter på ekshaustrørene;
 * pakninger, flenspakninger og pakkbokser;
 * materialer i tavler, sikringsholdere, brytere og kabelisolasjon;
 * gammelt skumisolasjonsmateriale i himlingen (avklares).
@@ -35,7 +35,7 @@ description: "Prinsipper, sikkerhet, dokumentasjon, foto og merking, og miljøko
 ### Arbeidsmiljø
 
 * Trangt maskinrom: avklar rømningsveier, belysning, ventilasjon og arbeid i trange rom.
-* Brannberedskap ved varmt arbeid. Håndtering av olje, drivstoff og oljeholdig vann etter godkjente løsninger.
+* Brannberedskap ved varmt arbeid. Håndtering av olje, brenselolje og oljeholdig vann etter godkjente løsninger.
 
 ## Dokumentasjon
 
@@ -48,7 +48,7 @@ description: "Prinsipper, sikkerhet, dokumentasjon, foto og merking, og miljøko
 
 * Fotografer hver tavle, klemme, rørforbindelse, ventilstilling og instrument før noe kobles fra.
 * Fest nummererte merker (messing/metall) der originale merker mangler.
-* Opprett **utstyrsregisteret**: merkedata, plassering, tilstand, dokumentasjon og historikk for alt vesentlig utstyr. Registrer begge motorer, begge aggregater og alle generatorer separat.
+* Opprett **utstyrsregisteret**: merkedata, plassering, tilstand, dokumentasjon og historikk for alt vesentlig utstyr. Registrer begge motorer, begge hjelpemotorer og begge generatorer separat.
 
 ## Miljøkontroll
 

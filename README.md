@@ -22,14 +22,31 @@ Innholdet ligger i `content/no/`. Prosjektsidene ligger i `docs/prosjekt-no/`:
 
 - `planer/`: ukeplaner og planer for periodene framover.
 - `moter/`: møter og befaringer, ordnet etter dato.
-- `hovedkomponenter/`: én side per hovedkomponent.
+- `hovedkomponenter/`: én side for hver av de 12 hovedkomponentene, inndelt etter Tjeld-håndboken. Nytt utstyr (STK) ligger under Kontrollrom og STK.
 - `retningslinjer.md`: felles regler for arbeidet.
 
-Oppgaver, milepæler og nyheter ligger i `data/`.
+Oppgaver, milepæler og nyheter ligger i `data/`. Bildetekstene i galleriet ligger i `data/project_photos.json`.
+
+De andre fanene endres sjelden:
+
+- `docs/haandbok-Tjeld/`: Tjeld-håndboken, skannet. Teksten skal følge originalen og ikke rettes språklig.
+- `docs/haandbok-Tjeld-tekniskedata/`: tallene fra håndboken, samlet i tabeller.
+- `docs/T18_37K/`: Napier-manualen på engelsk.
+- `docs/main-engines/`, `docs/images/` og `docs/references/`: om Deltic-motorene, bilder og referanser.
 
 Hold observasjoner atskilt fra foreslått og utført arbeid.
 
 ## Slik legger du inn nytt i Prosjektet
+
+| Jeg vil legge til | Gjør dette |
+| --- | --- |
+| Oppgave | Ny blokk i `data/oppgaver.yaml` |
+| Milepæl | Ny blokk i `data/milepaeler.yaml` |
+| Nyhet | Ny blokk i `data/nytt.yaml` |
+| Ukeplan | `npm run ny:uke 2027-2` |
+| Møte eller befaring | `npm run ny:mote 2027-02-25` |
+| Annen plan | Ny fil i `planer/` |
+| Status for en hovedkomponent | Endre `status` øverst i komponentens fil |
 
 Skriv hver ting ett sted. Status, oppgavelisten, ukeplanene og møtesidene henter den derfra. Stier uten `content/` eller `data/` foran er under `content/no/docs/prosjekt-no/`.
 
@@ -91,8 +108,10 @@ Da vises det på komponentens side. Andre tema, som Asbest og Manualer, kan bruk
 ### Ny hovedkomponent
 
 ```bash
-npm run ny:komponent "Drivstoffanlegg"
+npm run ny:komponent "Ventilasjon"
 ```
+
+Navnet kan ikke ha komma, for da virker ikke `tema`-listene. Sett `weight` for plassen i menyen, og legg komponenten inn i tabellen i `hovedkomponenter/_index.md` med artikkelen i Tjeld-håndboken. Bytter du navn på en komponent, må navnet også endres i `tema` der det er brukt.
 
 ### Ny milepæl
 
@@ -120,6 +139,40 @@ merknad: "Løft i april eller mai."   # vises bare på komponentens side, kan v�
 - **Siste nytt:** legg til en blokk i `data/nytt.yaml`.
 
 Datoene regnes ut når nettstedet bygges. Lister som avhenger av dagens dato, endres derfor først ved neste bygg.
+
+## Fagord
+
+Bruk ordene fra Tjeld-håndboken i all tekst:
+
+| Bruk | Ikke |
+| --- | --- |
+| V-gear | V-gir, V-drev |
+| reverseringsgear, reduksjonsgear, fase-gear | reverseringsgir, reduksjonsgir, girhus, girkasse, fasingsgir |
+| ekshaust, ekshausttermometer | eksos, pyrometer |
+| brenselolje | drivstoff, diesel |
+| kjølevæske (hovedmotorene), sjøvann | kjølevann |
+| systemtank (i bruk), lagringstank (beholdning) | oljetank, lagertank |
+| varmeveksler, oljekjøler, ferskvannskjøler | kjøler |
+| startluft, startluftbeholder, luftkompressor | trykkluft, trykktank |
+| clutch, clutchkobling, kileremmer | kobling, remdrift |
+| kardanaksel, propellaksel | drivaksel, aksellinje |
+| fundamentlabb | motorfeste |
+| oppretting, rette opp | opplinjering, linjere |
+| hovedtavle, kontrolltavle, instrumenttavle | panel |
+| landtilkobling | landstrøm |
+| akkumulator | batteri |
+| maskinromsluke | maskinluke |
+| brannslukning | brannslukking |
+| sylinderblokk | bank, sylinderrekke |
+| BHK | bhp, hk |
+
+Unntak: det som står på skilt og instrumenter gjengis som det er («V-drive trykk», «Diesel trykk»). Det samme gjelder titler, sitater og tag-navn i STK. Ord som ikke finnes i håndboken, for eksempel turboblåser, følger Napier-manualen.
+
+## Sjekk og publisering
+
+1. Arbeid på en egen gren, og se på sidene lokalt med `npm run serve`.
+2. Kjør `npm run build`. Bygget stopper hvis en `relref`-lenke peker på en side som ikke finnes.
+3. Commit og push grenen. Flett til `main` først når sidene er sett gjennom.
 
 ## Bilder
 

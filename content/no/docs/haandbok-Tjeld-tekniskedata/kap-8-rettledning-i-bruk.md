@@ -104,7 +104,7 @@ Grenseverdiene er gjengitt fra håndboken (07.1964), som igjen siterer *Vedlikeh
 | Innfasing | Når faselampene er mørke og synkronoskopet står rett opp |
 | 220 V-felt | Fra 440/220 V, 30 kVA transformator |
 | 115 V-felt | Fra 440/115 V, 5 kVA transformator |
-| Batterilading fra likeretter | Trinnkobler i stilling I eller II ved normal lading |
+| Lading av akkumulator fra likeretter | Trinnkobler i stilling I eller II ved normal lading |
 | Landtilkobling 440 V | Boks «Landtilkobling 440 V 60»; forriglet mot generatorene |
 | Landtilkobling 3 × 220 V | Maks. 60 A; 440 V og 115 V kan da ikke tilføres |
 | Strøm fra båt til båt (220 V) | Maks. 35 A |

@@ -22,7 +22,7 @@ menu:
 
 ## Asbestprøver: ikke påvist {#asbestprover}
 
-Prøvene fra **maskinrommet** og **styremaskinrommet** er negative: det er ikke påvist asbest. Prøvene ble tatt 21. desember 2026 og analysert av Eurofins (ISO 22262-1:2012). Svarene er datert 28. desember 2026.
+Prøvene fra **maskinrommet** og **styremaskinrommet** (akterpeaken, seksjon VIII) er negative: det er ikke påvist asbest. Prøvene ble tatt 21. desember 2026 og analysert av Eurofins (ISO 22262-1:2012). Svarene er datert 28. desember 2026.
 
 - [Prøvesvar maskinrom (PDF)](/asbest/1d403e2a-de55-434c-92dc-3cb39e9e7214.pdf), AR-26-MM-156743-01
 - [Prøvesvar styremaskinrom (PDF)](/asbest/38f0c5cd-e9c1-464c-a562-88b23a301e69.pdf), AR-26-MM-156902-01

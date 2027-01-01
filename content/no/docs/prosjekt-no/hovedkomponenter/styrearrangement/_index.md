@@ -1,7 +1,7 @@
 ---
 title: "Styrearrangement"
 weight: 40
-description: "To ror og håndhydraulisk styremaskin. Hvert ror med rorstamme veier 140 kg."
+description: "To ror og håndhydraulisk styreopplegg. Hvert ror med rorstamme veier 140 kg."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: planlegges
 merknad: "Utkast til plan for våren er lagt ut."
@@ -19,8 +19,8 @@ no_list: true
 | Opplysning | Verdi |
 | :--- | :--- |
 | Ror | 2 spaderor, ror og rorstamme støpt i ett stykke av aluminiumsbronse, 140 kg per stk. |
-| Styreopplegg | Håndhydraulisk; sylinder type IR 2/60, rattpumpe med ekspansjonstank type H 60 |
-| Rorindikator | Elektrisk, fra potensiometer på babord ror, 115 V |
+| Styreopplegg | Håndhydraulisk; hydraulisk sylinder (styremaskin) type IR 2/60, rattpumpe med ekspansjonstank type H 60 |
+| Rorindikator | Elektrisk, fra rorpotensiometer på babord ror, 115 V |
 | Nødstyring | På styrbord ror via kjede og kjedehjul |
 
 ## Arbeid

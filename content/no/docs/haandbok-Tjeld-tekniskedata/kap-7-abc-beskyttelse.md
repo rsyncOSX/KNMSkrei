@@ -9,7 +9,7 @@ Kapittel 7 er hovedsakelig en prosedyrebeskrivelse og har få tall.
 
 | Parameter | Verdi |
 |---|---|
-| Spylemunnstykker | Montert på fordekket, vendt forover i ca. 70° mot dekket |
+| Strålemunnstykker | Montert på fordekket, vendt forover i ca. 70° mot dekket |
 | Vannkilde | Lensepumpene via brannslangene, fullt trykk |
 | Fartskrav for effektiv spyling | Mer enn sakte fart forover |
 | Lufttilførsel hjelpemotorer | Luftfiltre fjernes; luft fra akterpeaken via gummislanger |

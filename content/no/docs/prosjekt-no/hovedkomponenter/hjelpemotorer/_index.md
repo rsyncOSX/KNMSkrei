@@ -1,7 +1,7 @@
 ---
 title: "Hjelpemotorer"
 weight: 50
-description: "2 × Perkins, firesylindret firetakts diesel, 38 BHK ved 1 800 o/min."
+description: "2 × Perkins P 4 (M), firesylindret firetakts diesel, 38 BHK ved 1 800 o/min."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: planlegges
 merknad: "Mandal ønsker å overhale dem. Løft i april eller mai."
@@ -18,7 +18,7 @@ no_list: true
 
 | Opplysning | Verdi |
 | :--- | :--- |
-| Hjelpemotorer | 2 × Perkins, firesylindret firetakts diesel, ferskvannskjølt, 38 BHK ved 1 800 o/min; 24 V elektrisk starter og 24 V dynamo |
+| Hjelpemotorer | 2 × Perkins P 4 (M), firesylindret firetakts diesel, ferskvannskjølt, 38 BHK ved 1 800 o/min; 24 V elektrisk starter og 24 V likestrømsdynamo |
 
 ## Arbeid
 

@@ -1,7 +1,7 @@
 ---
-title: "Lensing og brannslukking"
+title: "Lensing og brannslukning"
 weight: 100
-description: "Lensepumper, brannpumpe, CO₂-anlegg og røykanlegg."
+description: "Lense- og brannpumper, håndlensepumper, CO₂-anlegg og røykanlegg."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: ikke startet
 merknad: ""
@@ -18,10 +18,10 @@ no_list: true
 
 | Opplysning | Verdi |
 | :--- | :--- |
-| Lense- og brannpumper | 2 stk., Frank Mohn type U8, kileremdrevet fra hjelpemotorene, 165 l/min |
+| Lense- og brannpumper | 2 stk., Frank Mohn type U8, drevet med kileremmer og clutchkobling fra hjelpemotorene, 165 l/min |
 | CO₂-anlegg | 4 flasker à 20 kg, i forkant av akterpeaken |
 | Håndlensepumper | 7 stk., én i hver seksjon II–VIII |
 
 ## Arbeid
 
-* Overhal lensepumper, brannpumpe og tilbakeslagsventiler. Tjeld-håndboken oppgir et fast CO₂-anlegg med 4 flasker à 20 kg; kontroller om det finnes om bord. Kartlegg røykanlegget.
+* Overhal lense- og brannpumper, håndlensepumper og tilbakeslagsventiler. Tjeld-håndboken oppgir et fast CO₂-anlegg med 4 flasker à 20 kg; kontroller om det finnes om bord. Kartlegg røykanlegget.

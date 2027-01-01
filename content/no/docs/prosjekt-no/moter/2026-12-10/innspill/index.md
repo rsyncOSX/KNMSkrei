@@ -13,8 +13,8 @@ Sendt etter [møtet og befaringen 10. desember 2026]({{< relref "/docs/prosjekt-
 * **Sverre (svela.no):** kontaktet, venter på svar.
 * **Deltic-motoren på Marinemuseet:** søknad om permanent utlån er sendt til Forsvarets museer (FhM).
 * **Engelsviken Slipp AS:** e-post sendes om møte og befaring torsdag 7. januar 2027.
-* **Isegran:** e-post sendes om asbest og eksosmatter, venter på svar. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
-* **Løft av maskinluken:** Kontakten er Nordic Crane. Løftet er sponset, så de trenger omtrent én ukes varsel. De løfter gjerne mer når de først er i Horten, for eksempel hjelpemotorene.
+* **Isegran:** e-post sendes om asbest og ekshaustmatter, venter på svar. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
+* **Løft av maskinromsluken:** Kontakten er Nordic Crane. Løftet er sponset, så de trenger omtrent én ukes varsel. De løfter gjerne mer når de først er i Horten, for eksempel hjelpemotorene.
 * **England-turen:** fly, hotell og leiebil bestilles i andre uke av januar 2027.
 * **Neste møte:** både 27. og 28. januar 2027 passer.
 
@@ -22,10 +22,10 @@ Sendt etter [møtet og befaringen 10. desember 2026]({{< relref "/docs/prosjekt-
 
 Reidar har lest håndboken på nytt. Den bekrefter flere antakelser fra befaringen:
 
-* **Smøreoljetanker:** Tankene vi lurte på, er smøreoljetanker. Motor og gir har felles tank. Rørene til kjølerne fører oljen dit for kjøling.
-* **Kjøleren i skutebunnen** er todelt. Den akterste halvdelen kjøler ferskvann, den forreste smøreolje for motor og gir. Begge bruker sjøvann som kjølemedium.
-* **Ferskvannstanken under dørken i kontrollrommet** er lagertank for ekstra ferskvann til hovedmotorene. En håndpumpe etterfyller ekspansjonstankene til riktig nivå.
-* **Ventilene med tre rør under dekk foran kontrollrommet** (styrbord ventil mangler) er peilesystemet for lagertankene. Et rør går fra toppen av tanken nesten ned til bunnen. Når man pumper luft inn, viser mottrykket væskehøyden og dermed nivået. Det er seks tanker på 2000 liter.
+* **Systemtanker for smøreolje:** Tankene vi lurte på, er systemtanker for smøreolje. Motor og V-gear på samme side har felles tank. Rørene til oljekjølerne fører oljen dit for kjøling.
+* **Varmeveksleren under dørken** er todelt. Den akterste halvdelen er ferskvannskjøler, den forreste oljekjøler for motor og V-gear. Begge bruker sjøvann som kjølemedium.
+* **Tanken under dørken i kontrollrommet** er lagringstank for kjølevæske til hovedmotorene. En vingepumpe etterfyller ekspansjonstankene til riktig nivå.
+* **Ventilene med tre rør under dekk foran kontrollrommet** (styrbord ventil mangler) er fjernpeilingen for lagringstankene for brenselolje. Et rør går fra toppen av tanken nesten ned til bunnen. Når man pumper luft inn, viser mottrykket væskehøyden og dermed nivået. Det er seks tanker på ca. 2000 liter (2045 liter i håndboken).
 
 Reidar foreslår også:
 

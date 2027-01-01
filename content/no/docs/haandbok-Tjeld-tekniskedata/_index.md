@@ -14,7 +14,7 @@ Teksten i tekstutgaven er OCR-gjenkjent. Uklare verdier er kontrollert mot hånd
 Seksjonen følger håndbokens kapitler:
 
 - [Kapittel 1 – Hoveddata](kap-1-hoveddata/)
-- [Kapittel 2 – Skrog-beskrivelse](kap-2-skrog/)
+- [Kapittel 2 – Skrogbeskrivelse](kap-2-skrog/)
 - [Kapittel 3 – Hovedarrangement](kap-3-hovedarrangement/)
 - [Kapittel 4 – Rør-, ventilasjon- og varmesystemer](kap-4-ror-ventilasjon-varme/)
 - [Kapittel 5 – Elektrisk anlegg](kap-5-elektrisk-anlegg/)

@@ -21,9 +21,9 @@ Har du kommentarer eller forslag til nettstedet, må du gjerne kontakte meg på 
 
 Jeg har bakgrunn fra marint maskineri og IT, med tjeneste i Sjøforsvaret og deretter lederstillinger innen IT i bank og høyere utdanning. Jeg gikk av med pensjon i 2022.
 
-- **1979–1983:** Sjøkrigsskolen (SKSK) Marineingeniør linjen
-- **1983–1984:** Verkstedtjeneste ved BMV Laksevåg, vedlikhold og overhaling MTB
-- **1984–1987:** Sjøtjeneste som 1.maskinist og maskinmester ved henholdsvis 21. og 26. MTB-skvadron
+- **1979–1983:** Sjøkrigsskolen (SKSK) marineingeniørlinjen
+- **1983–1984:** Verkstedtjeneste ved BMV Laksevåg, vedlikehold og overhaling MTB
+- **1984–1987:** Sjøtjeneste som 1. maskinist og maskinmester ved henholdsvis 21. og 26. MTB-skvadron
 - **1987–1990:** Sivilt arbeid
 - **1990–1992:** Sjøforsvaret; studerte informatikk ved Universitetet i Bergen, tok graden cand.scient. i 1993
 - **1992–1996:** IT-prosjekter i Fellesstaben ved Forsvarets overkommando (FO), Huseby

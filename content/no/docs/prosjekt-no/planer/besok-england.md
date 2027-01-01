@@ -25,7 +25,7 @@ Vår kontakt er Antony S Kornas, B Eng C Eng FIRSE FIET, Company Secretary i [De
 
 * Hvordan bygger man et Deltic-verksted: lokaler, utstyr, løfteutstyr og arbeidsflyt?
 * Hvilket spesialverktøy og hvilke løfteåk trengs, og kan vi låne, kopiere eller kjøpe noe?
-* Hva kreves for å kjøre en Deltic i benk (prøvebenk, brems/last, kjøling, drivstoff, instrumentering)?
+* Hva kreves for å kjøre en Deltic i benk (prøvebenk, brems/last, kjøling, brenselolje, instrumentering)?
 
 ## Presisjon, toleranser og slitasje
 
@@ -37,7 +37,7 @@ Vår kontakt er Antony S Kornas, B Eng C Eng FIRSE FIET, Company Secretary i [De
 
 * Vedlikehold: hva gjøres, når og hvor ofte (driftstimer, kalendertid)?
 * Driftssikkerhet: hvilke erfaringer har de?
-* Hvilke spesifikasjoner gjelder for smøreolje, kjølevann og drivstoff i dag?
+* Hvilke spesifikasjoner gjelder for smøreolje, kjølevæske og brenselolje i dag?
 * Hvilke kjørebegrensninger (turtall, driftstid, oppvarming) bør Skrei ha for at motorene skal vare lengst mulig?
 
 ## Havarier

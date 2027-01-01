@@ -21,8 +21,8 @@ Første utkast, desember 2026. Planen er et hovedtema på [møtet i januar 2027]
 
 ### Funn om bord
 
-- **SB motor:** Minst én bolt i det bakre motorfestet er løs, og koblingen mellom motorens uttak og V-gearet mangler. Trolig har noen begynt å ta ut motoren, men gitt opp.
-- **BB motor:** Flere sjøvannsrør under kompressoren er løse, og flensboltene er rustet bort.
+- **SB motor:** Minst én bolt i den bakre fundamentlabben er løs, og koblingen mellom motorens uttaksflens og V-gearet mangler. Trolig har noen begynt å ta ut motoren, men gitt opp.
+- **BB motor:** Flere sjøvannsrør under luftkompressoren er løse, og flensboltene er rustet bort.
 
 ## Gangen i arbeidet
 
@@ -32,12 +32,12 @@ Reservemotoren gjøres klar først. Deretter byttes én side om gangen, SB førs
 |---|---|---|---|
 | 1 | Reservemotoren fra MMU kartlegges, gjøres klar og prøvestartes på land. Løftevei og løfteåk på plass. | – | Motoren er godkjent på verksted, løfteplan klar |
 | 2 | SB motor løftes ut | SB | Motoren i land, tilkoblinger merket |
-| 3 | Rørsystemer, koblinger, motorfester og fundament på SB side | SB | Sjøvannsrør trykktestet |
+| 3 | Rørsystemer, koblinger, fundamentlabber og fundamenter på SB side | SB | Sjøvannsrør trykkprøvet |
 | 4 | Overhaling av SB motor på verksted, med prøvestart på land | – | Pågår parallelt med trinn 5–7 |
-| 5 | Reservemotoren settes inn på SB side | SB | Montert, linjert og tilkoblet |
+| 5 | Reservemotoren settes inn på SB side | SB | Montert, rettet opp og tilkoblet |
 | 6 | BB motor løftes ut, overhaling starter | BB | Motoren i land, tilkoblinger merket |
-| 7 | Rørsystemer, koblinger, motorfester og fundament på BB side | BB | Sjøvannsrør trykktestet |
-| 8 | Den overhalte SB motoren settes inn på BB side | BB | Montert, linjert og tilkoblet |
+| 7 | Rørsystemer, koblinger, fundamentlabber og fundamenter på BB side | BB | Sjøvannsrør trykkprøvet |
+| 8 | Den overhalte SB motoren settes inn på BB side | BB | Montert, rettet opp og tilkoblet |
 | 9 | Overhalt BB motor prøvestartes og blir reservemotor på land | – | Reservemotor konservert og lagret |
 
 ## Detaljer per trinn
@@ -58,14 +58,14 @@ Reservemotoren gjøres klar først. Deretter byttes én side om gangen, SB førs
 ### Rørsystemer og fundament (trinn 3 og 7)
 
 - Arbeidet gjøres mens siden er tom.
-- **Trykktest sjøvannsrørene** før motoren settes inn.
+- **Trykkprøv sjøvannsrørene** før motoren settes inn.
 - På BB side må de løse sjøvannsrørene og de rustne flensboltene utbedres.
 
 ### Montering (trinn 5 og 8)
 
 - Skaff den **manglende koblingen** mellom motor og V-gear på SB side.
-- Bruk **nye bolter** i motorfestene.
-- **Linjer opp** motoren mot V-gearet.
+- Bruk **nye bolter** i fundamentlabbene.
+- **Rett opp** motoren mot V-gearet.
 - SB side skal være ferdig før arbeidet på BB side starter.
 
 ## Prøvestart på land
@@ -73,9 +73,9 @@ Reservemotoren gjøres klar først. Deretter byttes én side om gangen, SB førs
 Motorene skal ikke prøvekjøres om bord. Vi må undersøke om de kan prøvestartes på land **før** montering. Da kan feil rettes på verksted uten et nytt løft. Dette må avklares:
 
 - **Prøvebenk:** Finnes det en benk, eller et verksted med benk, som kan ta en Napier Deltic? Kan vi bygge et enkelt stativ?
-- **Hjelpesystemer:** Kjølevann, drivstoff, smøreolje, startluft, eksos og instrumentering må kobles til midlertidig.
+- **Hjelpesystemer:** Kjølevæske, sjøvann, brenselolje, smøreolje, startluft, ekshaust og instrumentering må kobles til midlertidig.
 - **Belastning:** Uten vannbrems eller annen last kan motoren bare kjøres på tomgang og lav belastning. Hva er nok for å godkjenne en motor?
-- **Sted og tillatelser:** Støy, eksos og brannsikring.
+- **Sted og tillatelser:** Støy, ekshaust og brannsikring.
 
 ## Reservemotor på sikt
 

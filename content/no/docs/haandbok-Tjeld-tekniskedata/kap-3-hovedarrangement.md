@@ -38,19 +38,19 @@ description: "Innredning, maskinarrangement, styring, propeller, dekksutstyr og 
 | Hovedmotorer | 2 × Napier Deltic T18-37K, D. Napier & Son Ltd., England |
 | Motortype | 18-sylindret hurtiggående totakt, motgående stempler, overladet og væskekjølt |
 | Ytelse | 3100 BHK ved 2100 o/min |
-| Reduksjonsgear | Innebygd, utveksling 1,8574:1, med innebygget reverseringsgear |
+| Reduksjonsgear | Innebygget, utvekslingsforhold 1,8574:1, med innebygget reverseringsgear |
 | Plassering | Én på hver side av senterlinjen, kraftuttak vendt forover |
 | Dreieretning | Motorene er like; motsatt propellretning fås ved å krysskoble oljetilførselsrørene på den ene motoren |
 | Fundament | 4 aluminiumsfundamenter på dragerne «A» og «B» |
 | Fundamentlabber | Gummiforinger; 4 bolter per labb, én passbolt i hver labb mot drivenden; labbene i fri ende kan vandre aksialt |
 | V-gear | D. Napier & Son Ltd., merket styrbord/babord; spiralskårne koniske tannhjul |
 | V-gear vinkel | 18° mellom inngående og utgående aksel |
-| V-gear utveksling | 1:1 |
+| V-gear omsetningsforhold | 1:1 |
 | V-gear propelltrust | Opptas av kulelager mellom utgående konisk drev og koblingsflens |
 | V-gear feste | 2 labber på aluminiumsfundamenter («A» og «B»), 4 passbolter per labb |
 | Kardanaksel | To sett tannhjulskoblinger, ett i hver ende |
 | Varmevekslere (olje- og ferskvannskjøler) | Serck Radiators Ltd., England; boltet sammen til én enhet per motor |
-| Sjøvanns-inntaksventiler | Aluminiumsbronse; stengbar tilbakeslagsventil med sil og gummikule |
+| Sjøvanns-inntaksventiler | Aluminiumsbronse; stengbar tilbakeslagsventil med sil og gummiball |
 
 ### Hjelpemaskineri
 
@@ -67,13 +67,13 @@ description: "Innredning, maskinarrangement, styring, propeller, dekksutstyr og 
 | Kompressorer | Wilhelm Poppe GmbH, Vest-Tyskland, type WP 2340 S |
 | Kompressortype | Ensylindret, to-trinns høytrykkskompressor, sjøvannskjølt fra hjelpemotorens kjølesystem |
 | Kompressorkapasitet | 0,127 m³/min ved arbeidstrykk 30 kg/cm² |
-| Kompressordrift | Fra generatorens gjennomgående aksel; «Conax»-clutch, 3 kileremmer «Continental» 13 × 1250 |
+| Kompressordrift | Fra generatorens gjennomgående aksel; «Conax» clutchkobling, 3 kileremmer «Continental» 13 × 1250 |
 | Startluftbeholdere | A/S Elektrisk Sveising, Norge; helsveiste stålflasker, én per kompressor |
 | Startluftbeholder volum | 126,5 l |
 | Startluftbeholder arbeidstrykk / prøvetrykk | 31,5 kg/cm² / 41 kg/cm² |
 | Lense- og brannpumper | Frank Mohn Mek. Industri, Norge, type U8; én per hjelpemotor |
 | Pumpetype og kapasitet | 2″ selvsugende rotorpumpe, 165 l/min mot 10 m løftehøyde |
-| Pumpedrift | Clutch og kileremmer fra hjelpemotorens frie ende; «Anderton»-clutch, to kileremmer «Atlas» B 77 + 2 |
+| Pumpedrift | Clutchkobling og kileremmer fra hjelpemotorens frie ende; «Anderton» clutchkobling, to kileremmer «Atlas» B 77 + 2 |
 | Luke i skott 49 til bakside hovedtavle | 420 × 800 mm, merket «Høyspenning Livsfare» |
 | Blyakkumulator | Under dørken i vanntett kasse av glassfiberarmert plast, luftet til dekk |
 
@@ -96,8 +96,8 @@ description: "Innredning, maskinarrangement, styring, propeller, dekksutstyr og 
 | Lagre | «Ferrobestos» i skroggjennomføringen, hvitmetall i øvre lagerhus; «Ferrobestos»-skive for trust |
 | Styreopplegg | Håndhydraulisk; sylinder type IR 2/60, rattpumpe med ekspansjonstank type H 60 |
 | Hydraulikkslanger | «Aeroquip» 2651-16 |
-| Sikkerhetsventil på styresylinder | Åpningstrykk 40 kg/cm² (kombinert med «by-pass»-ventil) |
-| Rorindikator | Elektrisk overføring fra potensiometer på babord ror, 115 V vekselstrøm |
+| Sikkerhetsventil på hydraulisk sylinder | Åpningstrykk 40 kg/cm² (kombinert med «by-pass»-ventil) |
+| Rorindikator | Elektrisk overføring fra rorpotensiometer på babord ror, 115 V vekselstrøm |
 | Nødstyring | På styrbord ror via kjede og kjedehjul, utveksling 2:1; aksel kan heves ca. 50 cm |
 
 ### Propellarrangement

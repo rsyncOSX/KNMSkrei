@@ -12,22 +12,15 @@ tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Propellarrangement, Styrea
 
 {{< hendelser >}}
 
-{{% alert title="Utkast" color="warning" %}}
-Verksted for overhaling av hovedmotorer. Det er kostbart og tidkrevende å etablere et fullverdig verksted for overhaling av hovedmotorer. Det anbefales å se på alternative og kanskje mer permanente løsninger.
-{{% /alert %}}
-
 ## 1. Etablering av verksted for overhaling av hovedmotorer
 
-*Tentativ plan*
-
-Motoren fra Marinemuseet (MMU) skal restaureres i plasthallen (teltet) inne i Hangar B. Teltet skal varmes opp, slik at vi kan jobbe gjennom vinteren.
-Se forslaget til plassbehov og innredning, med truck i stedet for traverskran: [Forslag: verkstedtelt for Deltic-motorer i Hangar B]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/verkstedtelt.md" >}}).
+Arbeidet fortsetter fra [uke 51 og 52]({{< relref "/docs/prosjekt-no/planer/2026-uke-51/_index.md" >}}). Se også [forslaget til verkstedtelt i Hangar B]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/verkstedtelt.md" >}}).
 
 ## 2. Planlegge dugnad
 
-Trekking av propeller og aksler og demontering av ror og styremaskin er tenkt gjort på dugnad. Hjelpemotorer og generator må demonteres og løftes ut for forsendelse til Mandal.
+Trekking av propeller og propellaksler, og demontering av ror og styremaskin er tenkt gjort på dugnad. Hjelpemotorer og generatorer må demonteres og løftes ut for forsendelse til Mandal.
 
-- [Våren 2027]({{< relref "/docs/prosjekt-no/planer/var-2027.md" >}}): hjelpemotor, propellaksler, ror og styremaskin, og klargjøring for løft
+- [Våren 2027]({{< relref "/docs/prosjekt-no/planer/var-2027.md" >}}): hjelpemotorer, propellaksler, ror og styremaskin, og klargjøring for løft
 
 ## Oppgaver denne uken
 

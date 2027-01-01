@@ -1,5 +1,5 @@
 ---
-title: "Kapittel 2 – Skrog-beskrivelse"
+title: "Kapittel 2 – Skrogbeskrivelse"
 linkTitle: "2. Skrog"
 weight: 20
 description: "Materialer, beslag og forsterkninger i skroget, fra kapittel 2 i håndboken."

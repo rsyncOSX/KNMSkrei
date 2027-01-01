@@ -20,7 +20,7 @@ Det er svært betryggende for maskinprosjektet at flere med samme interesse og b
 ## Kort sagt
 
 - Hjelpemotorene løftes ut i april eller mai 2027, etter besøket i England.
-- Kompressorene demonteres, og remdrift og clutchkobling kontrolleres.
+- Kompressorene demonteres, og kileremmer og clutchkobling kontrolleres.
 - Tilstanden på hovedmotorene må kartlegges. Vi ber Deltic-miljøet i England om hjelp.
 
 ## Oppgaver fra møtet
@@ -32,8 +32,8 @@ Statusen er den som gjelder i dag, ikke den som gjaldt på møtet.
 ## Videre arbeid
 
 1. Bent Smørsteen setter i gang asbestsaneringen (Isegran Fartøyvernsenter). Isegran tar mål av alle isolasjonsmatter, slik at Isegran eller andre kan lage nye. Det gjelder:
-   * eksos på hovedmotorene
-   * eksos på hjelpemotorene
+   * ekshaust på hovedmotorene
+   * ekshaust på hjelpemotorene
    * isolasjon på kompressorer og turbiner
 
    *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).*
@@ -56,15 +56,15 @@ Det er også svært viktig å kartlegge tilstanden på motorene om bord. Prosjek
 
 ## Hjelpemotorer
 
-Hver hjelpemotor har drivremmer og en kompressor som lager trykkluft til start av hovedmotorene. Hjelpemotorene startes med 24 V elektrisk starter. Mandal ønsker å overhale dem, og det kan være en fordel å sende begge dit med generator.
+Hver hjelpemotor har kileremmer og en luftkompressor som lager startluft til start av hovedmotorene. Hjelpemotorene startes med 24 V elektrisk starter. Mandal ønsker å overhale dem, og det kan være en fordel å sende begge dit med generator.
 
 Prosjektet bør demontere og overhale kompressorene.
 
 1. Leif Rune, ansvarlig for elektro, bes foreslå hvem som bør overhale generatorene, og om de skal følge hjelpemotorene til Mandal. Svar gjerne innen midten av januar 2027.
-2. Kompressorene demonteres, og remdrift og clutchkobling kontrolleres.
+2. Kompressorene demonteres, og kileremmer og clutchkobling kontrolleres.
 3. Prosjektet har ansvaret for å løfte ut hjelpemotorene. Hvem som gjør det, og hvordan, avgjøres senere. Løftet er planlagt i april/mai 2027, etter besøket i England.
-   * Det antatte oljereservoaret til V-gearet må fjernes først.
-   * Maskinluken bak luftvernkanonen på akterdekket må løftes av.
+   * Det antatte oljereservoaret til V-gearet (systemtanken for smøreolje) må fjernes først.
+   * Maskinromsluken bak luftvernkanonen på akterdekket må løftes av.
    * Vi trenger kranbil.
 
 ## Kompetanse på Deltic og Tjeld-klassen

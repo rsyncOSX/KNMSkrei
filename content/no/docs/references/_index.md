@@ -29,5 +29,5 @@ Alle eksterne nettreferanser i dokumentasjonen av maskinrommet på KNM Skrei er 
 
 ## Kilder brukt andre steder i dokumentasjonen
 
-- [Tjeld-klassen: spesifikasjoner (norsk Wikipedia)](https://no.wikipedia.org/wiki/Tjeld-klassen#Spesifikasjoner): maskindata for klassen, brukt på siden [Hovedmotorer]({{< relref "/docs/main-engines/_index.md" >}}). Kontrollert 3. november 2026.
+- [Tjeld-klassen: spesifikasjoner (norsk Wikipedia)](https://no.wikipedia.org/wiki/Tjeld-klassen#Spesifikasjoner): maskindata for klassen, brukt på siden [Nasty/Tjeld-klassen og Napier Deltic-motorene](vessels-and-engines/). Kontrollert 3. november 2026.
 - [Kort video av KNM Skrei (YouTube)](https://youtu.be/t1PoBmxvgOA): lenket fra [Noen bilder fra november 2026]({{< relref "/docs/images/_index.md" >}}).

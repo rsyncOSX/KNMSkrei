@@ -16,9 +16,9 @@ tema: [Elektrisk anlegg]
 ## Inspeksjon
 - [ ] Samleskinner, skjøter og isolatorer: misfarging, oksidering, krypestrømspor, løse bolter.
 - [ ] Sikringsholdere og pakkebrytere: kontakter, mekanikk, merking og sikringsstørrelser.
-- [ ] Instrumenter: volt-, ampere-, kW-, Hz-målere, synkroniseringsinstrument og jordvoltmetre.
+- [ ] Instrumenter: volt-, ampere-, kW- og frekvensmetre, synkroniseringsinstrument og jordvoltmetre.
 - [ ] Transformatorer 440/220 V og 440/115 V, likeretter og trinnkobler.
-- [ ] Batterier, batterikasse og ventilasjon.
+- [ ] Blyakkumulatorer, batterikasse og ventilasjon.
 
 ## Testspenning
 Testspenningen fastsettes av elektriker med marin erfaring. Som utgangspunkt brukes vanlig praksis (IEC 60364-6):
@@ -37,7 +37,7 @@ Referanseverdiene gjelder nye anlegg og må vurderes for et gammelt skipsanlegg.
 * **Generatorer:** vikling mot ramme, fase mot fase; magnetisering med lav testspenning. Registrer 1-minuttsverdi og eventuelt polarisasjonsindeks.
 * **440 V:** alle faser mot jord og mot hverandre, med kursene åpne.
 * **220 V og 115 V:** transformatorer primær–sekundær og mot jord; kurser med laster frakoblet.
-* **24 V:** pluss og minus mot jord, med batteri og likeretter frakoblet. Kontroller at returen er isolert.
+* **24 V:** pluss og minus mot jord, med akkumulator og likeretter frakoblet. Kontroller at returen er isolert.
 
 ## Måleprotokoll og vurdering
 

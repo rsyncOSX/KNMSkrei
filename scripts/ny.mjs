@@ -1,5 +1,5 @@
 // Lager en ny ukeplan, møteside eller hovedkomponent under content/no/docs/prosjekt-no/.
-// Bruk: npm run ny:uke 2027-2   eller   npm run ny:mote 2027-02-25   eller   npm run ny:komponent "Drivstoffanlegg"
+// Bruk: npm run ny:uke 2027-2   eller   npm run ny:mote 2027-02-25   eller   npm run ny:komponent "Ventilasjon"
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -103,7 +103,7 @@ Skrives etter møtet.
   const navn = process.argv.slice(3).join(' ').trim();
   const mappe = navn.toLowerCase().replaceAll('æ', 'ae').replaceAll('ø', 'o').replaceAll('å', 'a')
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  if (!mappe || /["\\]/.test(navn)) avbryt('Skriv navnet på komponenten, for eksempel: npm run ny:komponent "Drivstoffanlegg"');
+  if (!mappe || /["\\]/.test(navn)) avbryt('Skriv navnet på komponenten, for eksempel: npm run ny:komponent "Ventilasjon"');
   skriv(`hovedkomponenter/${mappe}`, `---
 title: "${navn}"
 weight: 500
@@ -120,5 +120,5 @@ no_list: true
 
 `);
 } else {
-  avbryt('Bruk: npm run ny:uke 2027-2 eller npm run ny:mote 2027-02-25, eller npm run ny:komponent "Drivstoffanlegg"');
+  avbryt('Bruk: npm run ny:uke 2027-2 eller npm run ny:mote 2027-02-25, eller npm run ny:komponent "Ventilasjon"');
 }

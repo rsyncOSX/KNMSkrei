@@ -8,7 +8,7 @@ tema: [Kontrollrom og STK, Hovedmotorer, Hjelpemotorer]
 
 ## 1. Formål
 STK skal:
-* samle inn og logge måledata fra begge hovedmotorer, gir, hjelpeaggregater og fellessystemer;
+* samle inn og logge måledata fra begge hovedmotorer, V-gear, hjelpemotorer, generatorer og fellessystemer;
 * vise trender og gi tidlige varsler, slik at motorene beskyttes;
 * gi objektiv dokumentasjon av gangtimer, starter, belastning og tilstand;
 * gi teknisk gruppe på land tilgang til data.
@@ -33,27 +33,27 @@ Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktig
 
 ## 4. Dublering av givere med T-stykker (metode B)
 
-**Trykk (smøreolje, clutch, V-gear, diesel, kjølevæske, ladeluft, startluft):**
+**Trykk (smøreolje, clutch, V-gear, brenselolje, kjølevæske, boost, startluft):**
 * Monter et **T-stykke** i den eksisterende trykkledningen til originalinstrumentet. Det ene løpet går til originalinstrumentet som før, det andre til en ny **trykktransmitter** (4–20 mA).
 * Sett en **instrumentventil (stengeventil/nålventil)** foran transmitteren, slik at den kan skiftes eller kobles ut uten å påvirke originalinstrumentet.
 * Bruk **pulsdemper (snubber)** der trykket pulserer.
 * Kartlegg **gjengetypen** på eksisterende forbindelser før innkjøp. Utstyret er britisk; regn med BSP/BSPT eller andre britiske gjenger.
-* **Smøreolje og drivstoff krever ekstra omhu.** Et brudd i et T-stykke eller en slange kan tømme motoren for olje på sekunder. Bruk godkjente høytrykksfittings, sikre mot vibrasjon, og trykkprøv etter montering. Vurder plassering (ved motoruttaket eller ved panelet) ut fra vibrasjon og tilkomst.
+* **Smøreolje og brenselolje krever ekstra omhu.** Et brudd i et T-stykke eller en slange kan tømme motoren for olje på sekunder. Bruk godkjente høytrykksfittings, sikre mot vibrasjon, og trykkprøv etter montering. Vurder plassering (ved motoruttaket eller ved instrumenttavlen) ut fra vibrasjon og tilkomst.
 * Velg transmittere med område som dekker originalskalaen (for eksempel 0–15 bar for 0–200 lb/in²) og vis verdiene i STK i **lb/in²**, slik at de kan sammenlignes direkte med originalinstrumentene. Vis bar i tillegg.
 
 **Temperatur (smøreolje inn/ut, kjølevæske, V-gear):**
 * Hvis originalen er **kapillærtermometer**: monter ny **termolomme** i et T-stykke eller en ledig studs i samme rør, med ny Pt100-føler og transmitter.
 * Hvis originalen har **elektrisk giver**: bruk metode A.
 
-**Eksostemperatur (18 pyrometre per motor):**
-* Pyrometrene er trolig termoelementer med Weston-instrumenter (millivoltmetre). Bruk metode A med **isolerte termoelement-transmittere med høy inngangsimpedans**, koblet parallelt over hvert originalinstrument. Kontroller at visningen er uendret etter tilkobling.
+**Ekshausttemperatur (18 ekshausttermometre per motor):**
+* Ekshausttermometrene er trolig termoelementer med Weston-instrumenter (millivoltmetre). Bruk metode A med **isolerte termoelement-transmittere med høy inngangsimpedans**, koblet parallelt over hvert originalinstrument. Kontroller at visningen er uendret etter tilkobling.
 * Alternativ (metode B): **doble termoelementer** (to elementer i samme føler), der det ene går til originalinstrumentet og det andre til STK. Dette krever at originale følere skiftes, og avklares med vernemyndighet.
 * Bruk riktig kompensasjonskabel og unngå jordsløyfer.
 
 **Turtall:**
 * Metode A over tachogeneratoren (spenning, høy impedans), eller metode B med ny induktiv pulsgiver mot et tannhjul eller svinghjul, montert med klemme.
 
-**Pumpeåpning (drivstoffpådrag):**
+**Pumpeåpning:**
 * Hvis det finnes en elektrisk giver: metode A. Ellers en ny lineær posisjonsgiver festet med klemme på reguleringsstangen, uten å bore.
 
 **Brytere og lamper (smøreolje varsellampe m.fl.):**
@@ -64,7 +64,7 @@ Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktig
 | Signaltype | Tilkobling | Merknad |
 | :--- | :--- | :--- |
 | Resistiv giver (f.eks. 10–180 Ω) | Spenningsmåling med høy impedans over giveren | Originalinstrumentet skal vise det samme før og etter |
-| Termoelement (mV, eksos) | Isolert termoelement-transmitter med høy impedans | Unngå jordsløyfer; kompensasjonskabel |
+| Termoelement (mV, ekshaust) | Isolert termoelement-transmitter med høy impedans | Unngå jordsløyfer; kompensasjonskabel |
 | 4–20 mA | Galvanisk isolert signalsplitter (1 inn, 2 ut) | Kontroller belastningen i sløyfa |
 | Tachogenerator (turtall) | Spenningsmåling med høy impedans | Alternativt egen pulsgiver (metode B) |
 | Trykk- og temperaturbrytere, lamper | Optoisolert digital inngang eller hjelperelé | Bevar originalens alarmfunksjon |
@@ -87,13 +87,13 @@ Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktig
 | `LO-ALM` | Smøreolje varsellampe | Rød lampe | A (digital) |
 | `FW-P` | Kjølevæsketrykk | Kj.veske trykk 0–50 lb/in² | B |
 | `FW-T` | Kjølevæsketemperatur | Kj.veske temp 0–100 °C | A eller B |
-| `FO-P` | Drivstofftrykk | Diesel trykk 0–50 lb/in² | B |
-| `CA-P` | Ladelufttrykk | Boost trykk 0–25 lb/in² | B |
+| `FO-P` | Brenseloljetrykk | Diesel trykk 0–50 lb/in² | B |
+| `CA-P` | Boosttrykk | Boost trykk 0–25 lb/in² | B |
 | `CL-P` | Clutchtrykk | Clutch trykk 0–200 lb/in² | B |
 | `VD-P` / `VD-T` | V-gear trykk / temperatur | V-drive trykk / temp | B / A eller B |
 | `RPM` | Turtall | Omdr./min 0–2 400 | A eller B |
-| `RACK` | Pumpeåpning (drivstoffpådrag) | Pumpeåpning 85–155 | A eller B |
-| `EX-A1`…`EX-C6` | Eksostemperatur per sylinder (18) | Pyrometre 0–800 °C | A |
+| `RACK` | Pumpeåpning | Pumpeåpning 85–155 | A eller B |
+| `EX-A1`…`EX-C6` | Ekshausttemperatur per sylinder (18) | Ekshausttermometre 0–800 °C | A |
 
 ### Per hovedmotor: nye målinger uten originalinstrument (forslag)
 
@@ -106,7 +106,7 @@ Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktig
 
 | Tag | Beregning |
 | :--- | :--- |
-| `EX-AVG-A/B/C` | Snitt eksostemperatur per bank |
+| `EX-AVG-A/B/C` | Snitt ekshausttemperatur per sylinderblokk |
 | `EX-DEV` | Største avvik fra snitt; peker på innsprøytning eller forbrenning i én sylinder |
 | `RUN` | Motor går (fra turtall); gir gangtimer og antall starter |
 | `LOAD-T` | Tid over 1 800 o/min (maks. 15 min) og tid over 1 700 o/min (maks. 2 timer ifølge Tjeld-håndboken, [tekniske data for hovedmotorene]({{< relref "/docs/prosjekt-no/hovedkomponenter/hovedmotorer/_index.md" >}}#tekniske-data)) |
@@ -115,7 +115,7 @@ Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktig
 
 | Tag | Parameter | Original |
 | :--- | :--- | :--- |
-| `GEN1-` / `GEN2-` `U`, `I`, `P`, `F` | Spenning, strøm, effekt, frekvens per generator | Volt-, ampere-, kW- og Hz-målere på hovedtavlen |
+| `GEN1-` / `GEN2-` `U`, `I`, `P`, `F` | Spenning, strøm, effekt, frekvens per generator | Volt-, ampere-, kW- og frekvensmetre på hovedtavlen og kontrolltavlen |
 | `ISO-440` / `ISO-220` / `ISO-115` | Isolasjonstilstand | Jordvoltmetre (vurder IMD med utgang) |
 | `DC-U` / `DC-I` | 24 V spenning og strøm | Voltmeter og ampermeter 24 V |
 | `RECT-U` / `RECT-I` | Likeretter | Voltmeter og ampermeter likeretter |
@@ -123,8 +123,8 @@ Siden motorene ikke kan erstattes, er tidlig varsling og full logging den viktig
 | `AUX1-` / `AUX2-` | Hjelpemotorer: oljetrykk, temperatur, gangtimer | Kartlegges |
 | `BILGE-MR` | Lensealarm maskinrom | Ny eller original (kartlegges) |
 | `ER-T` | Temperatur i maskinrommet | Ny |
-| `FO-L1` / `FO-L2` | Nivå i drivstofftankene | Kartlegges |
-| `SHORE` | Landstrøm tilkoblet | Velger på tavlen |
+| `FO-L1` / `FO-L2` | Nivå i lagringstankene for brenselolje | Kartlegges |
+| `SHORE` | Landtilkobling tilkoblet | Vender på hovedtavlen |
 
 **Grenseverdier** (alarm lav/høy og forsinkelse) fylles ut fra motorhåndboken og godkjennes av teknisk ansvarlig. De fylles **ikke** ut med antakelser. Kildene er uenige om clutchtrykket ved 2 100 o/min: Tjeld-håndboken oppgir 125–130 lb/in², Deltic-manualen 165–175 lb/in². Dette må avklares før grensen settes.
 

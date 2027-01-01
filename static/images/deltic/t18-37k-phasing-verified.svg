@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title description">
 <title id="title">Veivakselfasing i Napier Deltic T18-37K</title>
-<desc id="description">Sett fra den frie enden med eksosstempelet i C1 i øvre dødpunkt. A1 ligger til venstre, B1 øverst og C1 til høyre. Hver veivtapp deles av to veivstenger. Alle seks stempelvinklene følger håndbokens figur 1.8. Lengdemålene er skjematiske.</desc>
+<desc id="description">Sett fra den frie enden med ekshauststempelet i C1 i øvre dødpunkt. A1 ligger til venstre, B1 øverst og C1 til høyre. Hver veivtapp deles av to veivstenger. Alle seks stempelvinklene følger håndbokens figur 1.8. Lengdemålene er skjematiske.</desc>
 <defs>
   <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#183448"/></marker>
   <style>
@@ -24,7 +24,7 @@
 </defs>
 <rect width="1280" height="900" fill="#fff"/>
 <text x="52" y="66" font-size="39" font-weight="700">Napier Deltic T18-37K</text>
-<text x="52" y="103" font-size="22" class="muted">Veivakselfasing, eksosstempel C1 i ØD · Sett fra den frie enden</text>
+<text x="52" y="103" font-size="22" class="muted">Veivakselfasing, ekshauststempel C1 i ØD · Sett fra den frie enden</text>
 <path d="M52 127 H1228 M825 161 V799 M52 837 H1228" class="rule"/>
 
 <g id="bank-A1" transform="translate(140 215) rotate(60)">
@@ -103,7 +103,7 @@
   <text y="194" font-size="26" font-weight="700">Fasing etter håndboken</text>
   <text y="225" font-size="16" class="muted">Vinkler før hvert stempels eget ØD</text>
   <g font-size="17" font-weight="700">
-    <text y="272">Rekke</text><text x="95" y="272" class="E">E · Eksos</text><text x="241" y="272" class="I">I · Innsug</text>
+    <text y="272">Sylinder</text><text x="95" y="272" class="E">E · Ekshaust</text><text x="241" y="272" class="I">I · Innsug</text>
   </g>
   <path d="M0 283 H350 M0 327 H350 M0 371 H350 M0 415 H350" class="rule"/>
   <g font-size="19">
@@ -112,7 +112,7 @@
     <text y="399">C1</text><text x="95" y="399">0° · BC</text><text x="241" y="399">20° · CA</text>
   </g>
   <text y="456" font-size="17" font-weight="700">C1 er nær slutten av kompresjonen.</text>
-  <text y="483" font-size="16">Eksosstempelet er i ØD, innsug er på vei.</text>
+  <text y="483" font-size="16">Ekshauststempelet er i ØD, innsug er på vei.</text>
   <text y="520" font-size="16">AB og BC roterer med klokken.</text>
   <text y="545" font-size="16">CA roterer mot klokken.</text>
   <text y="570" font-size="16">Én felles veivtapp er vist per aksel.</text>

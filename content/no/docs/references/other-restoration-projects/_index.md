@@ -10,13 +10,13 @@ Kildene ble gjennomgått **1. november 2026**. Et restaurert fartøy har ikke n�
 
 ## Deltic Preservation Society – Barrow Hill, Storbritannia
 
-Foreningen vedlikeholder bevarte Class 55-lokomotiver og Napier Deltic-motorenheter. Restaureringen av **motorenhet 430 til 55009 Alycidon** er et særlig nyttig eksempel på motornivå. Enheten gikk sist i 1981; det publiserte arbeidet omfatter nye slanger og tetninger i injektorlommene, overhaling av fasingsgirkassen og oppussing av generatoren. Installasjonen og gjeninnsettingen i drift ble omtalt sent i 2025.
+Foreningen vedlikeholder bevarte Class 55-lokomotiver og Napier Deltic-motorenheter. Restaureringen av **motorenhet 430 til 55009 Alycidon** er et særlig nyttig eksempel på motornivå. Enheten gikk sist i 1981; det publiserte arbeidet omfatter nye slanger og tetninger i injektorlommene, overhaling av fase-gearet og oppussing av generatoren. Installasjonen og gjeninnsettingen i drift ble omtalt sent i 2025.
 
 DPS er en av prosjektets hovedkontakter i England. Vår kontakt er Antony S Kornas, B Eng C Eng FIRSE FIET, Company Secretary i DPS.
 
 - [Rapport om motorinspeksjon og restaurering av motorenhet 430](https://www.thedps.co.uk/post/good-news-for-suspect-napier-power-unit) – en førstehåndsberetning med bilder og navngitte spesialistleverandører.
 - [Fullført installasjon av motorenheten](https://www.railforum.uk/2025/12/volunteer-led-overhaul-sees-13-ton-napier-power-unit-fitted-to-iconic-deltic/) – Rail Forums omtale fra desember 2025.
-- [Nytt fra foreningens verksted](https://www.thedps.co.uk/news) – løpende rapporter om vedlikehold og restaurering, blant annet videre arbeid med fasingsgirkassen i september 2026.
+- [Nytt fra foreningens verksted](https://www.thedps.co.uk/news) – løpende rapporter om vedlikehold og restaurering, blant annet videre arbeid med fase-gearet i september 2026.
 
 Inspeksjonsrapporten nevner Power Engineering Projects Ltd, Compact Orbital Gears og Dorlec som leverandører som har deltatt i inspeksjon eller komponentoverhaling. Hva de tilbyr i dag, og om de egner seg for de marine motorene på Skrei, må avklares direkte med dem.
 

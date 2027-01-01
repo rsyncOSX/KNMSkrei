@@ -5,15 +5,15 @@
   },
   {
     "id": "IMG_2370",
-    "caption": "Styrbord aksel og propell under akterenden."
+    "caption": "Styrbord propellaksel og propell under akterenden."
   },
   {
     "id": "IMG_2371",
-    "caption": "Babord aksel og propell under akterenden."
+    "caption": "Babord propellaksel og propell under akterenden."
   },
   {
     "id": "IMG_2373",
-    "caption": "KNM Skrei i hangaren, med skrognummer P 980 synlig."
+    "caption": "KNM Skrei i hangaren, med skrognummer P 380 synlig."
   },
   {
     "id": "IMG_2380",
@@ -25,11 +25,11 @@
   },
   {
     "id": "IMG_2382",
-    "caption": "Overvåkingspanel for elektrisk hovedforsyning."
+    "caption": "Hovedtavlen i kontrollrommet."
   },
   {
     "id": "IMG_2383",
-    "caption": "Overvåkingspanel for styrbord hovedmotor."
+    "caption": "Instrumenttavle for styrbord hovedmotor."
   },
   {
     "id": "IMG_2384",
@@ -37,11 +37,11 @@
   },
   {
     "id": "IMG_2386",
-    "caption": "Overvåkingspanel for babord hovedmotor."
+    "caption": "Instrumenttavle for babord hovedmotor."
   },
   {
     "id": "IMG_2388",
-    "caption": "Elektrisk overvåkingspanel."
+    "caption": "Kontrolltavlen, med voltmetre, ampermetre og jordvoltmetre."
   },
   {
     "id": "IMG_2391",
@@ -57,7 +57,7 @@
   },
   {
     "id": "IMG_2396",
-    "caption": "Stående sylindrisk beholder med tilhørende rør i maskinrommet."
+    "caption": "Systemtank for smøreolje, med rør, i maskinrommet."
   },
   {
     "id": "IMG_2398",
@@ -69,7 +69,7 @@
   },
   {
     "id": "IMG_2403",
-    "caption": "Akselkobling synlig gjennom en åpning i dørkplatene."
+    "caption": "V-gear og kardanaksel, sett ned gjennom dørken."
   },
   {
     "id": "IMG_2404",
@@ -117,6 +117,6 @@
   },
   {
     "id": "IMG_2422",
-    "caption": "Aksel og kobling under enden av en hovedmotor."
+    "caption": "Kardanaksel mellom hovedmotor og V-gear."
   }
 ]

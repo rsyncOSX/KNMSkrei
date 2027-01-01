@@ -21,7 +21,7 @@ Dette er et forslag til diskusjon. Mål og vekter må kontrolleres mot Napier-do
 
 ## 1. Motoren står på en fast transportramme
 
-Hver motor står på en stiv stålramme som følger motorføttene. Rammen har:
+Hver motor står på en stiv stålramme som følger fundamentlabbene. Rammen har:
 
 - **gaffellommer på langsiden**, slik at trucken løfter motoren på tvers. Da blir lastsenteret ca. 1,1 m. Løfter trucken motoren på langs, blir lastsenteret ca. 1,7 m, og det tåler ingen vanlig truck.
 - **innebygd dryppetrau**.
@@ -33,7 +33,7 @@ Motoren flyttes alltid sammen med rammen, også når den løftes ut av båten. V
 
 | Punkt | Krav |
 |---|---|
-| Last | Over 5 t motor + gir og påmontert utstyr + ramme ≈ **6–6,5 t**. Må bekreftes fra Napier-dokumentasjonen. |
+| Last | Over 5 t motor med gear + påmontert utstyr + ramme ≈ **6–6,5 t**. Må bekreftes fra Napier-dokumentasjonen. |
 | Kapasitet | Må tåle ca. 6,5 t ved **1,1 m lastsenter**. I praksis betyr det en truck merket **10–12 t** (merkingen gjelder 600 mm lastsenter). Må kontrolleres mot truckens lastdiagram. |
 | Gafler | Forlengere på ca. 2,4 m |
 | Drift | Elektrisk eller gass, ikke diesel, så lenge den kjører innendørs i hangaren |
@@ -70,14 +70,14 @@ Teltet blir ca. **150 m²**.
 | Sone | Innhold | Ca. areal |
 |---|---|---|
 | Motorplass A og B | Motor på ramme med ca. 1,2 m arbeidsklaring rundt | 2 × 27 m² |
-| Utlegg og adkomst | Reoler og bord på hjul for veivaksler, sylinderblokker, 36 stempler, foringer, blåser og fasegir | 66 m² |
+| Utlegg og adkomst | Reoler og bord på hjul for veivaksler, sylinderblokker, 36 stempler, foringer, turboblåser og fase-gear | 66 m² |
 | Ren benk og måling | Adskilt fra skittent arbeid | 10 m² |
 | Lager og verktøy | Reoler og spesialverktøy | 10 m² |
 | Vask og avfetting | Med avsug, helst avskjermet eller utenfor teltet | 8 m² |
 
 ## 4. Løfting uten traverskran
 
-- **En mobil portalkran** på hjul spenner over rammen og trilles mellom de to motorplassene. Den trenger et spenn på ca. 3,5–4 m og en krokhøyde på ca. 4,5 m. Kapasiteten settes etter den tyngste enkeltdelen ved demontering, som sylinderblokk, veivhus eller gir. Disse vektene må hentes fra overhalingsmanualen.
+- **En mobil portalkran** på hjul spenner over rammen og trilles mellom de to motorplassene. Den trenger et spenn på ca. 3,5–4 m og en krokhøyde på ca. 4,5 m. Kapasiteten settes etter den tyngste enkeltdelen ved demontering, som sylinderblokk, veivkasse eller reverseringsgear. Disse vektene må hentes fra overhalingsmanualen.
 - **Et lite løfteåk eller en jibb** ved benkene, for stempler, foringer og ventiler.
 
 ## 5. Det teltet må ha
@@ -91,7 +91,7 @@ Teltet blir ca. **150 m²**.
 
 ## Åpne punkter
 
-1. Nøyaktig vekt og tyngdepunkt for T18-37K med gir, fra Napier-dokumentasjonen.
+1. Nøyaktig vekt og tyngdepunkt for T18-37K med gear, fra Napier-dokumentasjonen.
 2. Vekten av de tyngste delene ved demontering, som avgjør hvor stor portalkranen må være.
 3. Hvor mye gulvet i Hangar B tåler, og hvor mye fritt gulv det er foran teltet.
 4. Hangareierens krav til brannsikring og til bruk av truck innendørs.

@@ -1,7 +1,7 @@
 ---
 title: "V-gear og kardanaksler"
 weight: 20
-description: "Ett V-gear per motor, vinkel 18°, utveksling 1:1, med trykk- og temperaturmåling på panelet. Kardanaksel mellom motor og V-gear."
+description: "Ett V-gear per motor, vinkel 18°, omsetningsforhold 1:1, med trykk- og temperaturmåling på instrumenttavlen. Kardanaksel mellom motor og V-gear."
 # Status: ikke startet, planlegges, pågår, venter eller utført
 status: ikke startet
 merknad: "Koblingen mellom SB motor og V-gearet mangler."
@@ -19,12 +19,12 @@ no_list: true
 | Opplysning | Verdi |
 | :--- | :--- |
 | V-gear | 2 × D. Napier & Son Ltd., merket styrbord og babord; spiralskårne koniske tannhjul |
-| Vinkel og utveksling | 18° mellom inngående og utgående aksel, 1:1 |
+| Vinkel og omsetningsforhold | 18° mellom inngående og utgående aksel, 1:1 |
 | Propelltrust | Opptas av kulelager i V-gearet |
-| Kardanaksel | Mellom motorens uttak og V-gearet, med tannhjulskobling i hver ende |
-| Smøreolje | Egen sugepumpe og returpumpe per V-gear, olje fra systemtanken |
+| Kardanaksel | Mellom motorens uttaksflens og V-gearets inntaksflens, med to sett tannhjulskoblinger, ett i hver ende |
+| Smøreolje | Egen sugepumpe og returoljepumpe per V-gear, olje fra systemtanken |
 
 ## Arbeid
 
-* **V-gear:** tapp og analyser olje; inspiser tannhjul og trykklagre. Registrer type, og kontroller vinkel (18°) og utvekslingsforhold (1:1) mot Tjeld-håndboken.
-* **Kardanaksler og koblinger:** registrer type; inspiser ledd, lagre og spor.
+* **V-gear:** tapp og analyser olje; inspiser tannhjul og kulelageret som tar opp propelltrusten. Registrer type, og kontroller vinkel (18°) og omsetningsforhold (1:1) mot Tjeld-håndboken.
+* **Kardanaksler:** registrer type; inspiser tannhjulskoblingene og flensene.

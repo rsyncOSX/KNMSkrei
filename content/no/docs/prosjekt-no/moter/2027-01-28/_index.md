@@ -36,10 +36,10 @@ tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Startluftsystem, Ekshaust 
    {.agenda-sub}
 5. Hjelpemotorer til Mandal
    - 5.1 Med eller uten generatorer
-   - 5.2 Planlegge demontering av den felles smøreoljetanken for motor og gir, som må gjøres først. Se [innspill fra Reidar Gullbrå]({{< relref "/docs/prosjekt-no/moter/2026-12-10/innspill/index.md" >}})
-   - 5.3 Planlegge løft av hjelpemotorene (Nordic Crane, ca. én ukes varsel, april/mai), samordnet med løft av maskinluken
-   - 5.4 Maskinluken: settes den på igjen etter løftet?
-   - 5.5 Demontering og overhaling av trykkluftkompressorene
+   - 5.2 Planlegge demontering av systemtanken for smøreolje, som er felles for motor og V-gear, som må gjøres først. Se [innspill fra Reidar Gullbrå]({{< relref "/docs/prosjekt-no/moter/2026-12-10/innspill/index.md" >}})
+   - 5.3 Planlegge løft av hjelpemotorene (Nordic Crane, ca. én ukes varsel, april/mai), samordnet med løft av maskinromsluken
+   - 5.4 Maskinromsluken: settes den på igjen etter løftet?
+   - 5.5 Demontering og overhaling av luftkompressorene
    {.agenda-sub}
 6. Befaringer på KNM Skrei i januar 2027
    - 6.1 Status etter befaringen med Isegran Fartøyvernsenter AS 6. januar 2027

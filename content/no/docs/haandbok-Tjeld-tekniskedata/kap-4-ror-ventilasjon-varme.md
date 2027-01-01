@@ -34,7 +34,7 @@ description: "Tanker, trykkprøving, kjølesystemer, startluft, ekshaust, lense-
 |---|---|
 | Rørsystem, prøvetrykk | 3,5 kg/cm² |
 | Termostatventil | Voksfylt kapsel med roterende ventil, ikke justerbar |
-| V-gear | Egen sugepumpe og returpumpe per V-gear, olje fra systemtanken; dobbelfilter på trykksiden |
+| V-gear | Egen sugepumpe og returoljepumpe per V-gear, olje fra systemtanken; dobbelfilter på trykksiden |
 
 ## Sjøvannskjølesystem (art. 4.3.1)
 
@@ -67,7 +67,7 @@ description: "Tanker, trykkprøving, kjølesystemer, startluft, ekshaust, lense-
 
 | Parameter | Verdi |
 |---|---|
-| Hovedrør hovedmotor | 17″ diameter (fleksibelt rør, kaskadebend, grenrør, bend, fleksibelt rør) |
+| Rør, hovedmotor | 17″ diameter (fleksibelt rør, kaskadebend, grenrør, bend, fleksibelt rør) |
 | Utløp gjennom speilet | 8″ rør med fleksible stykker |
 | Undervannsutløp | Kvadratisk tverrsnitt med spjeld, rustfritt stål |
 | Materialer | Rustfritt stål; kaskadebend og 8″ fleksible rør av vanlig stål; 17″ fleksible rør av «Monel alloy 400» |
@@ -86,7 +86,7 @@ description: "Tanker, trykkprøving, kjølesystemer, startluft, ekshaust, lense-
 
 | Parameter | Verdi |
 |---|---|
-| Lensepumper | 2, kileremdrevet fra hjelpemotorene |
+| Lensepumper | 2, drevet med kileremmer fra hjelpemotorene |
 | Sugeledninger | 3, av plast, med stengbare tilbakeslagsventiler og siler |
 | Håndlensepumper | 7, én i hver seksjon II–VIII |
 | Skott i seksjon III | Vanntett opp til 1650 mm over basislinjen |
