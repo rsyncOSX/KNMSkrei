@@ -25,15 +25,8 @@ markup:
 titleCaseStyle: firstupper
 taxonomies:
   tema: tema
-outputFormats:
-  # bygg.json: når nettstedet ble bygget, og datoene da listene endrer seg
-  bygg:
-    mediaType: application/json
-    baseName: bygg
-    isPlainText: true
-    notAlternative: true
 outputs:
-  home: [HTML, RSS, bygg]
+  home: [HTML, RSS]
   section: [HTML, RSS]
 params:
   description: Dokumentasjon av restaureringen av maskin- og elektrodetaljen på KNM Skrei.

@@ -47,7 +47,9 @@ Det som står mellom `---` øverst i en fil, kalles *toppfeltene* her. De styrer
 4. Kjør `npm run build`. Les advarslene (`WARN`). Feil (`ERROR`) stopper bygget.
 5. Commit grenen, og push når sidene er sett gjennom lokalt. Flett til `main` til slutt.
 
-Datoene regnes ut når nettstedet bygges. Netlify bygger av seg selv natten etter et møte, slik at møtet flyttes fra Kommende til Gjennomført. Se [Automatisk bygg](README.md#automatisk-bygg).
+Datoene regnes ut når nettstedet bygges. Et møte flyttes derfor fra Kommende til Gjennomført først når `main` publiseres etter møtedagen. Har du ikke andre endringer, velger du **Trigger deploy** under **Deploys** på Netlify.
+
+Saml endringene på grenen, og flett til `main` når du er ferdig for dagen. Hver publisering bruker av kvoten på Netlify, som deles av alle nettstedene på kontoen.
 
 ## Oppgaver
 
@@ -345,7 +347,7 @@ Alt i `static/`, unntatt originalbildene i `static/start/`, blir offentlig når 
 | --- | --- |
 | Ukeplanen står under Planer framover | `loggslutt` mangler |
 | Møtet mangler i listene | `loggdato` mangler |
-| Møtet står fortsatt under Kommende | Nettstedet er ikke bygget etter møtedagen. Se loggen for `nattbygg` på Netlify |
+| Møtet står fortsatt under Kommende | Nettstedet er ikke bygget etter møtedagen. Publiser `main` på nytt |
 | Oppgaven mangler på møtet | `fra` er ikke lik `loggdato` på møtet |
 | Noe mangler på siden for en komponent | Navnet i `tema` er ikke likt tittelen på komponenten |
 | «Ukjent status» stopper bygget | Skrivefeil i `status` |
