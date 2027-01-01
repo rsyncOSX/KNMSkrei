@@ -25,7 +25,7 @@ tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Startluftsystem, Ekshaust 
    - 3.1 Asbestsanering og oppmåling av isolasjonsmatter (Isegran). Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).
    - 3.2 Kopiering og digitalisering av manualene
    - 3.3 Generatorene: hvem overhaler, og skal de følge hjelpemotorene til Mandal? (Leif Rune)
-   - 3.4 Kontakt med Sverre (svela.no) om deler, drivaksler og motorer
+   - 3.4 Kontakt med Sverre (svela.no) om deler, propellaksler og motorer
    {.agenda-sub}
 4. [Besøket i England 4.–7. mars 2027]({{< relref "/docs/prosjekt-no/planer/besok-england.md" >}}): hva ønsker vi å få ut av besøket?
    - 4.1 [Kontakt i Deltic Preservation Society (DPS)]({{< relref "/docs/prosjekt-no/planer/besok-england.md" >}}#kontakt-i-england)

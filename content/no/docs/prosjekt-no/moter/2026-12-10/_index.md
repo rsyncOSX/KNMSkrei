@@ -50,7 +50,7 @@ Statusen er den som gjelder i dag, ikke den som gjaldt på møtet.
 Arbeidshypotesen etter samtalen om bord: Prosjektet skaffer to overhalte hovedmotorer. Motorene om bord løftes ut for hovedoverhaling, og de overhalte settes inn i stedet. Planen forutsetter at vi klarer å skaffe to motorer, og at byttet er gjort før første prøvestart etter sjøsetting.
 
 1. Bent Smørsteen starter arbeidet med å få frigitt Deltic-motoren i motorhallen på Marinemuseet.
-2. Bent Smørsteen kontakter Sverre (svela.no) igjen om deler, drivaksler og motorer. Vi håper han har en komplett motor, hel eller i deler.
+2. Bent Smørsteen kontakter Sverre (svela.no) igjen om deler, propellaksler og motorer. Vi håper han har en komplett motor, hel eller i deler.
 
 Det er også svært viktig å kartlegge tilstanden på motorene om bord. Prosjektet vil be Deltic-miljøet i England om hjelp under besøket 4.–7. mars 2027.
 
