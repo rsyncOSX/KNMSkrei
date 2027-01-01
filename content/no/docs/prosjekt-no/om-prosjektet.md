@@ -1,6 +1,6 @@
 ---
 title: "Om prosjektet"
-weight: 40
+weight: 1
 description: "Fartøyet og målet, hvem som er med, asbestprøvene og retningslinjene for arbeidet."
 ---
 
