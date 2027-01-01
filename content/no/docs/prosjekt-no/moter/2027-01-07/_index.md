@@ -23,3 +23,27 @@ tema: [Hovedmotorer, Hjelpemotorer]
 ## Oppgaver fra befaringen
 
 {{< oppgaver >}}
+
+## Referat
+
+Skrives etter befaringen.
+
+<!-- MAL FOR REFERAT: Etter befaringen sletter du «Skrives etter befaringen.», denne linjen og linjen med pilen nederst.
+
+*Utkast: Referatet er ikke godkjent ennå.*
+
+### Kort sagt
+
+- Det viktigste som ble bestemt, i to til fire punkter.
+
+### 1. Første punkt på agendaen
+
+Hva som ble tatt opp, i noen få setninger.
+
+**Vedtak:** Hva som ble bestemt.
+
+### Neste møte
+
+Dato, klokkeslett og sted.
+
+-->

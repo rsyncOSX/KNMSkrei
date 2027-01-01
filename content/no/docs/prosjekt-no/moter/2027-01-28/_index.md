@@ -64,3 +64,27 @@ tema: [Hovedmotorer, Hjelpemotorer, Elektrisk anlegg, Startluftsystem, Ekshaust 
 ## Oppgaver fra møtet
 
 {{< oppgaver >}}
+
+## Referat
+
+Skrives etter møtet.
+
+<!-- MAL FOR REFERAT: Etter møtet sletter du «Skrives etter møtet.», denne linjen og linjen med pilen nederst.
+
+*Utkast: Referatet er ikke godkjent ennå.*
+
+### Kort sagt
+
+- Det viktigste som ble bestemt, i to til fire punkter.
+
+### 1. Første punkt på agendaen
+
+Hva som ble tatt opp, i noen få setninger.
+
+**Vedtak:** Hva som ble bestemt.
+
+### Neste møte
+
+Dato, klokkeslett og sted.
+
+-->
