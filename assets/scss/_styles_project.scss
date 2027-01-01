@@ -121,7 +121,6 @@
 .oppgaver {
   small { display: block; margin-top: .15rem; color: var(--bs-secondary-color); }
   td:nth-child(2) { min-width: 8rem; }
-  td:nth-child(3) { min-width: 6rem; }
 }
 .oppgave-filter:not([hidden]) {
   display: flex;
@@ -139,7 +138,6 @@
     tr:not([hidden]) { display: block; padding: .75rem 0; border-bottom: 1px solid var(--bs-border-color); }
     td { display: block; padding: .1rem 0 !important; border: 0; background: none !important; box-shadow: none !important; }
   }
-  .oppgaver td:nth-child(3)::before { content: "Frist: "; }
 }
 
 // /docs/ er forelder til prosjektet, men skal ikke stå som aktiv i toppmenyen der

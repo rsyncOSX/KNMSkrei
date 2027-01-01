@@ -11,13 +11,12 @@ Legg til en blokk i `data/oppgaver.yaml`. Når noe er gjort, endrer du bare `sta
 ```yaml
 - oppgave: Foreslå hvem som overhaler generatorene
   hvem: Leif Rune Olsen
-  frist: 2027-01-15     # kan utelates
   status: åpen          # åpen, pågår, venter eller utført
   tema: [Generatorer, Hjelpemotorer]   # én eller flere hovedkomponenter
   fra: 2026-12-10       # datoen for møtet, eller mandagen i ukeplanen
 ```
 
-Oppgaven vises på Oppgaver, på sidene for hovedkomponentene, på siden for møtet og i ukeplanen for uken med fristen. Oppgaver som pågår, følger med fra uke til uke.
+Oppgaven vises på Oppgaver, på sidene for hovedkomponentene, og på siden for møtet eller ukeplanen den kom fra. Oppgaver som pågår, følger med fra uke til uke.
 
 Har teksten et kolon, må den stå i anførselstegn: `oppgave: "Kopiere manualer: tre av hver"`.
 

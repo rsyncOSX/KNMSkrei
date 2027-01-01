@@ -1,5 +1,5 @@
 {{- /* Oppgaver fra data/oppgaver.yaml.
 {{< oppgaver >}}          på et møte: oppgavene fra møtet. På en ukeplan: oppgavene for uken
-{{< oppgaver "apne" >}}   antall åpne, og de fem som haster mest
+{{< oppgaver "apne" >}}   antall åpne, og de fem øverste
 {{< oppgaver "alle" >}}   hele listen, med filter */ -}}
 {{- partial "prosjekt/oppgaver.html" (dict "side" .Page "visning" (.Get 0)) -}}
