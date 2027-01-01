@@ -11,7 +11,7 @@ tema: [Hovedmotorer, Hjelpemotorer]
 |---|---|
 | **Dato** | Torsdag 7. januar 2027, kl. 11:00–14:00 |
 | **Sted** | KNM Skrei, flyhangar Karljohansvern |
-| **Fra Isegran** | Morten Alexandersen |
+| **Fra Engelsviken** | Morten Alexandersen |
 | **Fra SMVS** | Bent Smørsteen, Thomas Evensen |
 
 ## Agenda
