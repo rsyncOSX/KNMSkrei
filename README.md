@@ -27,7 +27,8 @@ Innholdet ligger i `content/no/`. Prosjektsidene ligger i `docs/prosjekt-no/`:
 - `planer/`: ukeplaner og planer for periodene framover.
 - `moter/`: møter og befaringer, ordnet etter dato. Agenda, oppgaver og referat står på samme side.
 - `hovedkomponenter/`: én side for hver av de 12 hovedkomponentene, inndelt etter Tjeld-håndboken. Nytt utstyr (STK) ligger under Kontrollrom og STK.
-- `om-prosjektet.md`: fartøyet og målet, samarbeidspartnere, deltakere, asbestprøver og retningslinjer for arbeidet.
+- `_index.md`: Om prosjektet, som er forsiden: fartøyet og målet, samarbeidspartnere, deltakere, asbestprøver og retningslinjer.
+- `status.md`: hva som skjer videre, åpne oppgaver, status per hovedkomponent og siste nytt.
 
 Oppgaver, milepæler og nyheter ligger i `data/`. Bildetekstene i galleriet ligger i `data/project_photos.json`.
 

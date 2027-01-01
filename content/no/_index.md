@@ -20,5 +20,5 @@ Dette nettstedet dokumenterer restaureringen av maskin- og elektrodetaljen på *
 
 Siste nytt, status for hver hovedkomponent, hva som skjer videre og hvem som gjør hva.
 
-[Se status for prosjektet](docs/prosjekt-no/)
+[Se status for prosjektet](docs/prosjekt-no/status/)
 {{% /blocks/section %}}

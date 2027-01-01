@@ -63,7 +63,7 @@ Demontering og oppmåling av isolasjonsmattene i **maskinrommet og styremaskinro
 
 Mattene må tas av og måles opp, eller det må lages maler, fordi vi trenger ny isolasjon. Vi spør om Isegran også kan skaffe den.
 
-Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover). Materialer som ikke er prøvetatt, behandles som mulig asbest, se [reglene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbest-og-andre-farlige-materialer).
+Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover). Materialer som ikke er prøvetatt, behandles som mulig asbest, se [reglene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbest-og-andre-farlige-materialer).
 
 ## Oppgaver fra befaringen
 

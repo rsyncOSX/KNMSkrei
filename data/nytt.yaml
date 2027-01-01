@@ -1,8 +1,8 @@
-# Nyheter på prosjektets forside. Gjennomførte møter kommer automatisk.
+# Nyheter på Status-siden. Gjennomførte møter kommer automatisk.
 # tema: hovedkomponentene nyheten gjelder (kan utelates)
 
 - dato: 2026-12-28
   tittel: Asbest ikke påvist
   tekst: Prøvene fra maskinrommet og styremaskinrommet er negative. Det er analysert én prøve fra hvert rom.
   tema: [Ekshaust og lufttilførsel, Asbest]
-  lenke: /docs/prosjekt-no/om-prosjektet.md#asbestprover
+  lenke: /docs/prosjekt-no/_index.md#asbestprover

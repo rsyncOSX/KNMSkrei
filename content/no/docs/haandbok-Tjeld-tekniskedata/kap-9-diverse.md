@@ -111,7 +111,7 @@ Delenumrene er OCR-gjenkjent og bør kontrolleres mot originalsidene.
 | 4310—WP 2340—64 | Innsugningsventil | 1 |
 | 4310—WP 2340—77 | Trykkventil | 1 |
 |  | **Tetningsringer** |  |
-| 4310—WP 2340-56/100 | Tetningsring 17 x 23 mm kobber/asbest. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/om-prosjektet.md" >}}#asbestprover).* | 1 |
+| 4310—WP 2340-56/100 | Tetningsring 17 x 23 mm kobber/asbest. *Merknad desember 2026: Asbestprøvene er negative, se [prøvesvarene]({{< relref "/docs/prosjekt-no/_index.md" >}}#asbestprover).* | 1 |
 | 4310—WP 2340-65/78 | Tetningsring 36 x 40 x 1 mm kobber | 1 |
 | 4310—WP 2340-81 | Tetningsring 44 x 50 x 1 mm kobber | 1 |
 | 4310—WP 2340-85/92 | Tetningsring 26 x 29 x 1 mm kobber | 1 |
