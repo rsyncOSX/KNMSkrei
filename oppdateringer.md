@@ -182,7 +182,7 @@ Referatet skrives på **samme side som møtet**, under `## Referat`. Da har agen
 
 1. Åpne siden for møtet, for eksempel `moter/2027-01-28/_index.md`.
 2. Rett deltakerlisten til dem som faktisk møtte.
-3. Skriv referatet under `## Referat`. Mangler overskriften, legger du den til nederst.
+3. Skriv referatet under `## Referat`. Sider laget med `npm run ny:mote` har malen ferdig der, men skjult. Slett «Skrives etter møtet.», linjen som begynner med `<!-- MAL FOR REFERAT`, og linjen `-->` nederst. Da vises malen, og du kan fylle den ut. Mangler siden malen, kopierer du den under.
 4. Legg oppgavene i `data/oppgaver.yaml`, med datoen for møtet i `fra`. De kommer da fram under «Oppgaver fra møtet». Ikke gjenta dem i referatet.
 5. Endre `description` til det viktigste som ble bestemt. Den vises i listen over møter og i Siste nytt.
 
@@ -191,9 +191,7 @@ Bruk de samme numrene som i agendaen. Skriv hva som ble bestemt, ikke alt som bl
 ```markdown
 ## Referat
 
-{{% alert title="Utkast" color="warning" %}}
-Referatet er ikke godkjent ennå. Send rettelser til møteleder.
-{{% /alert %}}
+*Utkast: Referatet er ikke godkjent ennå.*
 
 ### Kort sagt
 
@@ -214,7 +212,7 @@ Hva som ble tatt opp, i noen få setninger.
 Dato, klokkeslett og sted.
 ```
 
-Fjern utkastboksen når referatet er godkjent, vanligvis på neste møte. Lenk til referatet fra agendaen for det møtet:
+Slett utkastlinjen når referatet er godkjent, vanligvis på neste møte. Lenk til referatet fra agendaen for det møtet:
 
 ```markdown
 [referatet fra 28. januar 2027]({{< relref "/docs/prosjekt-no/moter/2027-01-28/_index.md" >}}#referat)

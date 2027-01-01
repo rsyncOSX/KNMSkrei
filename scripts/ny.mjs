@@ -98,6 +98,26 @@ tema: []
 ## Referat
 
 Skrives etter møtet.
+
+<!-- MAL FOR REFERAT: Etter møtet sletter du «Skrives etter møtet.», denne linjen og linjen med pilen nederst.
+
+*Utkast: Referatet er ikke godkjent ennå.*
+
+### Kort sagt
+
+- Det viktigste som ble bestemt, i to til fire punkter.
+
+### 1. Første punkt på agendaen
+
+Hva som ble tatt opp, i noen få setninger.
+
+**Vedtak:** Hva som ble bestemt.
+
+### Neste møte
+
+Dato, klokkeslett og sted.
+
+-->
 `);
 } else if (type === 'komponent') {
   const navn = process.argv.slice(3).join(' ').trim();
