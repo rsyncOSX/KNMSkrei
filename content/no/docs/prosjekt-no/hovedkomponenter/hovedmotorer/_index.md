@@ -2,10 +2,24 @@
 title: "Hovedmotorer"
 weight: 10
 description: "2 × Napier Deltic T18-37K. 18 sylindre (3 banker × 6), 36 stempler og 3 veivaksler. Maks. 3 100 bhp ved 2 100 o/min. Én innsprøytningspumpe og dyse per sylinder. Trykkluftstart. Tørrvekt med girkasse ca. 6 183 kg."
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: venter
-na: "Søknad om lån av reservemotor er sendt til Forsvarets museer. Forslag til verkstedtelt er lagt ut"
-neste: "Gå gjennom hovedplanen på møtet 28. januar"
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Låne reservemotor fra Marinemuseet
+    status: venter
+    merknad: Søknaden er sendt til Forsvarets museer
+  - navn: Ordne arbeidsplass på land
+    status: pågår
+    merknad: Forslag til verkstedtelt er lagt ut
+  - navn: Klargjøre og prøvestarte reservemotoren på land
+  - navn: Løfte ut SB motor
+    merknad: Rør, koblinger og fundament utbedres mens siden er tom
+  - navn: Sette reservemotoren inn på SB side
+  - navn: Overhale SB motor på land
+  - navn: Løfte ut BB motor
+    merknad: Rør, koblinger og fundament utbedres mens siden er tom
+  - navn: Sette den overhalte SB motoren inn på BB side
+  - navn: Overhale BB motor på land
+    merknad: Blir reservemotor
 no_list: true
 ---
 

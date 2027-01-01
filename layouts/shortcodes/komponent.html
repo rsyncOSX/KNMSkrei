@@ -1,10 +1,20 @@
-{{- /* Alt om én hovedkomponent: status, oppgaver, hva som skjer videre, historikk og planer.
+{{- /* Alt om én hovedkomponent: steg med status, oppgaver, hva som skjer videre, historikk og planer.
 Seksjoner uten innhold utelates. Bruk {{% komponent %}}, slik at overskriftene kommer med i innholdslisten.
 Resultatet går gjennom markdown, og kan derfor ikke ha tomme linjer inne i HTML-blokkene. */ -}}
 {{- $side := .Page -}}
 {{- $navn := .Page.Title -}}
 {{- $idag := now.Format "2006-01-02" -}}
 {{- $seksjoner := slice -}}
+
+{{- with .Page.Params.steg -}}
+  {{- $s := partial "prosjekt/steg.html" $side -}}
+  {{- $rader := "" -}}
+  {{- range . -}}
+    {{- $rader = printf "%s<tr><td>%s</td><td>%s</td><td>%s</td></tr>" $rader (.navn | markdownify) (partial "prosjekt/merke.html" (.status | default "ikke startet")) (.merknad | default "" | markdownify) -}}
+  {{- end -}}
+  {{- $status := printf "<p>%s %d av %d steg er utført.</p><div class=\"table-responsive\"><table class=\"table steg\"><thead><tr><th>Steg</th><th>Status</th><th>Merknad</th></tr></thead><tbody>%s</tbody></table></div>" (partial "prosjekt/merke.html" $s.status) $s.utfort $s.antall $rader -}}
+  {{- $seksjoner = $seksjoner | append (dict "tittel" "Status" "innhold" $status) -}}
+{{- end -}}
 
 {{- $oppgaver := partial "prosjekt/oppgaver.html" (dict "side" $side "visning" "komponent") -}}
 {{- $seksjoner = $seksjoner | append (dict "tittel" "Oppgaver" "innhold" $oppgaver) -}}
@@ -46,11 +56,6 @@ Resultatet går gjennom markdown, og kan derfor ikke ha tomme linjer inne i HTML
 {{- with $planer -}}{{- $planer = printf "<ul>%s</ul>" . -}}{{- end -}}
 {{- $seksjoner = $seksjoner | append (dict "tittel" "Planer" "innhold" $planer) -}}
 
-{{- with .Page.Params -}}
-<p>{{ partial "prosjekt/merke.html" (.status | default "ikke startet") }}</p>
-{{- with .na }}<p><strong>Nå:</strong> {{ . | markdownify }}</p>{{ end }}
-{{- with .neste }}<p><strong>Neste steg:</strong> {{ . | markdownify }}</p>{{ end }}
-{{- end }}
 {{ range $seksjoner }}
 {{- $innhold := trim (replaceRE `\n\s*\n` "\n" (string .innhold)) "\n " -}}
 {{- if $innhold }}

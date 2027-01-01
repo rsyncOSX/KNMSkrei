@@ -2,10 +2,14 @@
 title: "V-drev"
 weight: 40
 description: "Ett per motor, vinkel 18°, utveksling 1:1, med trykk- og temperaturmåling på panelet."
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: ikke startet
-na: "Koblingen mellom SB motor og V-drevet mangler"
-neste: "Kartlegging i fase 1"
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Skaffe ny kobling på SB side
+    merknad: Koblingen mellom SB motor og V-drevet mangler
+  - navn: Tappe og analysere oljen
+  - navn: Inspisere tannhjul, trykklagre og koblinger
+  - navn: Overhale etter tilstand
+  - navn: Rette opp mot motorene
 no_list: true
 ---
 

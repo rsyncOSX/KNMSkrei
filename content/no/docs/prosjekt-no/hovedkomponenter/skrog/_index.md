@@ -2,10 +2,15 @@
 title: "Skrog"
 weight: 170
 description: "Treskrog, 24,5 m og ca. 80 tonn fullastet."
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: planlegges
-na: "Isegran har levert budsjettbeskrivelse"
-neste: "Befaring med Isegran 6. januar"
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Befaring med Isegran
+    status: planlegges
+    merknad: 6. januar. Budsjettbeskrivelsen er levert
+  - navn: Avtale omfang og budsjett
+  - navn: Overhale sjøventiler og kontrollere gjennomføringer
+  - navn: Restaurere skroget
+  - navn: Sjøsette
 no_list: true
 ---
 

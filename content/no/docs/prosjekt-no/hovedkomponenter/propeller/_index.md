@@ -2,10 +2,15 @@
 title: "Propeller"
 weight: 60
 description: "Diameter 47″, stigning 62,4″, 120 kg per stk."
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: planlegges
-na: "Utkast til plan for våren er lagt ut"
-neste: "Lage en stegvis plan for dugnaden"
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Lage en stegvis plan for dugnaden
+    status: planlegges
+    merknad: Utkast til plan for våren er lagt ut
+  - navn: Ta av propellene
+  - navn: Kontrollere skader og balanse
+  - navn: Reparere etter tilstand
+  - navn: Montere
 no_list: true
 ---
 

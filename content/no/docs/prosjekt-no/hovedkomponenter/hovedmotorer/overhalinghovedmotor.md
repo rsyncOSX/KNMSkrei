@@ -23,9 +23,9 @@ Første utkast til plan for full overhaling av hovedmotorene. Vedlikeholdsmanual
 4. Hvis det er tegn på fastsetting: konserverings-/inntrengningsolje i sylindrene etter fagråd, og ventetid før forsøk på dreiing for hånd. Blanding og ventetid fastsettes med Deltic-fagfolk.
 5. Prøv forsiktig dreiing for hånd først når fagfolk har godkjent det, og med forsmøring.
 
-**Beslutning etter kartlegging (fase 2):** Hvor omfattende overhaling trenger hver motor? Historisk ble Deltic vedlikeholdt ved å bytte hele enheter. Avklar om det finnes verksted med kompetanse og verktøy.
+**Beslutning etter kartlegging:** Hvor omfattende overhaling trenger hver motor? Historisk ble Deltic vedlikeholdt ved å bytte hele enheter. Avklar om det finnes verksted med kompetanse og verktøy.
 
-**Overhaling (fase 4), avhengig av funn:**
+**Overhaling, avhengig av funn:**
 * sylinderforinger, tetninger og stempler;
 * lagre og veivaksler;
 * fasingsgir og hjelpedrifter;

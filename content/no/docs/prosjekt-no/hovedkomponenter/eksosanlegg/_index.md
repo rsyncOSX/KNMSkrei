@@ -2,10 +2,14 @@
 title: "Eksosanlegg"
 weight: 160
 description: "Eksosrør med nyere sølvfarget bekledning. Opprinnelig isolasjon oppgitt som asbestmatter. Asbestprøvene er negative."
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: planlegges
-na: "Isolasjonsmattene skal måles opp, slik at nye kan lages"
-neste: "Befaring med Isegran 6. januar"
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Måle opp isolasjonsmattene
+    status: planlegges
+    merknad: Slik at nye kan lages
+  - navn: Kontrollere føring og lekkasjer
+  - navn: Lage nye isolasjonsmatter
+  - navn: Utbedre og montere
 no_list: true
 ---
 

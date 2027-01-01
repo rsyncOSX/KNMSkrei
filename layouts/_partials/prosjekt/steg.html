@@ -1,0 +1,27 @@
+{{- /* Regner ut status for en hovedkomponent fra listen «steg» i front matter. Tar imot siden.
+Gir: status, utfort, antall, na (navn på steg i arbeid) og neste (første steg som ikke er startet). */ -}}
+{{- $side := . -}}
+{{- $steg := .Params.steg | default slice -}}
+{{- if not $steg -}}{{- warnf "%s har ingen steg i front matter" .Path -}}{{- end -}}
+{{- $antall := dict -}}
+{{- $na := slice -}}
+{{- $neste := "" -}}
+{{- range $steg -}}
+  {{- if not .navn -}}{{- errorf "%s har et steg uten navn" $side.Path -}}{{- end -}}
+  {{- $s := lower (.status | default "ikke startet") -}}
+  {{- if not (in (slice "ikke startet" "planlegges" "pågår" "venter" "utført") $s) -}}
+    {{- errorf "%s: ukjent status %q på steget %q. Bruk: planlegges, pågår, venter eller utført" $side.Path .status .navn -}}
+  {{- end -}}
+  {{- $antall = merge $antall (dict $s (add (index $antall $s | default 0) 1)) -}}
+  {{- if in (slice "planlegges" "pågår" "venter") $s -}}{{- $na = $na | append .navn -}}{{- end -}}
+  {{- if and (eq $s "ikke startet") (not $neste) -}}{{- $neste = .navn -}}{{- end -}}
+{{- end -}}
+{{- $utfort := index $antall "utført" | default 0 -}}
+{{- $status := "ikke startet" -}}
+{{- if and $steg (eq $utfort (len $steg)) -}}{{- $status = "utført" -}}
+{{- else if index $antall "pågår" -}}{{- $status = "pågår" -}}
+{{- else if index $antall "venter" -}}{{- $status = "venter" -}}
+{{- else if $utfort -}}{{- $status = "pågår" -}}
+{{- else if index $antall "planlegges" -}}{{- $status = "planlegges" -}}
+{{- end -}}
+{{- return dict "status" $status "utfort" $utfort "antall" (len $steg) "na" $na "neste" $neste -}}

@@ -2,10 +2,17 @@
 title: "Startluftanlegg"
 weight: 90
 description: "Poppe WP 2340 S-kompressor på hver generator og én startluftbeholder (126,5 l, 30 kg/cm²) per kompressor."
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: planlegges
-na: "Kompressorene skal demonteres og overhales"
-neste: "Planlegge demonteringen på møtet 28. januar"
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Planlegge demonteringen av kompressorene
+    status: planlegges
+    merknad: Tas opp på møtet 28. januar
+  - navn: Demontere og overhale kompressorene
+  - navn: Kartlegge luftveien
+  - navn: Kontrollere og trykkprøve beholderne
+    merknad: Utføres av godkjent kontrollorgan
+  - navn: Overhale ventiler og rør
+  - navn: Montere, trykksette og prøve
 no_list: true
 ---
 

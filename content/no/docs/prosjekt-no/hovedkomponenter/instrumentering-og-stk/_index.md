@@ -2,10 +2,17 @@
 title: "Instrumentering og STK"
 weight: 150
 description: "18 pyrometre per motor (ett per sylinder), målere i lb/in² og °C. Pumpeåpning, clutch-, V-drev- og boosttrykk, og varsellampe for smøreolje. Nytt kontrollsystem (STK) ved siden av det originale."
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: ikke startet
-na: "Ingen signaler er kartlagt"
-neste: "Kartlegging i fase 1"
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Kartlegge instrumenter og givere
+    merknad: Ingen signaler er kartlagt
+  - navn: Reparere og kalibrere originalinstrumentene
+  - navn: Avklare konsept og grenseverdier for STK
+  - navn: Prosjektere STK
+  - navn: Bygge og teste prototyp på land
+  - navn: Installere STK
+  - navn: Sette STK i drift
+    merknad: Før første oppstart av motorene
 no_list: true
 ---
 

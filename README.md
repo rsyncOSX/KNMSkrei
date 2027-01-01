@@ -25,7 +25,7 @@ Innholdet ligger i `content/no/`. Prosjektsidene ligger i `docs/prosjekt-no/`:
 - `hovedkomponenter/`: én side per hovedkomponent.
 - `retningslinjer.md`: felles regler for arbeidet.
 
-Oppgaver, milepæler, nyheter og faser ligger i `data/`. Hver hovedkomponent har en side under `hovedkomponenter/`, med status i front matter. Nye sider lages med:
+Oppgaver, milepæler og nyheter ligger i `data/`. Hver hovedkomponent har en side under `hovedkomponenter/`, med egne steg og status i front matter. Nye sider lages med:
 
 ```sh
 npm run ny:uke 2027-2

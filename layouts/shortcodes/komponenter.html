@@ -11,13 +11,13 @@
   {{- end -}}
 {{- end -}}
 {{- $ventende := 0 -}}
-<div class="table-responsive"><table class="table omrader"><thead><tr><th>Hovedkomponent</th><th>Status</th><th>Nå</th><th>Neste steg</th><th>Åpne oppgaver</th></tr></thead><tbody>
+<div class="table-responsive"><table class="table omrader"><thead><tr><th>Hovedkomponent</th><th>Status</th><th>Utført</th><th>Nå</th><th>Neste steg</th><th>Åpne oppgaver</th></tr></thead><tbody>
 {{- range $alle }}
-{{- $status := lower (.Params.status | default "ikke startet") -}}
-{{- if and (eq $visning "aktive") (eq $status "ikke startet") -}}
+{{- $s := partial "prosjekt/steg.html" . -}}
+{{- if and (eq $visning "aktive") (eq $s.status "ikke startet") -}}
 {{- $ventende = add $ventende 1 -}}
 {{- else }}
-<tr><td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td><td>{{ partial "prosjekt/merke.html" $status }}</td><td>{{ .Params.na }}</td><td>{{ .Params.neste }}</td><td>{{ index $apne .Title | default 0 }}</td></tr>
+<tr><td><a href="{{ .RelPermalink }}">{{ .Title }}</a></td><td>{{ partial "prosjekt/merke.html" $s.status }}</td><td>{{ $s.utfort }} av {{ $s.antall }} steg</td><td>{{ delimit $s.na "<br>" | safeHTML }}</td><td>{{ $s.neste }}</td><td>{{ index $apne .Title | default 0 }}</td></tr>
 {{- end -}}
 {{- end }}
 </tbody></table></div>

@@ -108,10 +108,11 @@ Skrives etter møtet.
 title: "${navn}"
 weight: 500
 description: ""
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: ikke startet
-na: ""
-neste: ""
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Kartlegge
+  - navn: Overhale etter tilstand
+  - navn: Montere og prøve
 no_list: true
 ---
 

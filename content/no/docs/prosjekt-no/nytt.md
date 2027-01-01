@@ -77,10 +77,23 @@ Legg til en blokk i `data/milepaeler.yaml`, for ting som ikke er møter.
   tema: Hovedmotorer
 ```
 
-## Ny status
+## Status for en hovedkomponent
 
-- **Kort status og fase:** endre `description` og `fase` øverst i `content/no/docs/prosjekt-no/_index.md`.
-- **Status for en hovedkomponent:** endre `status`, `na` og `neste` øverst på komponentens egen side, for eksempel `hovedkomponenter/hovedmotorer/_index.md`.
+Hver komponent har sine egne steg, øverst i filen for komponenten, for eksempel `hovedkomponenter/hjelpemotorer/_index.md`. Når noe skjer, endrer du `status` på steget. Du kan legge til, fjerne og flytte steg fritt.
+
+```yaml
+steg:
+  - navn: Avklare hvem som overhaler
+    status: pågår         # planlegges, pågår, venter eller utført
+    merknad: Mandal ønsker å overhale dem   # kan utelates
+  - navn: Løfte ut        # uten status: ikke startet
+```
+
+Samlet status, antall utførte steg, hva som skjer nå, og neste steg regnes ut fra listen og vises på Status og Hovedkomponenter. Bruk stegene til de store milepælene, helst fire til åtte. Det som har ansvarlig og frist, er en oppgave.
+
+## Annen status
+
+- **Kort status øverst på Status-siden:** endre `description` i `content/no/docs/prosjekt-no/_index.md`.
 - **Siste nytt:** legg til en blokk i `data/nytt.yaml`.
 
 Datoene regnes ut når nettstedet bygges. Lister som avhenger av dagens dato, endres derfor først ved neste bygg.

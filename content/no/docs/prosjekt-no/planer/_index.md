@@ -1,7 +1,7 @@
 ---
 title: "Planer"
 weight: 10
-description: "Ukeplaner, planer for periodene framover og fasene i prosjektet."
+description: "Ukeplaner og planer for periodene framover."
 no_list: true
 ---
 
@@ -12,7 +12,3 @@ no_list: true
 ## Planer framover
 
 {{< planer >}}
-
-## Faser
-
-{{< faser "tabell" >}}

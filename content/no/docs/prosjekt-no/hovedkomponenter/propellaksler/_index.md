@@ -2,10 +2,17 @@
 title: "Propellaksler"
 weight: 50
 description: "To aksler med braketter og hylse."
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: planlegges
-na: "Utkast til plan for våren er lagt ut"
-neste: "Lage en stegvis plan for dugnaden"
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Lage en stegvis plan for dugnaden
+    status: planlegges
+    merknad: Utkast til plan for våren er lagt ut
+  - navn: Ta av propeller og koblingsflenser
+  - navn: Trekke akslene
+  - navn: Kontrollere aksler, lagre og tetninger
+  - navn: Montere
+  - navn: Rette opp aksellinjene
+    merknad: Etter sjøsetting
 no_list: true
 ---
 

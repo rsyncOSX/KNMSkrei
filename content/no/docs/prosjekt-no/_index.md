@@ -3,9 +3,7 @@ title: "Status for maskin og elektro"
 linkTitle: "Prosjektet"
 weight: 1
 # Kort status øverst på siden
-description: "Vi er i forarbeidet. Asbestprøvene er negative, og to befaringer i uke 1 legger grunnlaget for arbeidet i vår."
-# Fasen vi er i, 0–6. Se data/faser.yaml
-fase: 0
+description: "Asbestprøvene er negative, og to befaringer i uke 1 legger grunnlaget for arbeidet i vår."
 sidebar_root_for: self
 toc_hide: true
 no_list: true
@@ -18,9 +16,9 @@ menu:
     weight: 10
 ---
 
-## Hvor er vi
+## Status per hovedkomponent
 
-{{< faser >}}
+{{< komponenter "aktive" >}}
 
 ## Hva skjer videre
 
@@ -31,10 +29,6 @@ menu:
 {{< oppgaver "apne" >}}
 
 [Se alle oppgavene]({{< relref "/docs/prosjekt-no/oppgaver.md" >}})
-
-## Status per hovedkomponent
-
-{{< komponenter "aktive" >}}
 
 ## Siste nytt
 

@@ -101,28 +101,7 @@
 .logg-rad > .logg-dato { flex-basis: 6.5rem; font-weight: 600; color: var(--bs-body-color); }
 .logg-tittel { display: inline-block; margin-bottom: .25rem; font-weight: 700; }
 
-// Prosjektstatus (shortcodene faser, oppgaver og komponenter)
-.faser {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 4px;
-  margin: 1rem 0;
-  padding: 0;
-  list-style: none;
-
-  li {
-    margin: 0;
-    padding: .6rem .6rem .75rem;
-    background: var(--bs-tertiary-bg);
-    color: var(--bs-secondary-color);
-    font-size: .9rem;
-    line-height: 1.3;
-  }
-  b, span, em { display: block; }
-  em { margin-top: .35rem; font-style: normal; font-weight: 700; }
-  .fase-na { background: $primary; color: #fff; }
-}
-
+// Prosjektstatus (shortcodene oppgaver og komponenter)
 .status-merke {
   display: inline-block;
   padding: .1rem .5rem;
@@ -138,7 +117,7 @@
 .status-utfort { background: #c9ead2; color: #124424; }
 .status-plan { border-color: var(--bs-border-color); }
 
-.td-content table.oppgaver, .td-content table.omrader { display: table; width: 100%; }
+.td-content table.oppgaver, .td-content table.omrader, .td-content table.steg { display: table; width: 100%; }
 .oppgaver {
   small { display: block; margin-top: .15rem; color: var(--bs-secondary-color); }
   td:nth-child(2) { min-width: 8rem; }
@@ -155,19 +134,15 @@
 }
 
 @include media-breakpoint-down(md) {
-  .faser {
-    grid-template-columns: 1fr;
-    li { display: flex; gap: .6rem; align-items: baseline; }
-    em { margin: 0 0 0 auto; }
-  }
-  .oppgaver, .omrader {
+  .oppgaver, .omrader, .steg {
     thead { display: none; }
     tr:not([hidden]) { display: block; padding: .75rem 0; border-bottom: 1px solid var(--bs-border-color); }
     td { display: block; padding: .1rem 0 !important; border: 0; background: none !important; box-shadow: none !important; }
   }
   .oppgaver td:nth-child(3)::before { content: "Frist: "; }
-  .omrader td:nth-child(4):not(:empty)::before { content: "Neste: "; }
-  .omrader td:nth-child(5)::before { content: "Åpne oppgaver: "; }
+  .omrader td:nth-child(4):not(:empty)::before { content: "Nå: "; }
+  .omrader td:nth-child(5):not(:empty)::before { content: "Neste: "; }
+  .omrader td:nth-child(6)::before { content: "Åpne oppgaver: "; }
 }
 
 // /docs/ er forelder til prosjektet, men skal ikke stå som aktiv i toppmenyen der

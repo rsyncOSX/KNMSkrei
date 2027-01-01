@@ -2,10 +2,14 @@
 title: "24 V-anlegg"
 weight: 130
 description: "Likeretter med trinnkobler og batterier 2 × 12 V, 200 Ah."
-# Status: ikke startet, planlegges, pågår, venter eller utført
-status: ikke startet
-na: ""
-neste: "Kartlegging i fase 1"
+# Status: planlegges, pågår, venter eller utført. Steg uten status er ikke startet
+steg:
+  - navn: Kontrollere likeretter, trinnkobler og batterier
+  - navn: Isolasjonsmåle
+  - navn: Skaffe ladeampermetre
+    merknad: Begge mangler i dag
+  - navn: Utbedre etter tilstand
+  - navn: Sette i drift
 no_list: true
 ---
 
