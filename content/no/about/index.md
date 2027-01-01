@@ -1,9 +1,9 @@
 ---
 title: Om restaureringen
-linkTitle: Om
+linkTitle: Om nettstedet
 menu:
   main:
-    name: "Om"
+    name: "Om nettstedet"
     weight: 50
 ---
 
