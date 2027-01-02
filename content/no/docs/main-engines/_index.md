@@ -17,6 +17,9 @@ Deltic-motoren bruker **langsspyling** (*uniflow scavenging*): Luft fra blåsere
 
 Sett fra den frie enden veksler innsugs- og ekshaustendene rundt trekanten: **innsug / ekshaust / innsug / ekshaust / innsug / ekshaust**. Mønsteret gjentar seg etter 120° dreining. Veivakselen i hvert hjørne betjener et innsugsstempel i den ene tilstøtende sylinderblokken og et ekshauststempel i den andre.
 
+For at motoren skal virke må en veivaksel rotere motsatt av de to andre. Hvis alle veivaksler roterer samme vei så vil et sylinder par miste kompresjon som er helt nødvendig. Løsningen med en veivaksel som roterer motsatt vei kom fra en tegner i Admiralitetet, Herbert Penwarden.
+
+
 ![Sylindrene A1, B1 og C1 sett fra den frie enden, med ekshauststempelet i C1 i øvre dødpunkt. Begge de øvre veivakslene roterer med klokken, den nedre veivakselen roterer mot klokken, og alle seks portbeltene er lukket.](/images/deltic/t18-37k-phasing-verified.svg)
 
 *Veivakselfasing med ekshauststempelet i C1 i øvre dødpunkt (ØD). Hvert hjørne viser den felles veivtappen for de to tilstøtende sylindrene.*
