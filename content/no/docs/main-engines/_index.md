@@ -38,6 +38,40 @@ Ekshauststempelet ligger **20° veivakseldreining** foran innsugsstempelet. Eksh
 
 *Porttider gjennom én omdreining, målt fra ekshauststempelets ØD. Begge kildene viser at ekshaustportene åpner ved 112° og lukker ved 248°. Håndboken viser innsugsportene åpne fra 145° til 255°, mens Napiers kursnotater fra 1967 oppgir 146,5° til 253,5°.*
 
+## Hvor mange ble laget, og hvor ble de brukt?
+
+Det ble laget **ca. 550–600** Deltic-motorer med 18 sylindre. Av vår type, **T18-37K**, ble det laget **161**.
+
+### Brukt i
+
+- **Minesveipere:** britiske Ton-klassen, to per fartøy. Flest motorer: 232.
+- **Hurtigbåter:** britiske Dark-klassen og Tjeld/Nasty-klassen, to per båt. Nasty-båter gikk til Norge, USA, Hellas og Tyskland, og videre til Tyrkia.
+- **Lokomotiver:** 22 britiske Class 55 «Deltic», to motorer i hvert.
+- **Annet:** lasteskip, en australsk ferge og strømforsyning på land.
+
+### Visste du at …
+
+- Lokomotivet **D9000** gikk en periode med en T18-37K fra **den norske marinen**.
+- Én veivaksel måtte gå **motsatt vei** for at motoren skulle virke. Løsningen kom fra en tegner i Admiralitetet, Herbert Penwarden.
+- En forsøksmotor nådde **ca. 5 600 hk** før en råde gikk gjennom veivhuset.
+- Nasty-båter med Deltic ble brukt av US Navy i **Vietnamkrigen**.
+
+## En Deltic på hjul: brannbil i New York
+
+I **1965** fikk brannvesenet i New York (FDNY) **Mack Super Pumper**, en semitrailer med én **Napier Deltic T18-37C** som drev brannpumpen.
+
+### Motor og pumpe
+
+- **Motor:** 18 sylindre, ca. **2 400 hk**, koblet direkte til pumpen.
+- **Kapasitet:** ca. **33 000 liter i minuttet** ved 24 bar.
+- **Vann:** fra opptil **åtte hydranter** samtidig, eller rett fra elv og havn.
+
+### Historien
+
+- **Ideen:** en «brannbåt på land», fra skipskonstruktøren William Francis Gibbs.
+- **Følge:** en slangebil med stor vannkanon og tre mindre satellittbiler.
+- **Tjeneste:** over **2 200 utrykninger** før den ble pensjonert i april 1982.
+
 ## Bilder fra maskinrommet på KNM Skrei
 
 ![Hovedmotorinstallasjon med tilkoblede rør og kabler](/images/skrei/IMG_2392.jpg)
