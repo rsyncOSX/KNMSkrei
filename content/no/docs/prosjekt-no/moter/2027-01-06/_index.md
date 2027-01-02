@@ -12,7 +12,7 @@ tema: [Skrog, Propellarrangement, Styrearrangement, Ekshaust og lufttilførsel, 
 | **Dato** | Onsdag 6. januar 2027, kl. 11:00–14:00 |
 | **Sted** | Hos Isegran Fartøyvernsenter |
 | **Fra Isegran** | Andreas Pagander |
-| **Fra SMVS** | Bent Smørsteen, Thomas Evensen |
+| **Fra SMVS** | Bent Smørsteen, Lars Magnus Torp, Thomas Evensen |
 
 ## Agenda
 
